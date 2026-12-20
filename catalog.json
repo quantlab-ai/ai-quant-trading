@@ -1,7 +1,7 @@
 {
  "title": "AI Quant Trading",
  "description": "Tools, models, agents and data for quantitative finance in the AI era. A curated list, checked every week, of what quant researchers, traders and developers build with now: AI agents, LLMs, time-series foundation models, ML and RL for trading, MCP data connectors, benchmarks and papers, plus the core quant libraries and data they run on.",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "count": 207,
  "sections": [
   {

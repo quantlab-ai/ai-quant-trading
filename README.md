@@ -2,7 +2,7 @@
 
 **Tools, models, agents and data for quantitative finance in the AI era.** A curated list, checked every week, of what quant researchers, traders and developers build with now: AI agents, LLMs, time-series foundation models, ML and RL for trading, MCP data connectors, benchmarks and papers, plus the core quant libraries and data they run on.
 
-207 resources · 197 on AI · links checked weekly · last built 2026-12-19
+207 resources · 197 on AI · links checked weekly · last built 2026-12-20
 
 [Search the list](https://quantlab-ai.github.io/ai-quant-trading/) · [catalog.json](catalog.json) · [llms.txt](llms.txt) · [Suggest a resource](../../issues/new/choose)
 
