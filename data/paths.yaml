@@ -1,0 +1,31 @@
+paths:
+- id: mcp-agent
+  title: Connect live market data and a broker to an AI agent with MCP
+  who: Let an AI assistant read prices, fundamentals and positions through MCP servers, starting on a paper-trading account.
+  steps:
+  - title: Learn the protocol
+    note: An MCP server exposes tools and data to any compatible assistant; read the spec and find existing servers.
+    items:
+    - Model Context Protocol
+    - Official MCP Registry
+  - title: Add market data
+    note: Connect one data server first and ask the assistant questions you can verify by hand.
+    items:
+    - Massive MCP server
+    - Alpha Vantage MCP server
+    - OpenBB MCP server
+  - title: Add a paper broker
+    note: Connect a broker server on a paper account, and keep order placement behind your own confirmation.
+    items:
+    - Alpaca MCP server
+    - Interactive Brokers AI integration
+  - title: Build your own server
+    note: Wrap your own data or models as tools when no server exists.
+    items:
+    - FastMCP
+    - Writing effective tools for agents
+  - title: Drive it from your editor
+    note: Use a coding agent that speaks MCP to explore data and write analysis code against the same tools.
+    items:
+    - Claude Code
+    - Codex CLI

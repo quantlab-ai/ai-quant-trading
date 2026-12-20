@@ -1,0 +1,53 @@
+# Every Monday: check every link and repository, refresh stars and dates, rebuild, publish, and open an issue
+# listing anything that needs a person (dead links, archived or abandoned projects).
+name: Weekly check
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - id: refresh
+        run: python scripts/refresh.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: python scripts/build.py
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/meta.json README.md catalog.json llms.txt site
+          git diff --cached --quiet || git commit -m "Weekly check" && git push
+      - name: Open or update the attention issue
+        if: steps.refresh.outputs.needs_attention == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create weekly-check --color BFD4F2 --force >/dev/null
+          number=$(gh issue list --label weekly-check --state open --json number --jq '.[0].number')
+          if [ -n "$number" ]; then gh issue edit "$number" --body-file report.md;
+          else gh issue create --title "Weekly check: entries need attention" --label weekly-check --body-file report.md; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}: {{TAGLINE}}</title>
+<meta name="description" content="{{SUMMARY}}">
+<link rel="canonical" href="{{SITE_URL}}">
+<link rel="alternate" type="application/json" href="catalog.json" title="Catalog">
+<meta property="og:title" content="{{TITLE}}: {{TAGLINE}}">
+<meta property="og:description" content="{{SUMMARY}}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{SITE_URL}}">
+<style>
+  :root {
+    --bg: #fbfbfa; --fg: #1a1a19; --dim: #6b6b66; --line: #e6e5e1; --card: #ffffff; --accent: #1a1a19;
+    --chip: #f1f0ec; --pick: #8a6d1d;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121211; --fg: #ecebe7; --dim: #9a9993; --line: #2a2a27; --card: #191918; --accent: #ecebe7;
+      --chip: #232321; --pick: #d4b45a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+    font: 15px/1.55 ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 48px 0 20px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .tag { font-size: 18px; color: var(--dim); margin: 0 0 14px; }
+  .meta { font-size: 13px; color: var(--dim); display: flex; gap: 14px; flex-wrap: wrap; }
+  .meta a { text-decoration: underline; text-underline-offset: 3px; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 24px 0 0; }
+  .tabs button { background: none; border: 0; padding: 10px 14px; font: inherit; color: var(--dim); cursor: pointer;
+    border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .tabs button[aria-selected="true"] { color: var(--fg); border-color: var(--accent); }
+  .bar { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 14px 0; border-bottom: 1px solid var(--line);
+    display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  input[type=search] { flex: 1 1 260px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--card); color: var(--fg); font: inherit; }
+  select { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--fg);
+    font: inherit; }
+  label.tog { font-size: 14px; color: var(--dim); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+  .count { font-size: 13px; color: var(--dim); margin-left: auto; }
+  section h2 { font-size: 22px; margin: 34px 0 4px; letter-spacing: -0.01em; }
+  section .intro { color: var(--dim); margin: 0 0 8px; }
+  h3 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--dim); margin: 22px 0 8px;
+    font-weight: 600; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+    display: flex; flex-direction: column; gap: 6px; }
+  .card a.name { font-weight: 600; text-decoration: none; }
+  .card a.name:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .card .by { color: var(--dim); font-weight: 400; font-size: 13px; }
+  .card p { margin: 0; font-size: 14px; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; font-size: 12px; color: var(--dim); }
+  .chips span { background: var(--chip); border-radius: 999px; padding: 1px 8px; }
+  .chips .pick { color: var(--pick); }
+  .path { border: 1px solid var(--line); border-radius: 10px; background: var(--card); padding: 18px 20px; margin: 18px 0; }
+  .path h2 { margin: 0 0 4px; font-size: 20px; }
+  .path ol { margin: 10px 0 0; padding-left: 20px; }
+  .path li { margin: 8px 0; }
+  .path li a { text-decoration: underline; text-underline-offset: 3px; }
+  .empty { color: var(--dim); padding: 40px 0; }
+  footer { color: var(--dim); font-size: 13px; padding: 40px 0 60px; border-top: 1px solid var(--line); margin-top: 40px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>{{TITLE}}</h1>
+    <p class="tag">{{TAGLINE}}</p>
+    <p>{{SUMMARY}}</p>
+    <div class="meta">
+      <span>{{COUNT}} resources</span><span>links checked weekly</span><span>built {{BUILT}}</span>
+      <a href="{{REPO_URL}}">GitHub</a><a href="catalog.json">catalog.json</a><a href="llms.txt">llms.txt</a>
+      <a href="{{REPO_URL}}/issues/new/choose">Suggest a resource</a>
+    </div>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-list" aria-selected="true">Browse</button>
+    <button role="tab" id="tab-paths" aria-selected="false">Start here</button>
+  </div>
+
+  <div id="view-list">
+    <div class="bar">
+      <input type="search" id="q" placeholder="Search names and descriptions  ( / )" aria-label="Search">
+      <select id="sec" aria-label="Section"><option value="">All sections</option></select>
+      <select id="price" aria-label="Price">
+        <option value="">Any price</option><option value="nopay">Free or open source</option>
+        <option value="open-source">Open source</option><option value="free">Free</option>
+        <option value="freemium">Freemium</option><option value="paid">Paid</option>
+      </select>
+      <select id="level" aria-label="Level">
+        <option value="">Any level</option><option>beginner</option><option>intermediate</option><option>advanced</option>
+      </select>
+      <label class="tog"><input type="checkbox" id="ai"> AI only</label>
+      <label class="tog"><input type="checkbox" id="picks"> Top picks</label>
+      <span class="count" id="count"></span>
+    </div>
+    <div id="list"></div>
+  </div>
+
+  <div id="view-paths" hidden></div>
+
+  <footer>
+    Released under CC0. Generated from the YAML in the repository; edit it there or use the suggestion form.
+  </footer>
+</div>
+
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+(() => {
+  const cat = JSON.parse(document.getElementById("data").textContent);
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const k = (n) => (n >= 1000 ? (n / 1000).toFixed(1).replace(".0", "") + "k" : String(n));
+  const byName = Object.fromEntries(cat.entries.map((e) => [e.name, e]));
+
+  for (const s of cat.sections) $("sec").insertAdjacentHTML("beforeend", `<option value="${esc(s.id)}">${esc(s.title)}</option>`);
+
+  // Filters live in the address, so a filtered view can be shared.
+  const params = new URLSearchParams(location.hash.slice(1));
+  for (const id of ["q", "sec", "price", "level"]) if (params.get(id)) $(id).value = params.get(id);
+  for (const id of ["ai", "picks"]) $(id).checked = params.get(id) === "1";
+
+  function card(e) {
+    const by = [e.author, e.year].filter(Boolean).join(", ");
+    const chips = [e.price, e.ai ? "AI" : "", e.level || "", e.stars ? "★ " + k(e.stars) : ""].filter(Boolean)
+      .map((c) => `<span>${esc(c)}</span>`).join("");
+    return `<div class="card"><a class="name" href="${esc(e.url)}" rel="noopener">${esc(e.name)}${by ? ` <span class="by">${esc(by)}</span>` : ""}</a>
+      <p>${esc(e.desc)}</p><div class="chips">${e.pick ? '<span class="pick">top pick</span>' : ""}${chips}</div></div>`;
+  }
+
+  function render() {
+    const q = $("q").value.trim().toLowerCase(), sec = $("sec").value, price = $("price").value, level = $("level").value;
+    const ai = $("ai").checked, picks = $("picks").checked;
+    const p = new URLSearchParams();
+    for (const [key, v] of [["q", q], ["sec", sec], ["price", price], ["level", level], ["ai", ai ? "1" : ""], ["picks", picks ? "1" : ""]]) if (v) p.set(key, v);
+    history.replaceState(null, "", p.toString() ? "#" + p : location.pathname);
+    const words = q.split(/\s+/).filter(Boolean);
+    const hit = (e) =>
+      (!sec || e.section === sec) &&
+      (!price || (price === "nopay" ? e.price === "free" || e.price === "open-source" : e.price === price)) &&
+      (!level || e.level === level) && (!ai || e.ai) && (!picks || e.pick) &&
+      words.every((w) => `${e.name} ${e.desc} ${e.sub} ${e.author || ""}`.toLowerCase().includes(w));
+    let shown = 0, out = "";
+    for (const s of cat.sections) {
+      const es = cat.entries.filter((e) => e.section === s.id && hit(e));
+      if (!es.length) continue;
+      shown += es.length;
+      out += `<section id="${esc(s.id)}"><h2>${esc(s.title)}</h2><p class="intro">${esc(s.intro)}</p>`;
+      for (const sub of s.subsections) {
+        const group = es.filter((e) => e.sub === sub).sort((a, b) => (b.pick ? 1 : 0) - (a.pick ? 1 : 0));
+        if (group.length) out += `<h3>${esc(sub)}</h3><div class="grid">${group.map(card).join("")}</div>`;
+      }
+      out += "</section>";
+    }
+    $("list").innerHTML = out || '<p class="empty">Nothing matches. Try fewer words or clear a filter.</p>';
+    $("count").textContent = `${shown} of ${cat.entries.length}`;
+  }
+
+  function paths() {
+    $("view-paths").innerHTML = (cat.paths || []).map((p) => `<div class="path"><h2>${esc(p.title)}</h2><p>${esc(p.who)}</p><ol>${
+      p.steps.map((st) => `<li><strong>${esc(st.title)}.</strong> ${esc(st.note)} ${
+        (st.items || []).filter((i) => byName[i]).map((i) => `<a href="${esc(byName[i].url)}" rel="noopener">${esc(i)}</a>`).join(", ")}</li>`).join("")
+    }</ol></div>`).join("") || '<p class="empty">The recipes are on their way.</p>';
+  }
+
+  function tab(which) {
+    $("tab-list").setAttribute("aria-selected", which === "list");
+    $("tab-paths").setAttribute("aria-selected", which === "paths");
+    $("view-list").hidden = which !== "list";
+    $("view-paths").hidden = which !== "paths";
+  }
+  $("tab-list").onclick = () => tab("list");
+  $("tab-paths").onclick = () => tab("paths");
+  for (const id of ["q", "sec", "price", "level", "ai", "picks"]) $(id).addEventListener("input", render);
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key === "/" && document.activeElement !== $("q")) { ev.preventDefault(); tab("list"); $("q").focus(); }
+  });
+  render();
+  paths();
+})();
+</script>
+</body>
+</html>

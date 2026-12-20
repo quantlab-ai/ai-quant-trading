@@ -1,0 +1,262 @@
+id: agents
+title: AI agents for trading and research
+order: 1
+intro: Open-source agent frameworks, research assistants and factor-discovery loops that put LLMs to work on market analysis
+  and strategy research.
+subsections:
+- Multi-agent trading frameworks
+- Research and analyst agents
+- Autonomous factor and strategy discovery
+- Agent building blocks and testbeds
+entries:
+- name: TradingAgents
+  url: https://github.com/TauricResearch/TradingAgents
+  sub: Multi-agent trading frameworks
+  desc: Multi-agent LLM framework where analyst, researcher, trader and risk roles debate before a trade; a readable starting
+    point for agentic trading research.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: TauricResearch/TradingAgents
+- name: TradingAgents-CN
+  url: https://github.com/hsliuping/TradingAgents-CN
+  sub: Multi-agent trading frameworks
+  desc: Chinese-language extension of TradingAgents for A-share research, with local data sources and Chinese LLMs; Apache
+    core plus a source-available app layer.
+  price: free
+  level: intermediate
+  ai: true
+  repo: hsliuping/TradingAgents-CN
+- name: AI Hedge Fund
+  url: https://github.com/virattt/ai-hedge-fund
+  sub: Multi-agent trading frameworks
+  desc: Educational project where LLM agents modelled on investor styles produce signals that a portfolio agent combines;
+    paper trading and backtests only.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: virattt/ai-hedge-fund
+- name: ContestTrade
+  url: https://github.com/FinStep-AI/ContestTrade
+  sub: Multi-agent trading frameworks
+  desc: Event-driven stock-selection system in which data and research agent teams compete internally and only the top-scoring
+    signals reach the final portfolio.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: FinStep-AI/ContestTrade
+- name: ValueCell
+  url: https://github.com/ValueCell-ai/valuecell
+  sub: Multi-agent trading frameworks
+  desc: Self-hosted multi-agent platform with research, news and strategy agents that can be pointed at equities or crypto
+    and different LLM providers.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: ValueCell-ai/valuecell
+- name: FinRobot
+  url: https://github.com/AI4Finance-Foundation/FinRobot
+  sub: Research and analyst agents
+  desc: Agent platform for financial analysis that chains LLM agents to pull data, run analysis and draft equity research
+    reports.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: AI4Finance-Foundation/FinRobot
+- name: Dexter
+  url: https://github.com/virattt/dexter
+  sub: Research and analyst agents
+  desc: Command-line agent that plans and runs multi-step research on companies using financial statement data, then checks
+    its own answers.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: virattt/dexter
+- name: Claude for Financial Services
+  url: https://github.com/anthropics/financial-services
+  sub: Research and analyst agents
+  desc: Anthropic's reference agents, skills and data connectors for equity research, modelling and fund operations; runs
+    as Claude plugins or Managed Agents.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: anthropics/financial-services
+- name: GPT Researcher
+  url: https://github.com/assafelovic/gpt-researcher
+  sub: Research and analyst agents
+  desc: Agent that plans sub-questions, searches the web and local documents, and writes a long research report with citations;
+    works with most LLM providers.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: assafelovic/gpt-researcher
+- name: STORM
+  url: https://github.com/stanford-oval/storm
+  sub: Research and analyst agents
+  desc: Stanford system that researches a topic from several simulated perspectives and writes a cited, outline-first report;
+    useful for sector and theme primers.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: stanford-oval/storm
+- name: Fincept Terminal
+  url: https://github.com/Fincept-Corporation/FinceptTerminal
+  sub: Research and analyst agents
+  desc: AGPL desktop finance terminal that combines market and economic data, analytics and LLM agents in one application.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: Fincept-Corporation/FinceptTerminal
+- name: alphaXiv
+  url: https://www.alphaxiv.org/
+  sub: Research and analyst agents
+  desc: arXiv front end with discussion threads and an AI assistant that answers questions about a paper; handy for working
+    through q-fin and ML papers.
+  price: free
+  level: beginner
+  ai: true
+- name: NotebookLM
+  url: https://notebooklm.google/
+  sub: Research and analyst agents
+  desc: Google tool that answers questions grounded only in the PDFs and notes you upload, with citations back to the source
+    passages.
+  price: freemium
+  level: beginner
+  ai: true
+- name: Elicit
+  url: https://elicit.com/
+  sub: Research and analyst agents
+  desc: Literature search assistant that finds papers and extracts methods and results into a table; the free plan covers
+    search and summaries.
+  price: freemium
+  level: beginner
+  ai: true
+- name: RD-Agent
+  url: https://github.com/microsoft/RD-Agent
+  sub: Autonomous factor and strategy discovery
+  desc: Microsoft's agent that proposes factors and models, writes the code, and tests them in Qlib in a loop; includes the
+    RD-Agent-Quant scenario.
+  price: open-source
+  level: advanced
+  ai: true
+  pick: true
+  repo: microsoft/RD-Agent
+- name: QuantaAlpha
+  url: https://github.com/QuantaAlpha/QuantaAlpha
+  sub: Autonomous factor and strategy discovery
+  desc: Factor-mining framework that evolves LLM research trajectories (hypothesis, code, backtest) and recombines the
+    best ones; you supply a research direction.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: QuantaAlpha/QuantaAlpha
+- name: AlphaAgent
+  url: https://github.com/RndmVariableQ/AlphaAgent
+  sub: Autonomous factor and strategy discovery
+  desc: A-share factor research framework with a factor DSL, IC and turnover reports, and optional LLM agents that propose
+    and refine factor expressions.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: RndmVariableQ/AlphaAgent
+- name: AlphaGen
+  url: https://github.com/ICT-FinD-Lab/alphagen
+  sub: Autonomous factor and strategy discovery
+  desc: Reinforcement-learning search for sets of formulaic alpha factors that work well together, with an LLM-assisted
+    variant; built on Qlib data.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: ICT-FinD-Lab/alphagen
+- name: LangGraph
+  url: https://github.com/langchain-ai/langgraph
+  sub: Agent building blocks and testbeds
+  desc: Library for building agents as explicit state graphs with checkpoints and human review steps; suits research
+    pipelines that must be reproducible.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: langchain-ai/langgraph
+- name: OpenAI Agents SDK
+  url: https://github.com/openai/openai-agents-python
+  sub: Agent building blocks and testbeds
+  desc: OpenAI's lightweight Python SDK for agents with tools, handoffs between agents, guardrails and tracing; works with
+    other model providers too.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: openai/openai-agents-python
+- name: Claude Agent SDK
+  url: https://github.com/anthropics/claude-agent-sdk-python
+  sub: Agent building blocks and testbeds
+  desc: Python SDK that exposes the Claude Code agent loop, tools and MCP support for building your own research or data
+    agents.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: anthropics/claude-agent-sdk-python
+- name: Microsoft Agent Framework
+  url: https://github.com/microsoft/agent-framework
+  sub: Agent building blocks and testbeds
+  desc: Microsoft's successor to AutoGen and Semantic Kernel for building agents and multi-agent workflows in Python and
+    .NET.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: microsoft/agent-framework
+- name: CrewAI
+  url: https://github.com/crewAIInc/crewAI
+  sub: Agent building blocks and testbeds
+  desc: Python framework for role-based agent teams with tasks and flows; a common base for analyst-desk style prototypes.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: crewAIInc/crewAI
+- name: PydanticAI
+  url: https://github.com/pydantic/pydantic-ai
+  sub: Agent building blocks and testbeds
+  desc: Agent framework from the Pydantic team with typed, validated outputs; useful when an agent must return structured
+    numbers rather than prose.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: pydantic/pydantic-ai
+- name: smolagents
+  url: https://github.com/huggingface/smolagents
+  sub: Agent building blocks and testbeds
+  desc: Hugging Face's small agent library in which the model writes and runs Python code as its actions; easy to read and
+    to run with open models.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: huggingface/smolagents
+- name: DSPy
+  url: https://github.com/stanfordnlp/dspy
+  sub: Agent building blocks and testbeds
+  desc: Stanford framework that compiles LLM pipelines from typed modules and tunes prompts against a metric you define,
+    instead of hand-editing prompts.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: stanfordnlp/dspy
+- name: Agno
+  url: https://github.com/agno-agi/agno
+  sub: Agent building blocks and testbeds
+  desc: Python framework and runtime for agents with memory, knowledge bases and tools, including ready-made finance data
+    toolkits.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: agno-agi/agno
+- name: MarS
+  url: https://github.com/microsoft/MarS
+  sub: Agent building blocks and testbeds
+  desc: Microsoft's market simulator driven by a generative order-level model, for testing strategies and agents against realistic
+    simulated order flow.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: microsoft/MarS

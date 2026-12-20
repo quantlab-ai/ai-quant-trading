@@ -1,0 +1,76 @@
+name: Suggest a resource
+description: Propose a tool, model, agent, dataset, paper or data source for the list.
+title: "Suggest: "
+labels: [suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Each one is read by a person, usually within a week. Accepted suggestions are turned into a pull request automatically.
+        What gets in: see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md). In short, live, current, genuinely useful to someone heading into or working in quant, described factually.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: QuantLib
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: The canonical HTTPS page, with no tracking or affiliate parameters.
+      placeholder: https://www.quantlib.org/
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - AI agents for trading and research
+        - LLMs for finance
+        - Time-series foundation models and forecasting
+        - Machine learning and reinforcement learning for trading
+        - MCP servers and AI data connectors
+        - AI coding workflow for quants
+        - Benchmarks, datasets and evaluation
+        - Papers
+        - Core quant stack
+        - Market data
+        - Follow
+    validations:
+      required: true
+  - type: input
+    id: sub
+    attributes:
+      label: Subsection
+      description: Which subsection it belongs in, as named on the list.
+    validations:
+      required: true
+  - type: input
+    id: desc
+    attributes:
+      label: One-line description
+      description: What it is and who it is for, at most 160 characters, no marketing words.
+    validations:
+      required: true
+  - type: dropdown
+    id: price
+    attributes:
+      label: Price
+      options: [open-source, free, freemium, paid]
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repository (optional)
+      placeholder: lballabio/QuantLib
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: What makes it one of the better options in its niche. Mention any connection you have to it.
+    validations:
+      required: true

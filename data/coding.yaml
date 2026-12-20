@@ -1,0 +1,157 @@
+id: coding
+title: AI coding workflow for quants
+order: 6
+intro: Coding agents, notebook assistants and engineering guides for writing research and trading code with AI help.
+subsections:
+- Coding agents
+- Notebooks and data-science assistants
+- Guides to building reliable agents
+entries:
+- name: Claude Code
+  url: https://www.anthropic.com/claude-code
+  sub: Coding agents
+  desc: Anthropic's terminal coding agent that reads a repo, edits files and runs tests and scripts; suited to refactoring
+    research code and building backtests.
+  price: paid
+  level: intermediate
+  ai: true
+  pick: true
+  repo: anthropics/claude-code
+- name: Codex CLI
+  url: https://github.com/openai/codex
+  sub: Coding agents
+  desc: OpenAI's open-source terminal coding agent that runs locally in a sandbox; needs a ChatGPT plan or API key.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: openai/codex
+- name: Gemini CLI
+  url: https://github.com/google-gemini/gemini-cli
+  sub: Coding agents
+  desc: Google's open-source terminal agent for Gemini models, with a free usage allowance on a personal Google account.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: google-gemini/gemini-cli
+- name: Cursor
+  url: https://cursor.com/
+  sub: Coding agents
+  desc: VS Code-based editor with inline completion and an agent mode across the codebase; free tier with limited requests,
+    paid plans for heavy use.
+  price: freemium
+  level: beginner
+  ai: true
+- name: GitHub Copilot
+  url: https://github.com/features/copilot
+  sub: Coding agents
+  desc: Code completion and chat inside VS Code, JetBrains and Jupyter; free tier with monthly limits and free Pro access
+    for verified students.
+  price: freemium
+  level: beginner
+  ai: true
+- name: Aider
+  url: https://github.com/Aider-AI/aider
+  sub: Coding agents
+  desc: Terminal pair-programming tool that edits files in a git repo and commits each change; works with most model providers
+    or local models.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: Aider-AI/aider
+- name: OpenHands
+  url: https://github.com/OpenHands/OpenHands
+  sub: Coding agents
+  desc: Open-source coding agent that works in a sandboxed container, with a local GUI, CLI and hosted option; runs with any
+    major model provider.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: OpenHands/OpenHands
+- name: Jupyter AI
+  url: https://github.com/jupyterlab/jupyter-ai
+  sub: Notebooks and data-science assistants
+  desc: JupyterLab extension that adds a chat panel and %%ai magics so you can generate and explain code inside research notebooks.
+  price: open-source
+  level: beginner
+  ai: true
+  pick: true
+  repo: jupyterlab/jupyter-ai
+- name: marimo
+  url: https://github.com/marimo-team/marimo
+  sub: Notebooks and data-science assistants
+  desc: Reactive Python notebook stored as plain .py files, with built-in AI cell generation and chat; avoids the hidden-state
+    bugs of classic notebooks.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: marimo-team/marimo
+- name: Positron
+  url: https://github.com/posit-dev/positron
+  sub: Notebooks and data-science assistants
+  desc: Posit's data-science IDE for Python and R with a data explorer and Positron Assistant for LLM chat and edits; source-available
+    and free.
+  price: free
+  level: beginner
+  ai: true
+  repo: posit-dev/positron
+- name: Google Colab
+  url: https://colab.research.google.com/
+  sub: Notebooks and data-science assistants
+  desc: Hosted Jupyter notebooks with Gemini code help and a data-science agent that plans and runs analyses; free GPUs with
+    usage limits.
+  price: freemium
+  level: beginner
+  ai: true
+- name: Building effective agents
+  url: https://www.anthropic.com/engineering/building-effective-agents
+  sub: Guides to building reliable agents
+  desc: Anthropic engineering essay on when to use fixed workflows versus agents, with patterns that apply to research and
+    data pipelines.
+  price: free
+  level: beginner
+  ai: true
+  pick: true
+  year: 2024
+  author: Erik Schluntz and Barry Zhang
+- name: Claude Code best practices
+  url: https://www.anthropic.com/engineering/claude-code-best-practices
+  sub: Guides to building reliable agents
+  desc: Practical guide to agentic coding (plan first, test-driven loops, context files) that carries over to any coding agent.
+  price: free
+  level: beginner
+  ai: true
+- name: Writing effective tools for agents
+  url: https://www.anthropic.com/engineering/writing-tools-for-agents
+  sub: Guides to building reliable agents
+  desc: Anthropic guide to designing, testing and refining the tools an agent calls; relevant when wrapping a data API or
+    backtester for a model.
+  price: free
+  level: intermediate
+  ai: true
+  year: 2025
+- name: A practical guide to building agents
+  url: https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/
+  sub: Guides to building reliable agents
+  desc: OpenAI guide covering when an agent is worth it, model and tool choices, orchestration patterns and guardrails.
+  price: free
+  level: beginner
+  ai: true
+  year: 2025
+- name: 12-Factor Agents
+  url: https://github.com/humanlayer/12-factor-agents
+  sub: Guides to building reliable agents
+  desc: Principles for production LLM software (own your prompts, own your control flow, keep agents small) written from
+    building agents for customers.
+  price: free
+  level: intermediate
+  ai: true
+  repo: humanlayer/12-factor-agents
+- name: AGENTS.md
+  url: https://agents.md/
+  sub: Guides to building reliable agents
+  desc: Open format for a repository file that tells coding agents how to build, test and follow conventions; read by Codex,
+    Cursor and others.
+  price: free
+  level: beginner
+  ai: true

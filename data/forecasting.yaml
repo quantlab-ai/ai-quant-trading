@@ -1,0 +1,219 @@
+id: forecasting
+title: Time-series foundation models and forecasting
+order: 3
+intro: Pretrained forecasting models, the libraries that train and compare them, and models built for market data.
+subsections:
+- Foundation models
+- Finance-specific time-series models
+- Forecasting libraries
+entries:
+- name: Chronos
+  url: https://github.com/amazon-science/chronos-forecasting
+  sub: Foundation models
+  desc: Amazon's pretrained time-series forecasting models (Chronos, Chronos-Bolt, Chronos-2) that give zero-shot probabilistic
+    forecasts from a few lines of Python.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: amazon-science/chronos-forecasting
+- name: TimesFM
+  url: https://github.com/google-research/timesfm
+  sub: Foundation models
+  desc: Google Research's decoder-only forecasting model with released checkpoints; a common zero-shot baseline to compare
+    against your own return or volume models.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: google-research/timesfm
+- name: Moirai (uni2ts)
+  url: https://github.com/SalesforceAIResearch/uni2ts
+  sub: Foundation models
+  desc: Salesforce library for training and running Moirai, a universal forecasting transformer that handles any frequency
+    and multiple covariates.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: SalesforceAIResearch/uni2ts
+- name: Time-MoE
+  url: https://github.com/Time-MoE/Time-MoE
+  sub: Foundation models
+  desc: Mixture-of-experts forecasting models scaled to billions of parameters (ICLR 2025), with weights and fine-tuning scripts.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: Time-MoE/Time-MoE
+- name: Granite Time Series (TinyTimeMixer)
+  url: https://github.com/ibm-granite/granite-tsfm
+  sub: Foundation models
+  desc: IBM's compact pretrained forecasters (under a few million parameters) that run fast on CPU, useful when latency or
+    compute budget matters.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: ibm-granite/granite-tsfm
+- name: TimeGPT (Nixtla)
+  url: https://github.com/Nixtla/nixtla
+  sub: Foundation models
+  desc: Python SDK for Nixtla's hosted TimeGPT forecasting model; the SDK is open but forecasts go through a paid API with
+    a limited free trial.
+  price: freemium
+  level: beginner
+  ai: true
+  repo: Nixtla/nixtla
+- name: Lag-Llama
+  url: https://github.com/time-series-foundation-models/lag-llama
+  sub: Foundation models
+  desc: Early open decoder-only model for probabilistic univariate forecasting that uses lagged values as features; weights
+    and fine-tuning code included.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: time-series-foundation-models/lag-llama
+- name: MOMENT
+  url: https://github.com/moment-timeseries-foundation-model/moment
+  sub: Foundation models
+  desc: Family of open time-series models from CMU that cover forecasting, classification, anomaly detection and imputation
+    with one pretrained backbone.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: moment-timeseries-foundation-model/moment
+- name: Timer and Sundial (THUML)
+  url: https://github.com/thuml/Large-Time-Series-Model
+  sub: Foundation models
+  desc: Tsinghua code and checkpoints for Timer, Timer-XL and Sundial, generative forecasting models loadable through Hugging
+    Face transformers.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: thuml/Large-Time-Series-Model
+- name: TiRex
+  url: https://github.com/NX-AI/tirex
+  sub: Foundation models
+  desc: Small xLSTM-based zero-shot forecaster from NXAI with reported strong GIFT-Eval results at short and long horizons; weights
+    under the NXAI community licence.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: NX-AI/tirex
+- name: TabPFN-TS
+  url: https://github.com/PriorLabs/tabpfn-time-series
+  sub: Foundation models
+  desc: Treats forecasting as tabular regression with the pretrained TabPFN model, so calendar and exogenous features plug
+    in directly with no training.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: PriorLabs/tabpfn-time-series
+- name: Kronos
+  url: https://github.com/shiyu-coder/Kronos
+  sub: Finance-specific time-series models
+  desc: Foundation model pretrained on candlestick (OHLCV) data from many exchanges, with code to forecast bars and fine-tune
+    on your own market.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: shiyu-coder/Kronos
+- name: FinCast
+  url: https://github.com/vincent05r/FinCast-fts
+  sub: Finance-specific time-series models
+  desc: Decoder-only mixture-of-experts forecaster trained on about 20 billion financial time points (CIKM 2025), with weights
+    and fine-tuning code.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: vincent05r/FinCast-fts
+- name: Darts
+  url: https://github.com/unit8co/darts
+  sub: Forecasting libraries
+  desc: Forecasting library with one API over ARIMA, gradient boosting and deep models, plus backtesting helpers for time-series
+    validation.
+  price: open-source
+  level: beginner
+  ai: true
+  pick: true
+  repo: unit8co/darts
+- name: NeuralForecast
+  url: https://github.com/Nixtla/neuralforecast
+  sub: Forecasting libraries
+  desc: Nixtla's library of neural forecasters (N-BEATS, NHITS, PatchTST, TFT and others) with a scikit-learn style interface.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: Nixtla/neuralforecast
+- name: StatsForecast
+  url: https://github.com/Nixtla/statsforecast
+  sub: Forecasting libraries
+  desc: Fast ARIMA, ETS, Theta and GARCH implementations compiled with Numba; the statistical baselines any neural forecast
+    should beat.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: Nixtla/statsforecast
+- name: MLForecast
+  url: https://github.com/Nixtla/mlforecast
+  sub: Forecasting libraries
+  desc: Builds lag and rolling-window features and fits LightGBM, XGBoost or any scikit-learn model across many series at
+    once.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: Nixtla/mlforecast
+- name: AutoGluon
+  url: https://github.com/autogluon/autogluon
+  sub: Forecasting libraries
+  desc: AutoML library whose tabular and time-series modules build strong ensembles quickly; good for baselines in competitions
+    and research.
+  price: open-source
+  level: beginner
+  ai: true
+  pick: true
+  repo: autogluon/autogluon
+- name: sktime
+  url: https://github.com/sktime/sktime
+  sub: Forecasting libraries
+  desc: Unified scikit-learn style interface for forecasting, classification and transformations, with wrappers for several
+    foundation models.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: sktime/sktime
+- name: GluonTS
+  url: https://github.com/awslabs/gluonts
+  sub: Forecasting libraries
+  desc: AWS toolkit for probabilistic deep forecasting (DeepAR and others) with dataset loaders and evaluation metrics; Lag-Llama
+    builds on it.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: awslabs/gluonts
+- name: PyTorch Forecasting
+  url: https://github.com/sktime/pytorch-forecasting
+  sub: Forecasting libraries
+  desc: PyTorch Lightning implementations of the Temporal Fusion Transformer, N-BEATS and DeepAR with data loaders for panels
+    of series.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: sktime/pytorch-forecasting
+- name: Time-Series-Library (TSLib)
+  url: https://github.com/thuml/Time-Series-Library
+  sub: Forecasting libraries
+  desc: Research codebase with dozens of deep time-series architectures (PatchTST, iTransformer, TimesNet and others) under
+    one training script.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: thuml/Time-Series-Library
+- name: skforecast
+  url: https://github.com/skforecast/skforecast
+  sub: Forecasting libraries
+  desc: Turns any scikit-learn regressor into a recursive or direct multi-step forecaster, with backtesting and prediction
+    intervals.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: skforecast/skforecast

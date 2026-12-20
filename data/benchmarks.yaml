@@ -1,0 +1,230 @@
+id: benchmarks
+title: Benchmarks, datasets and evaluation
+order: 7
+intro: Benchmarks for finance LLMs, agents and forecasting models, labelled finance text, and the tools and papers for catching
+  look-ahead bias and backtest overfitting.
+subsections:
+- LLM and agent benchmarks
+- Time-series forecasting benchmarks
+- Finance text datasets
+- Look-ahead bias, leakage and overfitting
+entries:
+- name: FinanceBench
+  url: https://github.com/patronus-ai/financebench
+  sub: LLM and agent benchmarks
+  desc: Open sample of questions on public company filings with answers and evidence pages, for testing retrieval and LLM
+    answers over 10-Ks.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: patronus-ai/financebench
+- name: 'FinBen: A Holistic Financial Benchmark for LLMs'
+  url: https://arxiv.org/abs/2402.12659
+  sub: LLM and agent benchmarks
+  desc: Benchmark of dozens of financial datasets across extraction, analysis, forecasting and trading tasks for comparing
+    LLMs.
+  price: free
+  level: intermediate
+  ai: true
+  year: 2024
+  author: Qianqian Xie et al.
+- name: Finance Agent Benchmark
+  url: https://www.vals.ai/benchmarks/finance_agent
+  sub: LLM and agent benchmarks
+  desc: Vals AI leaderboard scoring LLM agents on analyst-style research tasks using web search and SEC EDGAR tools; harness
+    code is on GitHub.
+  price: free
+  level: intermediate
+  ai: true
+- name: Open Financial LLM Leaderboard
+  url: https://huggingface.co/spaces/finosfoundation/Open-Financial-LLM-Leaderboard
+  sub: LLM and agent benchmarks
+  desc: Hugging Face leaderboard ranking open and closed models on financial extraction, QA, sentiment and forecasting tasks.
+  price: free
+  level: beginner
+  ai: true
+- name: FinMTEB
+  url: https://github.com/yixuantt/FinMTEB
+  sub: LLM and agent benchmarks
+  desc: Finance version of the MTEB embedding benchmark, for choosing an embedding model for retrieval over filings and news.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: yixuantt/FinMTEB
+- name: InvestorBench
+  url: https://arxiv.org/abs/2412.18174
+  sub: LLM and agent benchmarks
+  desc: Benchmark of LLM agents making buy, hold and sell decisions on stocks, crypto and ETFs, comparing many backbone models
+    in one harness.
+  price: free
+  level: intermediate
+  ai: true
+  year: 2024
+  author: Haohang Li et al.
+- name: StockBench
+  url: https://github.com/ChenYXxxx/stockbench
+  sub: LLM and agent benchmarks
+  desc: Multi-month daily trading benchmark for LLM agents on Dow stocks, using only data after model cutoffs to avoid contamination.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: ChenYXxxx/stockbench
+- name: LiveTradeBench
+  url: https://arxiv.org/abs/2511.03628
+  sub: LLM and agent benchmarks
+  desc: Evaluates LLM agents allocating portfolios on live streamed prices and news, so results cannot come from memorised
+    history.
+  price: free
+  level: intermediate
+  ai: true
+  year: 2025
+  author: Haofei Yu et al.
+- name: GIFT-Eval
+  url: https://github.com/SalesforceAIResearch/gift-eval
+  sub: Time-series forecasting benchmarks
+  desc: Benchmark and leaderboard for time-series foundation models across domains and frequencies, with a held-out pretraining
+    split.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: SalesforceAIResearch/gift-eval
+- name: fev-bench
+  url: https://github.com/autogluon/fev
+  sub: Time-series forecasting benchmarks
+  desc: AutoGluon's forecasting benchmark and library with covariate-rich tasks, bootstrap confidence intervals and a public
+    leaderboard.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: autogluon/fev
+- name: TFB
+  url: https://github.com/decisionintelligence/TFB
+  sub: Time-series forecasting benchmarks
+  desc: Benchmark comparing statistical, machine learning and deep forecasters on a common pipeline across many domains, including
+    stocks.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: decisionintelligence/TFB
+- name: Monash Time Series Forecasting Archive
+  url: https://forecastingdata.org/
+  sub: Time-series forecasting benchmarks
+  desc: Collection of about 30 public forecasting datasets with baseline results; part of the pretraining and evaluation
+    data of most foundation models.
+  price: free
+  level: beginner
+  ai: true
+- name: Financial PhraseBank
+  url: https://huggingface.co/datasets/takala/financial_phrasebank
+  sub: Finance text datasets
+  desc: About 5,000 financial news sentences labelled positive, negative or neutral by annotators; the standard set for finance
+    sentiment.
+  price: free
+  level: beginner
+  ai: true
+- name: FNSPID
+  url: https://github.com/Zdong104/FNSPID_Financial_News_Dataset
+  sub: Finance text datasets
+  desc: Large dataset aligning financial news articles with stock prices over time, for building and testing news-driven
+    forecasts.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: Zdong104/FNSPID_Financial_News_Dataset
+- name: FinQA
+  url: https://github.com/czyssrs/FinQA
+  sub: Finance text datasets
+  desc: Classic (2021) dataset of numerical reasoning questions over earnings report tables and text; still widely used to
+    test LLM arithmetic.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: czyssrs/FinQA
+- name: TAT-QA
+  url: https://github.com/NExTplusplus/TAT-QA
+  sub: Finance text datasets
+  desc: Question answering over hybrid table-and-text passages from annual reports, requiring arithmetic and counting.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: NExTplusplus/TAT-QA
+- name: Trillion Dollar Words
+  url: https://github.com/gtfintechlab/fomc-hawkish-dovish
+  sub: Finance text datasets
+  desc: FOMC statements, minutes and speeches labelled hawkish or dovish, with models and a market analysis of the resulting
+    measure.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: gtfintechlab/fomc-hawkish-dovish
+- name: Assessing Look-Ahead Bias in GPT Sentiment Predictions
+  url: https://arxiv.org/abs/2309.17322
+  sub: Look-ahead bias, leakage and overfitting
+  desc: Shows how an LLM's training data can leak future knowledge into backtests and proposes anonymisation to test for it;
+    read before trusting LLM backtests.
+  price: free
+  level: intermediate
+  ai: true
+  pick: true
+  year: 2023
+  author: Paul Glasserman et al.
+- name: "The Memorization Problem: Can We Trust LLMs' Economic Forecasts?"
+  url: https://arxiv.org/abs/2504.14765
+  sub: Look-ahead bias, leakage and overfitting
+  desc: Finds LLMs recall exact pre-cutoff economic values, returns and headlines, and that masking or prompting does not stop
+    it.
+  price: free
+  level: intermediate
+  ai: true
+  year: 2025
+  author: Alejandro Lopez-Lira et al.
+- name: Chronologically Consistent Large Language Models
+  url: https://arxiv.org/abs/2502.21206
+  sub: Look-ahead bias, leakage and overfitting
+  desc: ChronoBERT and ChronoGPT, trained only on text available up to each date, giving point-in-time models for leakage-free backtests.
+  price: free
+  level: advanced
+  ai: true
+  year: 2025
+  author: Songrun He et al.
+- name: Time Machine GPT
+  url: https://arxiv.org/abs/2404.18543
+  sub: Look-ahead bias, leakage and overfitting
+  desc: Series of point-in-time language models, each trained only on text before its cutoff year, released for testing look-ahead
+    bias.
+  price: free
+  level: advanced
+  ai: true
+  year: 2024
+  author: Felix Drinkall et al.
+- name: The Probability of Backtest Overfitting
+  url: https://doi.org/10.21314/JCF.2016.322
+  sub: Look-ahead bias, leakage and overfitting
+  desc: Defines combinatorially symmetric cross-validation to estimate how likely a selected strategy is overfit; apply it
+    to any model search.
+  price: paid
+  level: advanced
+  ai: true
+  pick: true
+  year: 2017
+  author: David H. Bailey et al.
+- name: The Deflated Sharpe Ratio
+  url: https://doi.org/10.3905/jpm.2014.40.5.094
+  sub: Look-ahead bias, leakage and overfitting
+  desc: Adjusts a Sharpe ratio for the number of trials, skew and fat tails, so a best-of-many backtest can be judged fairly.
+  price: paid
+  level: advanced
+  ai: true
+  year: 2014
+  author: David H. Bailey, Marcos López de Prado
+- name: pypbo
+  url: https://github.com/esvhd/pypbo
+  sub: Look-ahead bias, leakage and overfitting
+  desc: Python implementation of the probability of backtest overfitting, deflated Sharpe ratio and related performance tests.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: esvhd/pypbo

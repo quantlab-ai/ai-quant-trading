@@ -1,0 +1,215 @@
+id: llms
+title: LLMs for finance
+order: 2
+intro: Finance-tuned language models, text and sentiment models, tools for turning filings into model-ready text, and recipes
+  for fine-tuning and serving your own.
+subsections:
+- Finance LLMs and fine-tunes
+- Sentiment and text models
+- Filings, earnings calls and documents
+- Fine-tuning and serving recipes
+entries:
+- name: FinGPT
+  url: https://github.com/AI4Finance-Foundation/FinGPT
+  sub: Finance LLMs and fine-tunes
+  desc: Open recipes and LoRA fine-tunes for adapting open LLMs to financial sentiment, forecasting and question answering
+    on modest hardware.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: AI4Finance-Foundation/FinGPT
+- name: 'BloombergGPT: A Large Language Model for Finance'
+  url: https://arxiv.org/abs/2303.17564
+  sub: Finance LLMs and fine-tunes
+  desc: Paper on a 50B-parameter model trained on Bloomberg's financial text plus general data; the reference point for domain-specific
+    finance LLMs.
+  price: free
+  level: intermediate
+  ai: true
+  year: 2023
+  author: Shijie Wu et al.
+- name: Fin-R1
+  url: https://github.com/SUFE-AIFLM-Lab/Fin-R1
+  sub: Finance LLMs and fine-tunes
+  desc: 7B reasoning model trained with supervised and reinforcement learning on financial reasoning traces; an example of
+    the 2025 reasoning-model approach in finance.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: SUFE-AIFLM-Lab/Fin-R1
+- name: PIXIU (FinMA and FinBen)
+  url: https://github.com/The-FinAI/PIXIU
+  sub: Finance LLMs and fine-tunes
+  desc: The FinAI group's instruction data, FinMA fine-tuned models and FinBen evaluation suite for financial NLP and prediction
+    tasks.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: The-FinAI/PIXIU
+- name: 'Open-FinLLMs: Open Multimodal Large Language Models for Financial Applications'
+  url: https://arxiv.org/abs/2408.11878
+  sub: Finance LLMs and fine-tunes
+  desc: Paper on FinLLaMA, continually pre-trained on 52B tokens of financial text, plus instruction-tuned and multimodal
+    variants and their evaluation.
+  price: free
+  level: advanced
+  ai: true
+  year: 2024
+  author: Jimin Huang et al.
+- name: Palmyra-Fin-70B-32K
+  url: https://huggingface.co/Writer/Palmyra-Fin-70B-32K
+  sub: Finance LLMs and fine-tunes
+  desc: Writer's 70B finance model with a 32K context, released as open weights under Writer's own model licence; read its
+    terms before commercial use.
+  price: free
+  level: advanced
+  ai: true
+- name: XuanYuan
+  url: https://github.com/Duxiaoman-DI/XuanYuan
+  sub: Finance LLMs and fine-tunes
+  desc: Du Xiaoman's family of Chinese finance LLMs (6B to 176B) with base, chat and reasoning versions and released weights.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: Duxiaoman-DI/XuanYuan
+- name: FinBERT
+  url: https://github.com/ProsusAI/finBERT
+  sub: Sentiment and text models
+  desc: BERT model fine-tuned for sentiment on financial news; still a cheap, fast baseline for scoring headlines before reaching
+    for a large LLM.
+  price: open-source
+  level: beginner
+  ai: true
+  pick: true
+  repo: ProsusAI/finBERT
+- name: FinBERT-tone
+  url: https://huggingface.co/yiyanghkust/finbert-tone
+  sub: Sentiment and text models
+  desc: FinBERT variant pre-trained on filings, earnings calls and analyst reports and tuned for positive, negative and neutral
+    tone in analyst text.
+  price: open-source
+  level: beginner
+  ai: true
+- name: SEC-BERT
+  url: https://huggingface.co/nlpaueb/sec-bert-base
+  sub: Sentiment and text models
+  desc: BERT models pre-trained on 10-K filings, with a variant that handles numbers better; a base for tagging or classifying
+    filing text.
+  price: open-source
+  level: intermediate
+  ai: true
+- name: DistilRoBERTa financial news sentiment
+  url: https://huggingface.co/mrm8488/distilroberta-finetuned-financial-news-sentiment-analysis
+  sub: Sentiment and text models
+  desc: Small RoBERTa model fine-tuned on Financial PhraseBank; fast enough to score large news archives on a CPU.
+  price: open-source
+  level: beginner
+  ai: true
+- name: Financial Statement Analysis with Large Language Models
+  url: https://arxiv.org/abs/2407.17866
+  sub: Filings, earnings calls and documents
+  desc: Study finding that GPT-4, given anonymised statements and chain-of-thought prompts, predicts earnings direction on
+    par with specialised ML models.
+  price: free
+  level: intermediate
+  ai: true
+  year: 2024
+  author: Alex Kim, Maximilian Muhn and Valeri Nikolaev
+- name: Docling
+  url: https://github.com/docling-project/docling
+  sub: Filings, earnings calls and documents
+  desc: IBM-started converter that turns PDFs, Word and HTML into Markdown or JSON while keeping table structure; a solid
+    first step for filings and reports.
+  price: open-source
+  level: beginner
+  ai: true
+  pick: true
+  repo: docling-project/docling
+- name: MinerU
+  url: https://github.com/opendatalab/MinerU
+  sub: Filings, earnings calls and documents
+  desc: PDF-to-Markdown and JSON extractor with layout, table and formula recognition; handles scanned annual reports and
+    research papers.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: opendatalab/MinerU
+- name: Marker
+  url: https://github.com/datalab-to/marker
+  sub: Filings, earnings calls and documents
+  desc: Fast PDF to Markdown and JSON converter with table and equation handling and an optional LLM pass for hard pages;
+    weights are free below a revenue cap.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: datalab-to/marker
+- name: Unstructured
+  url: https://github.com/Unstructured-IO/unstructured
+  sub: Filings, earnings calls and documents
+  desc: Library that partitions PDFs, HTML, emails and slides into typed elements and chunks for retrieval pipelines.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: Unstructured-IO/unstructured
+- name: EDGAR-CRAWLER
+  url: https://github.com/lefterisloukas/edgar-crawler
+  sub: Filings, earnings calls and documents
+  desc: Downloads 10-K, 10-Q and 8-K filings from EDGAR and splits them into item sections as JSON, ready for NLP work.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: lefterisloukas/edgar-crawler
+- name: Unsloth
+  url: https://github.com/unslothai/unsloth
+  sub: Fine-tuning and serving recipes
+  desc: Fine-tuning and RL library with memory-saving kernels and free notebooks, so LoRA runs on open models fit on one
+    consumer GPU.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: unslothai/unsloth
+- name: TRL
+  url: https://github.com/huggingface/trl
+  sub: Fine-tuning and serving recipes
+  desc: Hugging Face library for supervised fine-tuning, DPO and GRPO-style reinforcement learning of language models.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: huggingface/trl
+- name: LLaMA-Factory
+  url: https://github.com/hiyouga/LlamaFactory
+  sub: Fine-tuning and serving recipes
+  desc: Config-driven fine-tuning for many open model families with LoRA, QLoRA and preference training, plus a web UI.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: hiyouga/LlamaFactory
+- name: vLLM
+  url: https://github.com/vllm-project/vllm
+  sub: Fine-tuning and serving recipes
+  desc: High-throughput inference server for open models with an OpenAI-compatible API; the usual choice for batch-scoring
+    large text archives on GPUs.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: vllm-project/vllm
+- name: Ollama
+  url: https://github.com/ollama/ollama
+  sub: Fine-tuning and serving recipes
+  desc: Runs open models locally with one command and a local API; good for keeping proprietary research text off third-party
+    servers.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: ollama/ollama
+- name: llama.cpp
+  url: https://github.com/ggml-org/llama.cpp
+  sub: Fine-tuning and serving recipes
+  desc: C/C++ inference engine for quantised open models on CPUs, Apple silicon and GPUs; the engine underneath many local
+    LLM tools.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: ggml-org/llama.cpp

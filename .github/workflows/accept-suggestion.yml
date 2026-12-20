@@ -1,0 +1,49 @@
+# When a maintainer adds the "accepted" label to a suggestion, add the entry to the data and open a pull request.
+name: Accept suggestion
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  accept:
+    if: github.event.label.name == 'accepted' && contains(github.event.issue.labels.*.name, 'suggestion')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Add the entry
+        id: add
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          printf '%s' "$BODY" > issue.md
+          if python scripts/add_entry.py issue.md > result.txt 2>&1; then echo "ok=true" >> "$GITHUB_OUTPUT";
+          else echo "ok=false" >> "$GITHUB_OUTPUT"; fi
+          cat result.txt
+          rm issue.md
+      - name: Open the pull request
+        if: steps.add.outputs.ok == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: suggestion-${{ github.event.issue.number }}
+          title: "Add: ${{ github.event.issue.title }}"
+          commit-message: "Add suggestion #${{ github.event.issue.number }}"
+          body: "Closes #${{ github.event.issue.number }}."
+          add-paths: data/*.yaml
+      - name: Explain what did not fit
+        if: steps.add.outputs.ok == 'false'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          { echo "The suggestion could not be added automatically:"; echo; echo '```'; cat result.txt; echo '```';
+            echo; echo "Edit the issue to fix it, then remove and re-add the label."; } > comment.md
+          gh issue comment ${{ github.event.issue.number }} --body-file comment.md

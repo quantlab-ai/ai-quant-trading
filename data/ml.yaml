@@ -1,0 +1,257 @@
+id: ml
+title: Machine learning and reinforcement learning for trading
+order: 4
+intro: Platforms, model libraries, reinforcement learning environments and validation tools for building trading models
+  with machine learning.
+subsections:
+- Research platforms and alpha mining
+- Core model libraries
+- Reinforcement learning
+- Deep learning on prices and order books
+- Feature engineering and validation
+- Courses and books
+entries:
+- name: Qlib
+  url: https://github.com/microsoft/qlib
+  sub: Research platforms and alpha mining
+  desc: Microsoft's quant research platform with data handling, factor libraries (Alpha158/360), model zoo and backtesting
+    in one pipeline.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: microsoft/qlib
+- name: VeighNa (vn.py)
+  url: https://github.com/vnpy/vnpy
+  sub: Research platforms and alpha mining
+  desc: Python trading platform popular in China; version 4 adds vnpy.alpha for factor features, ML model training and signal
+    backtests. Docs mostly in Chinese.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: vnpy/vnpy
+- name: gplearn
+  url: https://github.com/trevorstephens/gplearn
+  sub: Research platforms and alpha mining
+  desc: Genetic programming symbolic regression with a scikit-learn API; a common way to search for formulaic alpha expressions.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: trevorstephens/gplearn
+- name: LightGBM
+  url: https://github.com/lightgbm-org/LightGBM
+  sub: Core model libraries
+  desc: Gradient-boosted trees that train fast on large tabular panels; the default model for cross-sectional return prediction
+    on stock features.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: lightgbm-org/LightGBM
+- name: XGBoost
+  url: https://github.com/dmlc/xgboost
+  sub: Core model libraries
+  desc: Gradient boosting library with GPU training and monotonic constraints, widely used alongside LightGBM for tabular
+    alpha models.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: dmlc/xgboost
+- name: scikit-learn
+  url: https://github.com/scikit-learn/scikit-learn
+  sub: Core model libraries
+  desc: Standard Python library for linear models, trees, pipelines and cross-validation; most finance ML tools follow its
+    interface.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: scikit-learn/scikit-learn
+- name: FinRL
+  url: https://github.com/AI4Finance-Foundation/FinRL
+  sub: Reinforcement learning
+  desc: Deep reinforcement learning library with market environments and tutorials for stock trading and portfolio allocation.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: AI4Finance-Foundation/FinRL
+- name: FinRL-Meta
+  url: https://github.com/AI4Finance-Foundation/FinRL-Meta
+  sub: Reinforcement learning
+  desc: Collection of market environments and data processors for FinRL, built to benchmark RL agents on stocks, crypto and
+    portfolios.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: AI4Finance-Foundation/FinRL-Meta
+- name: ElegantRL
+  url: https://github.com/AI4Finance-Foundation/ElegantRL
+  sub: Reinforcement learning
+  desc: Lightweight deep RL library with massively parallel GPU simulation, used as one of the agent back ends in FinRL.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: AI4Finance-Foundation/ElegantRL
+- name: Stable-Baselines3
+  url: https://github.com/DLR-RM/stable-baselines3
+  sub: Reinforcement learning
+  desc: Reliable PyTorch implementations of PPO, SAC, DQN and other RL algorithms; the usual agent library behind trading
+    environments.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: DLR-RM/stable-baselines3
+- name: TensorTrade
+  url: https://github.com/tensortrade-org/tensortrade
+  sub: Reinforcement learning
+  desc: Framework for building composable trading environments (exchanges, actions, rewards) for training RL agents.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: tensortrade-org/tensortrade
+- name: TradeMaster
+  url: https://github.com/TradeMaster-NTU/TradeMaster
+  sub: Reinforcement learning
+  desc: NTU platform with RL environments and algorithms for portfolio management, order execution and high-frequency trading,
+    plus evaluation tools.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: TradeMaster-NTU/TradeMaster
+- name: LOBFrame
+  url: https://github.com/FinancialComputingUCL/LOBFrame
+  sub: Deep learning on prices and order books
+  desc: UCL pipeline for processing large limit order book datasets, training deep forecasters and scoring them by trading
+    simulation. No licence file.
+  price: free
+  level: advanced
+  ai: true
+  repo: FinancialComputingUCL/LOBFrame
+- name: TLOB
+  url: https://github.com/LeonardoBerti00/TLOB
+  sub: Deep learning on prices and order books
+  desc: Transformer with dual attention for limit order book price-trend prediction, with code for FI-2010 and LOBSTER data
+    and several baselines.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: LeonardoBerti00/TLOB
+- name: DeepLOB code
+  url: https://github.com/zcakhaa/DeepLOB-Deep-Convolutional-Neural-Networks-for-Limit-Order-Books
+  sub: Deep learning on prices and order books
+  desc: Reference notebooks for the DeepLOB convolutional-LSTM order book model; a classic (last updated 2021) still used as
+    a baseline.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: zcakhaa/DeepLOB-Deep-Convolutional-Neural-Networks-for-Limit-Order-Books
+- name: Trading Momentum Transformer
+  url: https://github.com/kieranjwood/trading-momentum-transformer
+  sub: Deep learning on prices and order books
+  desc: Oxford code for deep momentum networks and the Momentum Transformer, which learn trend-following positions on futures
+    by optimising Sharpe.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: kieranjwood/trading-momentum-transformer
+- name: tsfresh
+  url: https://github.com/blue-yonder/tsfresh
+  sub: Feature engineering and validation
+  desc: Extracts hundreds of time-series features and filters them by statistical relevance tests before they reach a model.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: blue-yonder/tsfresh
+- name: Feature-engine
+  url: https://github.com/feature-engine/feature_engine
+  sub: Feature engineering and validation
+  desc: scikit-learn compatible transformers for lags, windows, encoding and feature selection that fit inside leakage-safe
+    pipelines.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: feature-engine/feature_engine
+- name: purged-cross-validation
+  url: https://github.com/eslazarev/purged-cross-validation
+  sub: Feature engineering and validation
+  desc: scikit-learn compatible purged and embargoed k-fold, combinatorial purged CV and deflated Sharpe ratio, following
+    López de Prado.
+  price: open-source
+  level: advanced
+  ai: true
+  repo: eslazarev/purged-cross-validation
+- name: SHAP
+  url: https://github.com/shap/shap
+  sub: Feature engineering and validation
+  desc: Shapley-value explanations for tree and neural models; the usual way to check which features drive a return model.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: shap/shap
+- name: Optuna
+  url: https://github.com/optuna/optuna
+  sub: Feature engineering and validation
+  desc: Hyperparameter search with pruning; log every trial, since the number of trials feeds backtest-overfitting corrections.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: optuna/optuna
+- name: MLflow
+  url: https://github.com/mlflow/mlflow
+  sub: Feature engineering and validation
+  desc: Tracks experiments, parameters, data versions and models so research runs can be reproduced and counted.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: mlflow/mlflow
+- name: Machine Learning for Trading (Stefan Jansen)
+  url: https://github.com/stefan-jansen/machine-learning-for-trading
+  sub: Courses and books
+  desc: Notebooks for the book of the same name, covering alpha factors, gradient boosting, NLP, deep learning and RL from
+    data to backtest.
+  price: open-source
+  level: intermediate
+  ai: true
+  pick: true
+  repo: stefan-jansen/machine-learning-for-trading
+  year: 2020
+  author: Stefan Jansen
+- name: Advances in Financial Machine Learning
+  url: https://www.wiley.com/en-us/Advances+in+Financial+Machine+Learning-p-9781119482086
+  sub: Courses and books
+  desc: Book on labeling, sample weights, purged cross-validation, backtest overfitting and feature importance for financial
+    data.
+  price: paid
+  level: advanced
+  ai: true
+  pick: true
+  year: 2018
+  author: Marcos López de Prado
+- name: Machine Learning for Asset Managers
+  url: https://www.cambridge.org/core/elements/machine-learning-for-asset-managers/6D9211305EA2E425D33A9F38D0AE3545
+  sub: Courses and books
+  desc: Short Cambridge Element on denoising covariance matrices, clustering, feature importance and false discoveries in
+    strategy research.
+  price: paid
+  level: advanced
+  ai: true
+  year: 2020
+  author: Marcos López de Prado
+- name: 'Machine Learning in Finance: From Theory to Practice'
+  url: https://link.springer.com/book/10.1007/978-3-030-41068-1
+  sub: Courses and books
+  desc: Graduate textbook covering Bayesian methods, neural networks and reinforcement learning with finance examples and
+    exercises.
+  price: paid
+  level: advanced
+  ai: true
+  year: 2020
+  author: Matthew F. Dixon, Igor Halperin, Paul Bilokon
+- name: Georgia Tech ML4T
+  url: https://lucylabs.gatech.edu/ml4t/
+  sub: Courses and books
+  desc: Site of Georgia Tech's CS7646 course, with the syllabus, lecture links and project specs on learners, Q-learning and
+    strategy evaluation.
+  price: free
+  level: beginner
+  ai: true

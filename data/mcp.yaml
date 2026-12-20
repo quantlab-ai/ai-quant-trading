@@ -1,0 +1,252 @@
+id: mcp
+title: MCP servers and AI data connectors
+order: 5
+intro: Model Context Protocol servers and LLM-ready datasets that connect Claude, ChatGPT, Cursor and other AI clients to
+  market data, filings, brokers and exchanges.
+subsections:
+- Protocol, registries and building your own
+- Market data MCP servers
+- Filings and fundamentals
+- Broker and exchange MCP servers
+- Crypto and on-chain
+- LLM-ready datasets and corpora
+entries:
+- name: Model Context Protocol
+  url: https://modelcontextprotocol.io/
+  sub: Protocol, registries and building your own
+  desc: Open standard for connecting AI assistants to tools and data sources; read it before wiring a model to your own market
+    data or backtester.
+  price: free
+  level: intermediate
+  ai: true
+  pick: true
+- name: Official MCP Registry
+  url: https://registry.modelcontextprotocol.io/
+  sub: Protocol, registries and building your own
+  desc: The protocol project's public catalogue of MCP servers with install metadata; search it before writing a connector
+    yourself.
+  price: free
+  level: beginner
+  ai: true
+  repo: modelcontextprotocol/registry
+- name: FastMCP
+  url: https://github.com/PrefectHQ/fastmcp
+  sub: Protocol, registries and building your own
+  desc: Python framework for writing MCP servers and clients with decorators; the quickest way to expose your own data store
+    or pricing code to an agent.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: PrefectHQ/fastmcp
+- name: Awesome MCP Servers
+  url: https://github.com/punkpeye/awesome-mcp-servers
+  sub: Protocol, registries and building your own
+  desc: Large community index of MCP servers with a finance and fintech category; quality varies, so check each project's
+    activity before use.
+  price: free
+  level: beginner
+  ai: true
+  repo: punkpeye/awesome-mcp-servers
+- name: Massive MCP server
+  url: https://github.com/massive-com/mcp_massive
+  sub: Market data MCP servers
+  desc: Official server for Massive (formerly Polygon.io) exposing stock, options, forex and crypto aggregates, trades,
+    quotes and reference data; needs an API key.
+  price: freemium
+  level: beginner
+  ai: true
+  repo: massive-com/mcp_massive
+- name: Alpha Vantage MCP server
+  url: https://mcp.alphavantage.co/
+  sub: Market data MCP servers
+  desc: Official hosted and local server for Alpha Vantage prices, fundamentals, indicators and economic series; the free
+    API key has a low daily limit.
+  price: freemium
+  level: beginner
+  ai: true
+  repo: alphavantage/alpha_vantage_mcp
+- name: Twelve Data MCP server
+  url: https://github.com/twelvedata/mcp
+  sub: Market data MCP servers
+  desc: Official server for Twelve Data quotes, time series and reference data across stocks, forex and crypto; uses your
+    Twelve Data API key.
+  price: freemium
+  level: beginner
+  ai: true
+  repo: twelvedata/mcp
+- name: OpenBB MCP server
+  url: https://docs.openbb.co/python/extensions/interface/openbb-mcp
+  sub: Market data MCP servers
+  desc: Extension that serves an OpenBB installation, and every data provider configured in it, as an MCP server for any
+    AI client.
+  price: open-source
+  level: intermediate
+  ai: true
+- name: Yahoo Finance MCP server
+  url: https://github.com/Alex2Yang97/yahoo-finance-mcp
+  sub: Market data MCP servers
+  desc: Community server built on yfinance for prices, statements, options chains and news; unofficial, so expect breakage
+    when Yahoo changes its site.
+  price: open-source
+  level: beginner
+  ai: true
+  repo: Alex2Yang97/yahoo-finance-mcp
+- name: LSEG MCP server
+  url: https://www.lseg.com/en/solutions/ai-finance-solutions/lseg-mcp
+  sub: Market data MCP servers
+  desc: LSEG's server that gives AI clients entitled access to its pricing, reference, estimates and news data; requires an
+    LSEG data licence.
+  price: paid
+  level: intermediate
+  ai: true
+- name: Morningstar MCP server
+  url: https://developer.morningstar.com/content/documentation/morningstar-ai-integrations/morningstar-mcp-server/overview
+  sub: Market data MCP servers
+  desc: Remote server for Morningstar fund, equity and research data in Claude and other clients; access follows your Morningstar
+    entitlements.
+  price: paid
+  level: intermediate
+  ai: true
+- name: Financial Datasets MCP server
+  url: https://github.com/financial-datasets/mcp-server
+  sub: Filings and fundamentals
+  desc: Model Context Protocol server that lets Claude and other MCP clients query prices, statements and news; the data API
+    behind it needs a paid key.
+  price: freemium
+  level: beginner
+  ai: true
+  pick: true
+  repo: financial-datasets/mcp-server
+- name: SEC EDGAR MCP
+  url: https://github.com/stefanoamorelli/sec-edgar-mcp
+  sub: Filings and fundamentals
+  desc: Community server for EDGAR filings, XBRL financial data and insider transactions straight from the SEC, with no
+    API key.
+  price: open-source
+  level: beginner
+  ai: true
+  pick: true
+  repo: stefanoamorelli/sec-edgar-mcp
+- name: Kensho LLM-ready API (S&P Global)
+  url: https://docs.kensho.com/llmreadyapi/overview
+  sub: Filings and fundamentals
+  desc: S&P Global's API and MCP server for Capital IQ financials, estimates and earnings call transcripts with source citations;
+    sold to institutions.
+  price: paid
+  level: intermediate
+  ai: true
+- name: FactSet AI-Ready Data MCP
+  url: https://developer.factset.com/mcp/factset-ai-ready-data-mcp
+  sub: Filings and fundamentals
+  desc: FactSet's production MCP server for fundamentals, estimates, prices, ownership and deals data; access follows your
+    FactSet licence.
+  price: paid
+  level: intermediate
+  ai: true
+- name: Alpaca MCP server
+  url: https://github.com/alpacahq/alpaca-mcp-server
+  sub: Broker and exchange MCP servers
+  desc: Official Alpaca server for market data, positions and orders in stocks, options and crypto; start with a paper account
+    before letting an agent trade.
+  price: open-source
+  level: beginner
+  ai: true
+  pick: true
+  repo: alpacahq/alpaca-mcp-server
+- name: Interactive Brokers AI integration
+  url: https://www.interactivebrokers.com/en/trading/ai-integrations.php
+  sub: Broker and exchange MCP servers
+  desc: IBKR's hosted MCP server for account, position and market data with OAuth login; orders are drafted for you to confirm
+    by default.
+  price: free
+  level: intermediate
+  ai: true
+- name: Kalshi MCP server
+  url: https://docs.kalshi.com/getting_started/mcp
+  sub: Broker and exchange MCP servers
+  desc: Kalshi's hosted server for prediction-market data with no account needed, plus portfolio access through OAuth scopes.
+  price: free
+  level: beginner
+  ai: true
+- name: QuantConnect MCP server
+  url: https://github.com/QuantConnect/mcp-server
+  sub: Broker and exchange MCP servers
+  desc: Official server that lets an AI client create projects, write and compile code, run backtests and deploy live algorithms
+    on QuantConnect.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: QuantConnect/mcp-server
+- name: CoinGecko MCP server
+  url: https://docs.coingecko.com/docs/mcp-server
+  sub: Crypto and on-chain
+  desc: Official hosted server for coin prices, market data and on-chain DEX data; a keyless endpoint with shared limits,
+    or a paid key for more.
+  price: freemium
+  level: beginner
+  ai: true
+- name: CCXT MCP server
+  url: https://docs.ccxt.com/docs/mcp
+  sub: Crypto and on-chain
+  desc: CCXT's own server exposing public market data on its supported exchanges with no setup, and balances and orders
+    when you add keys.
+  price: open-source
+  level: intermediate
+  ai: true
+- name: Coinbase AgentKit
+  url: https://github.com/coinbase/agentkit
+  sub: Crypto and on-chain
+  desc: Coinbase toolkit that gives agents a wallet and on-chain actions, with adapters for LangChain, the Vercel AI SDK and
+    MCP.
+  price: open-source
+  level: intermediate
+  ai: true
+  repo: coinbase/agentkit
+- name: CryptoQuant MCP server
+  url: https://www.cryptoquant.com/mcp
+  sub: Crypto and on-chain
+  desc: Server for CryptoQuant exchange-flow, miner and derivatives metrics and its research notes; on-chain metrics need
+    a paid plan.
+  price: freemium
+  level: intermediate
+  ai: true
+- name: EDGAR-CORPUS
+  url: https://huggingface.co/datasets/eloukas/edgar-corpus
+  sub: LLM-ready datasets and corpora
+  desc: All 10-K annual reports from 1993 to 2020, split into item sections, as a Hugging Face dataset for pre-training and
+    text analysis.
+  price: free
+  level: intermediate
+  ai: true
+- name: TeraflopAI SEC-EDGAR
+  url: https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR
+  sub: LLM-ready datasets and corpora
+  desc: About 8 million EDGAR filings converted to plain text with filer metadata, around 43 billion tokens, under Apache
+    2.0.
+  price: free
+  level: advanced
+  ai: true
+- name: SPGISpeech
+  url: https://huggingface.co/datasets/kensho/spgispeech
+  sub: LLM-ready datasets and corpora
+  desc: Kensho's 5,000 hours of transcribed earnings-call audio for speech recognition; free for non-commercial use after
+    accepting the terms.
+  price: free
+  level: advanced
+  ai: true
+- name: Multi-source financial news
+  url: https://huggingface.co/datasets/Brianferrell787/financial-news-multisource
+  sub: LLM-ready datasets and corpora
+  desc: Community merge of 24 public news datasets into one schema, about 57 million rows; check each source's licence before
+    commercial use.
+  price: free
+  level: intermediate
+  ai: true
+- name: Twitter Financial News Sentiment
+  url: https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment
+  sub: LLM-ready datasets and corpora
+  desc: About 12,000 finance tweets labelled bullish, bearish or neutral under MIT; a small set for testing sentiment prompts
+    and classifiers.
+  price: free
+  level: beginner
+  ai: true
