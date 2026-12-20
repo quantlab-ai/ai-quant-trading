@@ -1,10 +1,10 @@
-# Every Monday: check every link and repository, refresh stars and dates, rebuild, publish, and open an issue
+# Every Sunday: check every link and repository, refresh stars and dates, rebuild, publish, and open an issue
 # listing anything that needs a person (dead links, archived or abandoned projects).
 name: Weekly check
 
 on:
   schedule:
-    - cron: "17 6 * * 1"
+    - cron: "17 6 * * 0"
   workflow_dispatch:
 
 permissions:
