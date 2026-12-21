@@ -1,0 +1,348 @@
+id: stack
+title: Core quant stack
+order: 9
+intro: 'The traditional libraries that AI and ML quant work still runs on: backtesting, data handling, pricing, optimisation,
+  execution and fast compute.'
+subsections:
+- Backtesting and research frameworks
+- Data handling and analysis
+- Options and derivatives pricing
+- Portfolio optimisation and risk
+- Execution and broker APIs
+- Visualisation and reporting
+- Performance and high-performance computing
+entries:
+- name: vectorbt
+  url: https://vectorbt.dev/
+  sub: Backtesting and research frameworks
+  desc: Vectorised backtester on pandas and Numba that runs thousands of parameter combinations at once; the quickest way
+    to sweep and compare signal ideas.
+  price: open-source
+  level: intermediate
+  pick: true
+  repo: polakowo/vectorbt
+- name: NautilusTrader
+  url: https://nautilustrader.io/
+  sub: Backtesting and research frameworks
+  desc: Event-driven trading platform with a Rust core and Python API; the same strategy code runs in tick-level backtests
+    and live on many venues.
+  price: open-source
+  level: advanced
+  pick: true
+  repo: nautechsystems/nautilus_trader
+- name: LEAN
+  url: https://www.lean.io/
+  sub: Backtesting and research frameworks
+  desc: QuantConnect's C# engine with Python support for equities, futures, options and crypto; run it locally or on QuantConnect's
+    hosted data and cloud.
+  price: open-source
+  level: intermediate
+  repo: QuantConnect/Lean
+- name: Zipline Reloaded
+  url: https://zipline.ml4trading.io/
+  sub: Backtesting and research frameworks
+  desc: Maintained fork of Quantopian's daily-bar equity backtester with its Pipeline API for cross-sectional factor research.
+  price: open-source
+  level: intermediate
+  repo: stefan-jansen/zipline-reloaded
+- name: Backtesting.py
+  url: https://kernc.github.io/backtesting.py/
+  sub: Backtesting and research frameworks
+  desc: Small single-asset backtester with a short API, built-in parameter optimisation and interactive Bokeh result charts;
+    a good first framework.
+  price: open-source
+  level: beginner
+  repo: kernc/backtesting.py
+- name: Alphalens Reloaded
+  url: https://alphalens.ml4trading.io/
+  sub: Backtesting and research frameworks
+  desc: Maintained fork of Quantopian's factor tear sheets for information coefficient, quantile returns and turnover for
+    a cross-sectional signal.
+  price: open-source
+  level: intermediate
+  repo: stefan-jansen/alphalens-reloaded
+- name: Freqtrade
+  url: https://www.freqtrade.io/en/stable/
+  sub: Backtesting and research frameworks
+  desc: Crypto trading bot with backtesting, hyperparameter search, dry runs and live trading across CCXT exchanges; the largest
+    open-source crypto bot community.
+  price: open-source
+  level: intermediate
+  repo: freqtrade/freqtrade
+- name: pandas
+  url: https://pandas.pydata.org/
+  sub: Data handling and analysis
+  desc: The DataFrame library most quant code and interview take-homes assume; time-series indexing, resampling and joins
+    are the daily tools.
+  price: open-source
+  level: beginner
+  repo: pandas-dev/pandas
+- name: Polars
+  url: https://docs.pola.rs/
+  sub: Data handling and analysis
+  desc: Multi-threaded DataFrame library in Rust with a lazy query engine; handles tick-scale data far faster and in less
+    memory than pandas.
+  price: open-source
+  level: intermediate
+  pick: true
+  repo: pola-rs/polars
+- name: DuckDB
+  url: https://duckdb.org/
+  sub: Data handling and analysis
+  desc: In-process SQL database that queries Parquet and CSV files directly, including as-of joins; turns a laptop into a
+    fast research warehouse.
+  price: open-source
+  level: intermediate
+  repo: duckdb/duckdb
+- name: NumPy
+  url: https://numpy.org/
+  sub: Data handling and analysis
+  desc: The array library under nearly every scientific Python package; vectorised maths and random sampling for simulations.
+  price: open-source
+  level: beginner
+  repo: numpy/numpy
+- name: statsmodels
+  url: https://www.statsmodels.org/
+  sub: Data handling and analysis
+  desc: Regression, ARIMA, cointegration and stationarity tests with full statistical output; the standard for econometrics
+    in Python.
+  price: open-source
+  level: intermediate
+  repo: statsmodels/statsmodels
+- name: arch
+  url: https://bashtage.github.io/arch/
+  sub: Data handling and analysis
+  desc: GARCH-family volatility models, unit-root tests and bootstraps for dependent data; the go-to for volatility forecasting
+    in Python.
+  price: open-source
+  level: intermediate
+  repo: bashtage/arch
+- name: TA-Lib (Python)
+  url: https://ta-lib.github.io/ta-lib-python/
+  sub: Data handling and analysis
+  desc: Python wrapper for the C TA-Lib library with about 150 technical indicators and candlestick patterns, fast on NumPy
+    arrays and pandas.
+  price: open-source
+  level: beginner
+  repo: TA-Lib/ta-lib-python
+- name: yfinance
+  url: https://ranaroussi.github.io/yfinance/
+  sub: Data handling and analysis
+  desc: Downloads free Yahoo Finance prices, fundamentals and option chains; fine for learning and prototypes, unofficial
+    and not for production.
+  price: open-source
+  level: beginner
+  repo: ranaroussi/yfinance
+- name: OpenBB
+  url: https://docs.openbb.co/
+  sub: Data handling and analysis
+  desc: Open-source data platform that puts dozens of free and paid market data providers behind one Python and REST interface.
+  price: open-source
+  level: beginner
+  repo: openbq-org/OpenBB
+- name: ArcticDB
+  url: https://arcticdb.io/
+  sub: Data handling and analysis
+  desc: Man Group's DataFrame database on S3 or local disk, with versioning and time-travel reads; built for storing large
+    tick and factor histories.
+  price: open-source
+  level: intermediate
+  repo: man-group/ArcticDB
+- name: exchange_calendars
+  url: https://github.com/gerrymanoim/exchange_calendars
+  sub: Data handling and analysis
+  desc: Trading sessions, holidays and early closes for 50+ exchanges; prevents subtle date bugs when aligning data or scheduling
+    jobs.
+  price: open-source
+  level: beginner
+  repo: gerrymanoim/exchange_calendars
+- name: EdgarTools
+  url: https://edgartools.readthedocs.io/
+  sub: Data handling and analysis
+  desc: Reads SEC EDGAR filings, XBRL financial statements and insider and fund holdings into Python objects and DataFrames,
+    free and without an API key.
+  price: open-source
+  level: beginner
+  repo: dgunning/edgartools
+- name: Databento Python client
+  url: https://databento.com/docs
+  sub: Data handling and analysis
+  desc: Client for Databento's exchange-grade tick and order-book data; the client is open-source, data is pay-as-you-go with
+    free starting credit.
+  price: freemium
+  level: intermediate
+  repo: databento/databento-python
+- name: QuantLib
+  url: https://www.quantlib.org/
+  sub: Options and derivatives pricing
+  desc: The reference C++ library for pricing options, bonds, swaps and curves, with Python bindings; what banks' in-house
+    libraries are measured against.
+  price: open-source
+  level: advanced
+  pick: true
+  repo: lballabio/QuantLib
+- name: py_vollib
+  url: https://vollib.org/
+  sub: Options and derivatives pricing
+  desc: Black, Black-Scholes and Black-Scholes-Merton prices, Greeks and implied volatility using Jaeckel's fast and accurate
+    implied-vol algorithm.
+  price: open-source
+  level: beginner
+  repo: vollib/py_vollib
+- name: FinancePy
+  url: https://financepy-org.github.io/FinancePy/
+  sub: Options and derivatives pricing
+  desc: Pure-Python, Numba-accelerated pricing of equity, FX, rates and credit derivatives; easier to read and modify than
+    QuantLib for learning.
+  price: open-source
+  level: intermediate
+  repo: FinancePy-Org/FinancePy
+- name: CVXPY
+  url: https://www.cvxpy.org/
+  sub: Portfolio optimisation and risk
+  desc: Write convex optimisation problems in maths-like Python and pass them to many solvers; the base for custom portfolio
+    constructions with real constraints.
+  price: open-source
+  level: intermediate
+  pick: true
+  repo: cvxpy/cvxpy
+- name: skfolio
+  url: https://skfolio.org/
+  sub: Portfolio optimisation and risk
+  desc: Portfolio optimisation with a scikit-learn interface, so models can be cross-validated, tuned and compared out of
+    sample.
+  price: open-source
+  level: intermediate
+  repo: skfolio/skfolio
+- name: Riskfolio-Lib
+  url: https://riskfolio-lib.readthedocs.io/en/latest/
+  sub: Portfolio optimisation and risk
+  desc: Mean-risk, risk parity and hierarchical portfolio models over two dozen risk measures, built on CVXPY.
+  price: open-source
+  level: intermediate
+  repo: dcajasn/Riskfolio-Lib
+- name: PyPortfolioOpt
+  url: https://pyportfolioopt.readthedocs.io/
+  sub: Portfolio optimisation and risk
+  desc: Mean-variance, Black-Litterman, hierarchical risk parity and covariance shrinkage with clear docs; the easiest place
+    to start.
+  price: open-source
+  level: beginner
+  repo: PyPortfolio/PyPortfolioOpt
+- name: Cvxportfolio
+  url: https://www.cvxportfolio.com/
+  sub: Portfolio optimisation and risk
+  desc: Multi-period portfolio optimisation and simulation with transaction and holding costs, from the Stanford group behind
+    CVXPY.
+  price: open-source
+  level: advanced
+  repo: cvxgrp/cvxportfolio
+- name: IBKR TWS API
+  url: https://www.interactivebrokers.com/campus/ibkr-api-page/twsapi-doc/
+  sub: Execution and broker APIs
+  desc: Interactive Brokers' official API for Python, Java and C++ through TWS or IB Gateway; reaches stocks, options, futures
+    and FX worldwide.
+  price: free
+  level: intermediate
+- name: ib_async
+  url: https://ib-api-reloaded.github.io/ib_async/
+  sub: Execution and broker APIs
+  desc: Community successor to the archived ib_insync; wraps the IBKR API in a synchronous or asyncio Python interface that
+    is far simpler than the official one.
+  price: open-source
+  level: intermediate
+  repo: ib-api-reloaded/ib_async
+- name: Alpaca Python SDK
+  url: https://alpaca.markets/sdks/python/
+  sub: Execution and broker APIs
+  desc: Official SDK for Alpaca's commission-free US stock, options and crypto API, with a free paper-trading account for
+    testing.
+  price: open-source
+  level: beginner
+  repo: alpacahq/alpaca-py
+- name: CCXT
+  url: https://docs.ccxt.com/
+  sub: Execution and broker APIs
+  desc: One unified API for market data and order placement on 100+ crypto exchanges, in Python, JavaScript, PHP, C# and Go.
+  price: open-source
+  level: beginner
+  repo: ccxt/ccxt
+- name: Hummingbot
+  url: https://hummingbot.org/
+  sub: Execution and broker APIs
+  desc: Framework for running market-making and arbitrage bots on centralised and decentralised crypto exchanges, with many
+    connectors.
+  price: open-source
+  level: intermediate
+  repo: hummingbot/hummingbot
+- name: QuickFIX
+  url: https://quickfixengine.org/
+  sub: Execution and broker APIs
+  desc: C++ engine for the FIX protocol, the message standard between brokers and exchanges, with Python bindings and Java
+    and Go ports.
+  price: open-source
+  level: advanced
+  repo: quickfix/quickfix
+- name: QuantStats
+  url: https://github.com/ranaroussi/quantstats
+  sub: Visualisation and reporting
+  desc: Turns a return series into a full HTML tear sheet of metrics, drawdowns and monthly returns against a benchmark in
+    one call.
+  price: open-source
+  level: beginner
+  repo: ranaroussi/quantstats
+- name: Plotly
+  url: https://plotly.com/python/
+  sub: Visualisation and reporting
+  desc: Interactive charts in Python, including candlesticks and 3D surfaces, that render in notebooks and export to HTML.
+  price: open-source
+  level: beginner
+  repo: plotly/plotly.py
+- name: Streamlit
+  url: https://streamlit.io/
+  sub: Visualisation and reporting
+  desc: Turns a Python script into a shareable web app with widgets and charts; the fastest route from a notebook to a research
+    dashboard.
+  price: open-source
+  level: beginner
+  repo: streamlit/streamlit
+- name: Numba
+  url: https://numba.pydata.org/
+  sub: Performance and high-performance computing
+  desc: JIT-compiles numeric Python loops to machine code with one decorator; the quickest fix for slow path-dependent backtest
+    or simulation loops.
+  price: open-source
+  level: intermediate
+  repo: numba/numba
+- name: JAX
+  url: https://docs.jax.dev/
+  sub: Performance and high-performance computing
+  desc: NumPy-style arrays with automatic differentiation and compilation to GPU and TPU; good for Monte Carlo pricing and
+    exact Greeks.
+  price: open-source
+  level: advanced
+  repo: jax-ml/jax
+- name: Ray
+  url: https://www.ray.io/
+  sub: Performance and high-performance computing
+  desc: Spreads Python work across cores and machines with little code change; used for large parameter sweeps and distributed
+    backtests.
+  price: open-source
+  level: intermediate
+  repo: ray-project/ray
+- name: PyO3
+  url: https://pyo3.rs/
+  sub: Performance and high-performance computing
+  desc: Rust bindings for Python, used by Polars and NautilusTrader; the standard way to move a hot path to Rust and call
+    it from Python.
+  price: open-source
+  level: advanced
+  repo: PyO3/pyo3
+- name: hftbacktest
+  url: https://hftbacktest.readthedocs.io/
+  sub: Performance and high-performance computing
+  desc: Rust and Numba backtester that replays full order-book data with feed and order latency and queue position, for market-making
+    research.
+  price: open-source
+  level: advanced
+  repo: nkaz001/hftbacktest

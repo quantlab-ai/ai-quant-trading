@@ -2,7 +2,7 @@
 
 **Tools, models, agents and data for quantitative finance in the AI era.** A curated list, checked every week, of what quant researchers, traders and developers build with now: AI agents, LLMs, time-series foundation models, ML and RL for trading, MCP data connectors, benchmarks and papers, plus the core quant libraries and data they run on.
 
-207 resources · 197 on AI · links checked weekly · last built 2026-12-20
+249 resources · 197 on AI · links checked weekly · last built 2026-12-21
 
 [Search the list](https://quantlab-ai.github.io/ai-quant-trading/) · [catalog.json](catalog.json) · [llms.txt](llms.txt) · [Suggest a resource](../../issues/new/choose)
 
@@ -17,6 +17,7 @@
 
 - [Start here](#start-here)
   - [Connect live market data and a broker to an AI agent with MCP](#connect-live-market-data-and-a-broker-to-an-ai-agent-with-mcp)
+  - [Backtest an ML signal without leakage](#backtest-an-ml-signal-without-leakage)
 - [AI agents for trading and research](#ai-agents-for-trading-and-research)
   - [Multi-agent trading frameworks](#multi-agent-trading-frameworks)
   - [Research and analyst agents](#research-and-analyst-agents)
@@ -59,6 +60,14 @@
   - [Machine learning for asset pricing and trading](#machine-learning-for-asset-pricing-and-trading)
   - [Time-series foundation models](#time-series-foundation-models)
   - [Classics the AI work builds on](#classics-the-ai-work-builds-on)
+- [Core quant stack](#core-quant-stack)
+  - [Backtesting and research frameworks](#backtesting-and-research-frameworks)
+  - [Data handling and analysis](#data-handling-and-analysis)
+  - [Options and derivatives pricing](#options-and-derivatives-pricing)
+  - [Portfolio optimisation and risk](#portfolio-optimisation-and-risk)
+  - [Execution and broker APIs](#execution-and-broker-apis)
+  - [Visualisation and reporting](#visualisation-and-reporting)
+  - [Performance and high-performance computing](#performance-and-high-performance-computing)
 
 ## Start here
 
@@ -73,6 +82,16 @@ Let an AI assistant read prices, fundamentals and positions through MCP servers,
 3. **Add a paper broker.** Connect a broker server on a paper account, and keep order placement behind your own confirmation. [Alpaca MCP server](https://github.com/alpacahq/alpaca-mcp-server), [Interactive Brokers AI integration](https://www.interactivebrokers.com/en/trading/ai-integrations.php).
 4. **Build your own server.** Wrap your own data or models as tools when no server exists. [FastMCP](https://github.com/PrefectHQ/fastmcp), [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents).
 5. **Drive it from your editor.** Use a coding agent that speaks MCP to explore data and write analysis code against the same tools. [Claude Code](https://www.anthropic.com/claude-code), [Codex CLI](https://github.com/openai/codex).
+
+### Backtest an ML signal without leakage
+
+Go from features to a tradable signal while avoiding the look-ahead and overfitting mistakes that ruin most ML backtests.
+
+1. **Learn the pitfalls first.** Financial data breaks the assumptions most ML tutorials make; read about why before writing code. [Advances in Financial Machine Learning](https://www.wiley.com/en-us/Advances+in+Financial+Machine+Learning-p-9781119482086), [Machine Learning for Trading (Stefan Jansen)](https://github.com/stefan-jansen/machine-learning-for-trading).
+2. **Build features and a model.** Gradient-boosted trees on well-built features remain the strong baseline for tabular return prediction. [tsfresh](https://github.com/blue-yonder/tsfresh), [LightGBM](https://github.com/lightgbm-org/LightGBM), [Qlib](https://github.com/microsoft/qlib).
+3. **Validate without leaking the future.** Purge and embargo overlapping samples when cross-validating, and tune within the training folds only. [purged-cross-validation](https://github.com/eslazarev/purged-cross-validation), [skfolio](https://skfolio.org/), [Optuna](https://github.com/optuna/optuna).
+4. **Backtest with costs.** Test the signal as positions with realistic fees and slippage, not as a correlation. [vectorbt](https://vectorbt.dev/), [Alphalens Reloaded](https://alphalens.ml4trading.io/), [NautilusTrader](https://nautilustrader.io/).
+5. **Check you have not overfit.** Adjust the Sharpe ratio for the number of things you tried, and estimate the chance the result is luck. [The Deflated Sharpe Ratio](https://doi.org/10.3905/jpm.2014.40.5.094), [The Probability of Backtest Overfitting](https://doi.org/10.21314/JCF.2016.322), [... and the Cross-Section of Expected Returns](https://doi.org/10.1093/rfs/hhv059).
 
 ## AI agents for trading and research
 
@@ -438,6 +457,76 @@ Research papers on LLMs and agents in finance, machine learning for asset pricin
 - [Optimal Execution of Portfolio Transactions](https://doi.org/10.21314/JOR.2001.041) (Robert Almgren, Neil Chriss, 2000) - The Almgren-Chriss framework that trades off market impact against price risk to produce an efficient frontier of execution schedules. `paid` `advanced`
 - [High-Frequency Trading in a Limit Order Book](https://math.nyu.edu/inmemoriam/avellaneda/HighFrequencyTrading.pdf) (Marco Avellaneda, Sasha Stoikov, 2008) - The Avellaneda-Stoikov market-making model, deriving inventory-adjusted reservation prices and optimal quote spreads. Author copy. `free` `advanced`
 - [Continuous Auctions and Insider Trading](https://doi.org/10.2307/1913210) (Albert S. Kyle, 1985) - The Kyle model of an informed trader, noise traders and a market maker, which defines price impact (Kyle's lambda) and how information enters prices. `paid` `advanced`
+
+## Core quant stack
+
+The traditional libraries that AI and ML quant work still runs on: backtesting, data handling, pricing, optimisation, execution and fast compute.
+
+**Top picks**
+
+- [vectorbt](https://vectorbt.dev/) - Vectorised backtester on pandas and Numba that runs thousands of parameter combinations at once; the quickest way to sweep and compare signal ideas. `open-source` `intermediate` ★ 10.2k
+- [NautilusTrader](https://nautilustrader.io/) - Event-driven trading platform with a Rust core and Python API; the same strategy code runs in tick-level backtests and live on many venues. `open-source` `advanced` ★ 32.5k
+- [Polars](https://docs.pola.rs/) - Multi-threaded DataFrame library in Rust with a lazy query engine; handles tick-scale data far faster and in less memory than pandas. `open-source` `intermediate` ★ 40.8k
+- [QuantLib](https://www.quantlib.org/) - The reference C++ library for pricing options, bonds, swaps and curves, with Python bindings; what banks' in-house libraries are measured against. `open-source` `advanced` ★ 7.9k
+- [CVXPY](https://www.cvxpy.org/) - Write convex optimisation problems in maths-like Python and pass them to many solvers; the base for custom portfolio constructions with real constraints. `open-source` `intermediate` ★ 6.4k
+
+### Backtesting and research frameworks
+
+- [LEAN](https://www.lean.io/) - QuantConnect's C# engine with Python support for equities, futures, options and crypto; run it locally or on QuantConnect's hosted data and cloud. `open-source` `intermediate` ★ 23.1k
+- [Zipline Reloaded](https://zipline.ml4trading.io/) - Maintained fork of Quantopian's daily-bar equity backtester with its Pipeline API for cross-sectional factor research. `open-source` `intermediate` ★ 2k
+- [Backtesting.py](https://kernc.github.io/backtesting.py/) - Small single-asset backtester with a short API, built-in parameter optimisation and interactive Bokeh result charts; a good first framework. `open-source` `beginner` ★ 9.4k
+- [Alphalens Reloaded](https://alphalens.ml4trading.io/) - Maintained fork of Quantopian's factor tear sheets for information coefficient, quantile returns and turnover for a cross-sectional signal. `open-source` `intermediate` ★ 715
+- [Freqtrade](https://www.freqtrade.io/en/stable/) - Crypto trading bot with backtesting, hyperparameter search, dry runs and live trading across CCXT exchanges; the largest open-source crypto bot community. `open-source` `intermediate` ★ 58.1k
+
+### Data handling and analysis
+
+- [pandas](https://pandas.pydata.org/) - The DataFrame library most quant code and interview take-homes assume; time-series indexing, resampling and joins are the daily tools. `open-source` `beginner` ★ 50.8k
+- [DuckDB](https://duckdb.org/) - In-process SQL database that queries Parquet and CSV files directly, including as-of joins; turns a laptop into a fast research warehouse. `open-source` `intermediate` ★ 44.2k
+- [NumPy](https://numpy.org/) - The array library under nearly every scientific Python package; vectorised maths and random sampling for simulations. `open-source` `beginner` ★ 33.7k
+- [statsmodels](https://www.statsmodels.org/) - Regression, ARIMA, cointegration and stationarity tests with full statistical output; the standard for econometrics in Python. `open-source` `intermediate` ★ 11.8k
+- [arch](https://bashtage.github.io/arch/) - GARCH-family volatility models, unit-root tests and bootstraps for dependent data; the go-to for volatility forecasting in Python. `open-source` `intermediate` ★ 1.7k
+- [TA-Lib (Python)](https://ta-lib.github.io/ta-lib-python/) - Python wrapper for the C TA-Lib library with about 150 technical indicators and candlestick patterns, fast on NumPy arrays and pandas. `open-source` `beginner` ★ 12.6k
+- [yfinance](https://ranaroussi.github.io/yfinance/) - Downloads free Yahoo Finance prices, fundamentals and option chains; fine for learning and prototypes, unofficial and not for production. `open-source` `beginner` ★ 26.2k
+- [OpenBB](https://docs.openbb.co/) - Open-source data platform that puts dozens of free and paid market data providers behind one Python and REST interface. `open-source` `beginner` ★ 76.6k
+- [ArcticDB](https://arcticdb.io/) - Man Group's DataFrame database on S3 or local disk, with versioning and time-travel reads; built for storing large tick and factor histories. `open-source` `intermediate` ★ 3.1k
+- [exchange_calendars](https://github.com/gerrymanoim/exchange_calendars) - Trading sessions, holidays and early closes for 50+ exchanges; prevents subtle date bugs when aligning data or scheduling jobs. `open-source` `beginner` ★ 700
+- [EdgarTools](https://edgartools.readthedocs.io/) - Reads SEC EDGAR filings, XBRL financial statements and insider and fund holdings into Python objects and DataFrames, free and without an API key. `open-source` `beginner` ★ 3k
+- [Databento Python client](https://databento.com/docs) - Client for Databento's exchange-grade tick and order-book data; the client is open-source, data is pay-as-you-go with free starting credit. `freemium` `intermediate` ★ 347
+
+### Options and derivatives pricing
+
+- [py_vollib](https://vollib.org/) - Black, Black-Scholes and Black-Scholes-Merton prices, Greeks and implied volatility using Jaeckel's fast and accurate implied-vol algorithm. `open-source` `beginner` ★ 455
+- [FinancePy](https://financepy-org.github.io/FinancePy/) - Pure-Python, Numba-accelerated pricing of equity, FX, rates and credit derivatives; easier to read and modify than QuantLib for learning. `open-source` `intermediate` ★ 3.3k
+
+### Portfolio optimisation and risk
+
+- [skfolio](https://skfolio.org/) - Portfolio optimisation with a scikit-learn interface, so models can be cross-validated, tuned and compared out of sample. `open-source` `intermediate` ★ 2.8k
+- [Riskfolio-Lib](https://riskfolio-lib.readthedocs.io/en/latest/) - Mean-risk, risk parity and hierarchical portfolio models over two dozen risk measures, built on CVXPY. `open-source` `intermediate` ★ 4.7k
+- [PyPortfolioOpt](https://pyportfolioopt.readthedocs.io/) - Mean-variance, Black-Litterman, hierarchical risk parity and covariance shrinkage with clear docs; the easiest place to start. `open-source` `beginner` ★ 6.2k
+- [Cvxportfolio](https://www.cvxportfolio.com/) - Multi-period portfolio optimisation and simulation with transaction and holding costs, from the Stanford group behind CVXPY. `open-source` `advanced` ★ 1.3k
+
+### Execution and broker APIs
+
+- [IBKR TWS API](https://www.interactivebrokers.com/campus/ibkr-api-page/twsapi-doc/) - Interactive Brokers' official API for Python, Java and C++ through TWS or IB Gateway; reaches stocks, options, futures and FX worldwide. `free` `intermediate`
+- [ib_async](https://ib-api-reloaded.github.io/ib_async/) - Community successor to the archived ib_insync; wraps the IBKR API in a synchronous or asyncio Python interface that is far simpler than the official one. `open-source` `intermediate` ★ 1.8k
+- [Alpaca Python SDK](https://alpaca.markets/sdks/python/) - Official SDK for Alpaca's commission-free US stock, options and crypto API, with a free paper-trading account for testing. `open-source` `beginner` ★ 1.6k
+- [CCXT](https://docs.ccxt.com/) - One unified API for market data and order placement on 100+ crypto exchanges, in Python, JavaScript, PHP, C# and Go. `open-source` `beginner` ★ 45.3k
+- [Hummingbot](https://hummingbot.org/) - Framework for running market-making and arbitrage bots on centralised and decentralised crypto exchanges, with many connectors. `open-source` `intermediate` ★ 21.8k
+- [QuickFIX](https://quickfixengine.org/) - C++ engine for the FIX protocol, the message standard between brokers and exchanges, with Python bindings and Java and Go ports. `open-source` `advanced` ★ 2k
+
+### Visualisation and reporting
+
+- [QuantStats](https://github.com/ranaroussi/quantstats) - Turns a return series into a full HTML tear sheet of metrics, drawdowns and monthly returns against a benchmark in one call. `open-source` `beginner` ★ 8.1k
+- [Plotly](https://plotly.com/python/) - Interactive charts in Python, including candlesticks and 3D surfaces, that render in notebooks and export to HTML. `open-source` `beginner` ★ 19k
+- [Streamlit](https://streamlit.io/) - Turns a Python script into a shareable web app with widgets and charts; the fastest route from a notebook to a research dashboard. `open-source` `beginner` ★ 46.8k
+
+### Performance and high-performance computing
+
+- [Numba](https://numba.pydata.org/) - JIT-compiles numeric Python loops to machine code with one decorator; the quickest fix for slow path-dependent backtest or simulation loops. `open-source` `intermediate` ★ 11.2k
+- [JAX](https://docs.jax.dev/) - NumPy-style arrays with automatic differentiation and compilation to GPU and TPU; good for Monte Carlo pricing and exact Greeks. `open-source` `advanced` ★ 36.8k
+- [Ray](https://www.ray.io/) - Spreads Python work across cores and machines with little code change; used for large parameter sweeps and distributed backtests. `open-source` `intermediate` ★ 44.6k
+- [PyO3](https://pyo3.rs/) - Rust bindings for Python, used by Polars and NautilusTrader; the standard way to move a hot path to Rust and call it from Python. `open-source` `advanced` ★ 16.5k
+- [hftbacktest](https://hftbacktest.readthedocs.io/) - Rust and Numba backtester that replays full order-book data with feed and order latency and queue position, for market-making research. `open-source` `advanced` ★ 5.3k
 
 ## Contributing
 

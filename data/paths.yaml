@@ -29,3 +29,36 @@ paths:
     items:
     - Claude Code
     - Codex CLI
+- id: ml-signal
+  title: Backtest an ML signal without leakage
+  who: Go from features to a tradable signal while avoiding the look-ahead and overfitting mistakes that ruin most ML backtests.
+  steps:
+  - title: Learn the pitfalls first
+    note: Financial data breaks the assumptions most ML tutorials make; read about why before writing code.
+    items:
+    - Advances in Financial Machine Learning
+    - Machine Learning for Trading (Stefan Jansen)
+  - title: Build features and a model
+    note: Gradient-boosted trees on well-built features remain the strong baseline for tabular return prediction.
+    items:
+    - tsfresh
+    - LightGBM
+    - Qlib
+  - title: Validate without leaking the future
+    note: Purge and embargo overlapping samples when cross-validating, and tune within the training folds only.
+    items:
+    - purged-cross-validation
+    - skfolio
+    - Optuna
+  - title: Backtest with costs
+    note: Test the signal as positions with realistic fees and slippage, not as a correlation.
+    items:
+    - vectorbt
+    - Alphalens Reloaded
+    - NautilusTrader
+  - title: Check you have not overfit
+    note: Adjust the Sharpe ratio for the number of things you tried, and estimate the chance the result is luck.
+    items:
+    - The Deflated Sharpe Ratio
+    - The Probability of Backtest Overfitting
+    - '... and the Cross-Section of Expected Returns'
