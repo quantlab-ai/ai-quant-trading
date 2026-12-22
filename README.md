@@ -2,7 +2,7 @@
 
 **Tools, models, agents and data for quantitative finance in the AI era.** A curated list, checked every week, of what quant researchers, traders and developers build with now: AI agents, LLMs, time-series foundation models, ML and RL for trading, MCP data connectors, benchmarks and papers, plus the core quant libraries and data they run on.
 
-249 resources · 197 on AI · links checked weekly · last built 2026-12-21
+280 resources · 197 on AI · links checked weekly · last built 2026-12-22
 
 [Search the list](https://quantlab-ai.github.io/ai-quant-trading/) · [catalog.json](catalog.json) · [llms.txt](llms.txt) · [Suggest a resource](../../issues/new/choose)
 
@@ -18,6 +18,8 @@
 - [Start here](#start-here)
   - [Connect live market data and a broker to an AI agent with MCP](#connect-live-market-data-and-a-broker-to-an-ai-agent-with-mcp)
   - [Backtest an ML signal without leakage](#backtest-an-ml-signal-without-leakage)
+  - [Build an LLM research agent over SEC filings](#build-an-llm-research-agent-over-sec-filings)
+  - [Forecast with a time-series foundation model, honestly](#forecast-with-a-time-series-foundation-model-honestly)
 - [AI agents for trading and research](#ai-agents-for-trading-and-research)
   - [Multi-agent trading frameworks](#multi-agent-trading-frameworks)
   - [Research and analyst agents](#research-and-analyst-agents)
@@ -68,6 +70,12 @@
   - [Execution and broker APIs](#execution-and-broker-apis)
   - [Visualisation and reporting](#visualisation-and-reporting)
   - [Performance and high-performance computing](#performance-and-high-performance-computing)
+- [Market data](#market-data)
+  - [Free market data](#free-market-data)
+  - [Fundamental and macro data](#fundamental-and-macro-data)
+  - [Alternative data](#alternative-data)
+  - [Crypto data](#crypto-data)
+  - [Professional and academic data](#professional-and-academic-data)
 
 ## Start here
 
@@ -92,6 +100,26 @@ Go from features to a tradable signal while avoiding the look-ahead and overfitt
 3. **Validate without leaking the future.** Purge and embargo overlapping samples when cross-validating, and tune within the training folds only. [purged-cross-validation](https://github.com/eslazarev/purged-cross-validation), [skfolio](https://skfolio.org/), [Optuna](https://github.com/optuna/optuna).
 4. **Backtest with costs.** Test the signal as positions with realistic fees and slippage, not as a correlation. [vectorbt](https://vectorbt.dev/), [Alphalens Reloaded](https://alphalens.ml4trading.io/), [NautilusTrader](https://nautilustrader.io/).
 5. **Check you have not overfit.** Adjust the Sharpe ratio for the number of things you tried, and estimate the chance the result is luck. [The Deflated Sharpe Ratio](https://doi.org/10.3905/jpm.2014.40.5.094), [The Probability of Backtest Overfitting](https://doi.org/10.21314/JCF.2016.322), [... and the Cross-Section of Expected Returns](https://doi.org/10.1093/rfs/hhv059).
+
+### Build an LLM research agent over SEC filings
+
+Turn 10-Ks, 10-Qs and earnings calls into answers you can check, with an agent that cites its sources.
+
+1. **Get the filings.** Pull filings and XBRL financials straight from the SEC, or use a library that wraps the API. [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces), [EdgarTools](https://edgartools.readthedocs.io/), [EDGAR-CRAWLER](https://github.com/lefterisloukas/edgar-crawler).
+2. **Turn documents into clean text.** Filings mix tables, footnotes and boilerplate; convert them to structured text before any model sees them. [Docling](https://github.com/docling-project/docling), [Unstructured](https://github.com/Unstructured-IO/unstructured).
+3. **Give the agent tools.** Expose filings and fundamentals to the model as tools rather than pasting them into the prompt. [SEC EDGAR MCP](https://github.com/stefanoamorelli/sec-edgar-mcp), [Financial Datasets MCP server](https://github.com/financial-datasets/mcp-server), [Model Context Protocol](https://modelcontextprotocol.io/).
+4. **Write the agent.** Start with a single agent and a short loop; add more roles only when one agent clearly falls short. [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python), [LangGraph](https://github.com/langchain-ai/langgraph), [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents).
+5. **Measure it.** Score answers against questions with known answers before trusting the agent on new filings. [FinanceBench](https://github.com/patronus-ai/financebench), [Finance Agent Benchmark](https://www.vals.ai/benchmarks/finance_agent).
+
+### Forecast with a time-series foundation model, honestly
+
+Try pretrained forecasting models on market data and find out whether they beat a simple baseline.
+
+1. **Get clean price data.** Daily bars are enough to start; adjust for splits and dividends and keep a calendar of trading days. [yfinance](https://ranaroussi.github.io/yfinance/), [Databento](https://databento.com/), [exchange_calendars](https://github.com/gerrymanoim/exchange_calendars).
+2. **Run zero-shot forecasts.** Load a pretrained model and forecast without any training; it is the cheapest experiment you can run. [Chronos](https://github.com/amazon-science/chronos-forecasting), [TimesFM](https://github.com/google-research/timesfm), [Kronos](https://github.com/shiyu-coder/Kronos).
+3. **Build the baselines.** Compare against naive, seasonal and statistical models; most published gains disappear without them. [StatsForecast](https://github.com/Nixtla/statsforecast), [Darts](https://github.com/unit8co/darts).
+4. **Evaluate the way benchmarks do.** Use rolling-origin evaluation and the metrics standard benchmarks report, so results are comparable. [GIFT-Eval](https://github.com/SalesforceAIResearch/gift-eval), [fev-bench](https://github.com/autogluon/fev).
+5. **Read the sceptics.** Know the evidence that large models often add little for forecasting before you build on them. [Are Language Models Actually Useful for Time Series Forecasting?](https://arxiv.org/abs/2406.16964), [Foundation Models for Time Series Analysis: A Tutorial and Survey](https://arxiv.org/abs/2403.14735).
 
 ## AI agents for trading and research
 
@@ -527,6 +555,59 @@ The traditional libraries that AI and ML quant work still runs on: backtesting, 
 - [Ray](https://www.ray.io/) - Spreads Python work across cores and machines with little code change; used for large parameter sweeps and distributed backtests. `open-source` `intermediate` ★ 44.6k
 - [PyO3](https://pyo3.rs/) - Rust bindings for Python, used by Polars and NautilusTrader; the standard way to move a hot path to Rust and call it from Python. `open-source` `advanced` ★ 16.5k
 - [hftbacktest](https://hftbacktest.readthedocs.io/) - Rust and Numba backtester that replays full order-book data with feed and order latency and queue position, for market-making research. `open-source` `advanced` ★ 5.3k
+
+## Market data
+
+Where to get prices, fundamentals, macro, crypto and alternative data, free and professional.
+
+**Top picks**
+
+- [Databento](https://databento.com/) - Exchange-direct tick, order-book and bar data for US equities, futures and options, billed by usage; new accounts get $125 of historical credit. `paid` `advanced` ★ 347
+- [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) - Free JSON endpoints for every US filer's submissions and XBRL financial facts, plus bulk archives; requests must send a User-Agent with contact details. `free` `intermediate`
+- [FRED](https://fred.stlouisfed.org/docs/api/fred/) - The St. Louis Fed's database of over 800,000 economic series, with a free API key and point-in-time vintages through ALFRED. `free` `beginner`
+- [Kenneth French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) - Fama-French factor returns and sorted portfolios, US and international, updated monthly; the reference series for factor research. `free` `beginner`
+- [WRDS](https://wrds-www.wharton.upenn.edu/) - Wharton's platform that most universities license for CRSP, Compustat, IBES, TAQ and OptionMetrics; check your library for a student login. `paid` `intermediate`
+
+### Free market data
+
+- [Alpha Vantage](https://www.alphavantage.co/) - REST API for stock, FX, crypto and economic series plus technical indicators; the free key allows 25 requests a day. `freemium` `beginner`
+- [Massive (formerly Polygon.io)](https://massive.com/) - US stocks, options, FX and crypto API; the free plan gives 5 calls a minute, end-of-day and minute bars, and two years of history. `freemium` `intermediate` ★ 1.5k
+- [Tiingo](https://www.tiingo.com/) - Clean end-of-day prices with 30+ years of history, IEX intraday and news; free plan allows 1,000 requests a day and 500 symbols a month. `freemium` `beginner`
+- [Financial Modeling Prep](https://site.financialmodelingprep.com/) - Prices, financial statements, ratios and transcripts over one API; the free plan gives 250 calls a day of end-of-day data with about five years of history. `freemium` `beginner`
+- [Finnhub](https://finnhub.io/) - Quotes, company news, earnings and fundamentals API; the free key allows 60 calls a minute, while historical candles need a paid plan. `freemium` `beginner`
+- [Alpaca Market Data](https://docs.alpaca.markets/docs/about-market-data-api) - Broker data API whose free plan streams real-time IEX quotes and serves US stock bars since 2016 at 200 requests a minute. `freemium` `intermediate` ★ 1.6k
+- [Stooq](https://stooq.com/) - Free daily and intraday price history for stocks, indices, FX and futures, downloadable in bulk as CSV with no API key. `free` `beginner`
+
+### Fundamental and macro data
+
+- [World Bank Open Data](https://data.worldbank.org/) - Development indicators for every country, such as GDP, inflation and trade, with a keyless REST API for annual series back to 1960. `free` `beginner`
+- [AQR Datasets](https://www.aqr.com/Insights/Datasets) - Monthly factor series published by AQR, such as quality minus junk, betting against beta, time-series momentum and century-long factor data. `free` `intermediate`
+- [Open Source Asset Pricing](https://www.openassetpricing.com/) - Chen and Zimmermann's replications of published cross-sectional stock predictors, with signal and portfolio files and the code that builds them. `free` `advanced` ★ 1.1k
+- [JKP Global Factor Data](https://jkpfactors.com/) - Jensen, Kelly and Pedersen's 153 factors across 93 countries, free for non-commercial use with the code that builds them from raw data. `free` `advanced`
+
+### Alternative data
+
+- [Google Trends](https://trends.google.com/trends/) - Relative search interest by term, region and time, free on the web; the official API opened in 2025 as an alpha with access by application. `free` `beginner`
+- [Quiver Quantitative](https://www.quiverquant.com/) - Congressional trades, lobbying, government contracts and insider data; browsing the site is free and the API starts at $30 a month. `freemium` `beginner`
+- [GDELT Project](https://www.gdeltproject.org/) - Open database of world news events, tone and themes updated every 15 minutes, queryable free through its APIs or Google BigQuery. `free` `intermediate`
+- [FINRA Data](https://www.finra.org/finra-data) - Free US short interest, daily short-sale volume, off-exchange (ATS) volume and corporate bond trade data, with a query API. `free` `intermediate`
+- [Kalshi API](https://docs.kalshi.com/) - Prediction-market API whose public endpoints return markets, order books and trades without an account, giving event probabilities as data. `free` `intermediate`
+
+### Crypto data
+
+- [Binance Public Data](https://data.binance.vision/) - Free daily and monthly dumps of Binance spot and futures trades, aggregated trades and klines, with download scripts in the repository. `free` `intermediate` ★ 2.6k
+- [CoinGecko API](https://docs.coingecko.com/) - Prices, market caps, volumes and exchange data for thousands of coins; the free Demo key gives 10,000 calls a month. `freemium` `beginner`
+- [Tardis.dev](https://tardis.dev/) - Tick-level trades, full order-book updates and funding for major crypto venues; the first day of each month downloads free without a key. `paid` `advanced` ★ 151
+- [DefiLlama API](https://api-docs.defillama.com/) - Free keyless API for DeFi total value locked, protocol fees, stablecoin supply and yields across chains; a paid tier adds more endpoints. `freemium` `intermediate`
+- [Dune](https://dune.com/) - SQL over decoded on-chain data from many blockchains; the free plan runs queries and dashboards on a monthly credit allowance. `freemium` `intermediate`
+- [Kaiko](https://www.kaiko.com/) - Institutional crypto trade, order-book and reference-rate data sold by licence; a free research account gives reports, and trials are by request. `paid` `advanced`
+
+### Professional and academic data
+
+- [CRSP](https://www.crsp.org/) - Survivorship-free US stock returns, prices and delistings back to 1925, the standard for academic equity research; usually reached through WRDS. `paid` `advanced`
+- [Bloomberg Terminal](https://professional.bloomberg.com/products/bloomberg-terminal/) - The desk standard for prices, news and analytics across asset classes; many universities have terminals in a finance lab for students. `paid` `intermediate`
+- [LOBSTER](https://lobsterdata.com/) - Reconstructed Nasdaq limit order books from 2007 at nanosecond resolution for academic subscribers; free sample days exist for a few large stocks. `paid` `advanced`
+- [OptionMetrics](https://optionmetrics.com/) - IvyDB historical option prices, implied volatilities and Greeks, the standard options dataset in research; usually accessed through WRDS. `paid` `advanced`
 
 ## Contributing
 

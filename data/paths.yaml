@@ -62,3 +62,66 @@ paths:
     - The Deflated Sharpe Ratio
     - The Probability of Backtest Overfitting
     - '... and the Cross-Section of Expected Returns'
+- id: filings-agent
+  title: Build an LLM research agent over SEC filings
+  who: Turn 10-Ks, 10-Qs and earnings calls into answers you can check, with an agent that cites its sources.
+  steps:
+  - title: Get the filings
+    note: Pull filings and XBRL financials straight from the SEC, or use a library that wraps the API.
+    items:
+    - SEC EDGAR APIs
+    - EdgarTools
+    - EDGAR-CRAWLER
+  - title: Turn documents into clean text
+    note: Filings mix tables, footnotes and boilerplate; convert them to structured text before any model sees them.
+    items:
+    - Docling
+    - Unstructured
+  - title: Give the agent tools
+    note: Expose filings and fundamentals to the model as tools rather than pasting them into the prompt.
+    items:
+    - SEC EDGAR MCP
+    - Financial Datasets MCP server
+    - Model Context Protocol
+  - title: Write the agent
+    note: Start with a single agent and a short loop; add more roles only when one agent clearly falls short.
+    items:
+    - Claude Agent SDK
+    - LangGraph
+    - Building effective agents
+  - title: Measure it
+    note: Score answers against questions with known answers before trusting the agent on new filings.
+    items:
+    - FinanceBench
+    - Finance Agent Benchmark
+- id: foundation-forecast
+  title: Forecast with a time-series foundation model, honestly
+  who: Try pretrained forecasting models on market data and find out whether they beat a simple baseline.
+  steps:
+  - title: Get clean price data
+    note: Daily bars are enough to start; adjust for splits and dividends and keep a calendar of trading days.
+    items:
+    - yfinance
+    - Databento
+    - exchange_calendars
+  - title: Run zero-shot forecasts
+    note: Load a pretrained model and forecast without any training; it is the cheapest experiment you can run.
+    items:
+    - Chronos
+    - TimesFM
+    - Kronos
+  - title: Build the baselines
+    note: Compare against naive, seasonal and statistical models; most published gains disappear without them.
+    items:
+    - StatsForecast
+    - Darts
+  - title: Evaluate the way benchmarks do
+    note: Use rolling-origin evaluation and the metrics standard benchmarks report, so results are comparable.
+    items:
+    - GIFT-Eval
+    - fev-bench
+  - title: Read the sceptics
+    note: Know the evidence that large models often add little for forecasting before you build on them.
+    items:
+    - Are Language Models Actually Useful for Time Series Forecasting?
+    - 'Foundation Models for Time Series Analysis: A Tutorial and Survey'

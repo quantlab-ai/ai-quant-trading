@@ -1,8 +1,8 @@
 {
  "title": "AI Quant Trading",
  "description": "Tools, models, agents and data for quantitative finance in the AI era. A curated list, checked every week, of what quant researchers, traders and developers build with now: AI agents, LLMs, time-series foundation models, ML and RL for trading, MCP data connectors, benchmarks and papers, plus the core quant libraries and data they run on.",
- "built": "2026-12-21",
- "count": 249,
+ "built": "2026-12-22",
+ "count": 280,
  "sections": [
   {
    "id": "agents",
@@ -107,6 +107,18 @@
     "Visualisation and reporting",
     "Performance and high-performance computing"
    ]
+  },
+  {
+   "id": "data",
+   "title": "Market data",
+   "intro": "Where to get prices, fundamentals, macro, crypto and alternative data, free and professional.",
+   "subsections": [
+    "Free market data",
+    "Fundamental and macro data",
+    "Alternative data",
+    "Crypto data",
+    "Professional and academic data"
+   ]
   }
  ],
  "paths": [
@@ -205,6 +217,105 @@
       "The Deflated Sharpe Ratio",
       "The Probability of Backtest Overfitting",
       "... and the Cross-Section of Expected Returns"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "filings-agent",
+   "title": "Build an LLM research agent over SEC filings",
+   "who": "Turn 10-Ks, 10-Qs and earnings calls into answers you can check, with an agent that cites its sources.",
+   "steps": [
+    {
+     "title": "Get the filings",
+     "note": "Pull filings and XBRL financials straight from the SEC, or use a library that wraps the API.",
+     "items": [
+      "SEC EDGAR APIs",
+      "EdgarTools",
+      "EDGAR-CRAWLER"
+     ]
+    },
+    {
+     "title": "Turn documents into clean text",
+     "note": "Filings mix tables, footnotes and boilerplate; convert them to structured text before any model sees them.",
+     "items": [
+      "Docling",
+      "Unstructured"
+     ]
+    },
+    {
+     "title": "Give the agent tools",
+     "note": "Expose filings and fundamentals to the model as tools rather than pasting them into the prompt.",
+     "items": [
+      "SEC EDGAR MCP",
+      "Financial Datasets MCP server",
+      "Model Context Protocol"
+     ]
+    },
+    {
+     "title": "Write the agent",
+     "note": "Start with a single agent and a short loop; add more roles only when one agent clearly falls short.",
+     "items": [
+      "Claude Agent SDK",
+      "LangGraph",
+      "Building effective agents"
+     ]
+    },
+    {
+     "title": "Measure it",
+     "note": "Score answers against questions with known answers before trusting the agent on new filings.",
+     "items": [
+      "FinanceBench",
+      "Finance Agent Benchmark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foundation-forecast",
+   "title": "Forecast with a time-series foundation model, honestly",
+   "who": "Try pretrained forecasting models on market data and find out whether they beat a simple baseline.",
+   "steps": [
+    {
+     "title": "Get clean price data",
+     "note": "Daily bars are enough to start; adjust for splits and dividends and keep a calendar of trading days.",
+     "items": [
+      "yfinance",
+      "Databento",
+      "exchange_calendars"
+     ]
+    },
+    {
+     "title": "Run zero-shot forecasts",
+     "note": "Load a pretrained model and forecast without any training; it is the cheapest experiment you can run.",
+     "items": [
+      "Chronos",
+      "TimesFM",
+      "Kronos"
+     ]
+    },
+    {
+     "title": "Build the baselines",
+     "note": "Compare against naive, seasonal and statistical models; most published gains disappear without them.",
+     "items": [
+      "StatsForecast",
+      "Darts"
+     ]
+    },
+    {
+     "title": "Evaluate the way benchmarks do",
+     "note": "Use rolling-origin evaluation and the metrics standard benchmarks report, so results are comparable.",
+     "items": [
+      "GIFT-Eval",
+      "fev-bench"
+     ]
+    },
+    {
+     "title": "Read the sceptics",
+     "note": "Know the evidence that large models often add little for forecasting before you build on them.",
+     "items": [
+      "Are Language Models Actually Useful for Time Series Forecasting?",
+      "Foundation Models for Time Series Analysis: A Tutorial and Survey"
      ]
     }
    ]
@@ -3770,6 +3881,366 @@
    "repo": "nkaz001/hftbacktest",
    "stars": 5256,
    "pushed": "2025-12-23",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/alpha-vantage",
+   "name": "Alpha Vantage",
+   "url": "https://www.alphavantage.co/",
+   "section": "data",
+   "sub": "Free market data",
+   "desc": "REST API for stock, FX, crypto and economic series plus technical indicators; the free key allows 25 requests a day.",
+   "price": "freemium",
+   "level": "beginner",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/massive-formerly-polygon-io",
+   "name": "Massive (formerly Polygon.io)",
+   "url": "https://massive.com/",
+   "section": "data",
+   "sub": "Free market data",
+   "desc": "US stocks, options, FX and crypto API; the free plan gives 5 calls a minute, end-of-day and minute bars, and two years of history.",
+   "price": "freemium",
+   "level": "intermediate",
+   "repo": "massive-com/client-python",
+   "stars": 1523,
+   "pushed": "2026-12-17",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/tiingo",
+   "name": "Tiingo",
+   "url": "https://www.tiingo.com/",
+   "section": "data",
+   "sub": "Free market data",
+   "desc": "Clean end-of-day prices with 30+ years of history, IEX intraday and news; free plan allows 1,000 requests a day and 500 symbols a month.",
+   "price": "freemium",
+   "level": "beginner",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/financial-modeling-prep",
+   "name": "Financial Modeling Prep",
+   "url": "https://site.financialmodelingprep.com/",
+   "section": "data",
+   "sub": "Free market data",
+   "desc": "Prices, financial statements, ratios and transcripts over one API; the free plan gives 250 calls a day of end-of-day data with about five years of history.",
+   "price": "freemium",
+   "level": "beginner",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/finnhub",
+   "name": "Finnhub",
+   "url": "https://finnhub.io/",
+   "section": "data",
+   "sub": "Free market data",
+   "desc": "Quotes, company news, earnings and fundamentals API; the free key allows 60 calls a minute, while historical candles need a paid plan.",
+   "price": "freemium",
+   "level": "beginner",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/alpaca-market-data",
+   "name": "Alpaca Market Data",
+   "url": "https://docs.alpaca.markets/docs/about-market-data-api",
+   "section": "data",
+   "sub": "Free market data",
+   "desc": "Broker data API whose free plan streams real-time IEX quotes and serves US stock bars since 2016 at 200 requests a minute.",
+   "price": "freemium",
+   "level": "intermediate",
+   "repo": "alpacahq/alpaca-py",
+   "stars": 1638,
+   "pushed": "2026-12-18",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/databento",
+   "name": "Databento",
+   "url": "https://databento.com/",
+   "section": "data",
+   "sub": "Free market data",
+   "desc": "Exchange-direct tick, order-book and bar data for US equities, futures and options, billed by usage; new accounts get $125 of historical credit.",
+   "price": "paid",
+   "level": "advanced",
+   "pick": true,
+   "repo": "databento/databento-python",
+   "stars": 347,
+   "pushed": "2026-12-18",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/stooq",
+   "name": "Stooq",
+   "url": "https://stooq.com/",
+   "section": "data",
+   "sub": "Free market data",
+   "desc": "Free daily and intraday price history for stocks, indices, FX and futures, downloadable in bulk as CSV with no API key.",
+   "price": "free",
+   "level": "beginner",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/sec-edgar-apis",
+   "name": "SEC EDGAR APIs",
+   "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+   "section": "data",
+   "sub": "Fundamental and macro data",
+   "desc": "Free JSON endpoints for every US filer's submissions and XBRL financial facts, plus bulk archives; requests must send a User-Agent with contact details.",
+   "price": "free",
+   "level": "intermediate",
+   "pick": true
+  },
+  {
+   "id": "data/fred",
+   "name": "FRED",
+   "url": "https://fred.stlouisfed.org/docs/api/fred/",
+   "section": "data",
+   "sub": "Fundamental and macro data",
+   "desc": "The St. Louis Fed's database of over 800,000 economic series, with a free API key and point-in-time vintages through ALFRED.",
+   "price": "free",
+   "level": "beginner",
+   "pick": true
+  },
+  {
+   "id": "data/world-bank-open-data",
+   "name": "World Bank Open Data",
+   "url": "https://data.worldbank.org/",
+   "section": "data",
+   "sub": "Fundamental and macro data",
+   "desc": "Development indicators for every country, such as GDP, inflation and trade, with a keyless REST API for annual series back to 1960.",
+   "price": "free",
+   "level": "beginner"
+  },
+  {
+   "id": "data/kenneth-french-data-library",
+   "name": "Kenneth French Data Library",
+   "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+   "section": "data",
+   "sub": "Fundamental and macro data",
+   "desc": "Fama-French factor returns and sorted portfolios, US and international, updated monthly; the reference series for factor research.",
+   "price": "free",
+   "level": "beginner",
+   "pick": true,
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/aqr-datasets",
+   "name": "AQR Datasets",
+   "url": "https://www.aqr.com/Insights/Datasets",
+   "section": "data",
+   "sub": "Fundamental and macro data",
+   "desc": "Monthly factor series published by AQR, such as quality minus junk, betting against beta, time-series momentum and century-long factor data.",
+   "price": "free",
+   "level": "intermediate",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/open-source-asset-pricing",
+   "name": "Open Source Asset Pricing",
+   "url": "https://www.openassetpricing.com/",
+   "section": "data",
+   "sub": "Fundamental and macro data",
+   "desc": "Chen and Zimmermann's replications of published cross-sectional stock predictors, with signal and portfolio files and the code that builds them.",
+   "price": "free",
+   "level": "advanced",
+   "repo": "OpenSourceAP/CrossSection",
+   "stars": 1112,
+   "pushed": "2026-10-27",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/jkp-global-factor-data",
+   "name": "JKP Global Factor Data",
+   "url": "https://jkpfactors.com/",
+   "section": "data",
+   "sub": "Fundamental and macro data",
+   "desc": "Jensen, Kelly and Pedersen's 153 factors across 93 countries, free for non-commercial use with the code that builds them from raw data.",
+   "price": "free",
+   "level": "advanced",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/google-trends",
+   "name": "Google Trends",
+   "url": "https://trends.google.com/trends/",
+   "section": "data",
+   "sub": "Alternative data",
+   "desc": "Relative search interest by term, region and time, free on the web; the official API opened in 2025 as an alpha with access by application.",
+   "price": "free",
+   "level": "beginner",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/quiver-quantitative",
+   "name": "Quiver Quantitative",
+   "url": "https://www.quiverquant.com/",
+   "section": "data",
+   "sub": "Alternative data",
+   "desc": "Congressional trades, lobbying, government contracts and insider data; browsing the site is free and the API starts at $30 a month.",
+   "price": "freemium",
+   "level": "beginner",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/gdelt-project",
+   "name": "GDELT Project",
+   "url": "https://www.gdeltproject.org/",
+   "section": "data",
+   "sub": "Alternative data",
+   "desc": "Open database of world news events, tone and themes updated every 15 minutes, queryable free through its APIs or Google BigQuery.",
+   "price": "free",
+   "level": "intermediate",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/finra-data",
+   "name": "FINRA Data",
+   "url": "https://www.finra.org/finra-data",
+   "section": "data",
+   "sub": "Alternative data",
+   "desc": "Free US short interest, daily short-sale volume, off-exchange (ATS) volume and corporate bond trade data, with a query API.",
+   "price": "free",
+   "level": "intermediate"
+  },
+  {
+   "id": "data/kalshi-api",
+   "name": "Kalshi API",
+   "url": "https://docs.kalshi.com/",
+   "section": "data",
+   "sub": "Alternative data",
+   "desc": "Prediction-market API whose public endpoints return markets, order books and trades without an account, giving event probabilities as data.",
+   "price": "free",
+   "level": "intermediate",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/binance-public-data",
+   "name": "Binance Public Data",
+   "url": "https://data.binance.vision/",
+   "section": "data",
+   "sub": "Crypto data",
+   "desc": "Free daily and monthly dumps of Binance spot and futures trades, aggregated trades and klines, with download scripts in the repository.",
+   "price": "free",
+   "level": "intermediate",
+   "repo": "binance/binance-public-data",
+   "stars": 2612,
+   "pushed": "2026-10-16",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/coingecko-api",
+   "name": "CoinGecko API",
+   "url": "https://docs.coingecko.com/",
+   "section": "data",
+   "sub": "Crypto data",
+   "desc": "Prices, market caps, volumes and exchange data for thousands of coins; the free Demo key gives 10,000 calls a month.",
+   "price": "freemium",
+   "level": "beginner",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/tardis-dev",
+   "name": "Tardis.dev",
+   "url": "https://tardis.dev/",
+   "section": "data",
+   "sub": "Crypto data",
+   "desc": "Tick-level trades, full order-book updates and funding for major crypto venues; the first day of each month downloads free without a key.",
+   "price": "paid",
+   "level": "advanced",
+   "repo": "tardis-dev/tardis-python",
+   "stars": 151,
+   "pushed": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/defillama-api",
+   "name": "DefiLlama API",
+   "url": "https://api-docs.defillama.com/",
+   "section": "data",
+   "sub": "Crypto data",
+   "desc": "Free keyless API for DeFi total value locked, protocol fees, stablecoin supply and yields across chains; a paid tier adds more endpoints.",
+   "price": "freemium",
+   "level": "intermediate",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/dune",
+   "name": "Dune",
+   "url": "https://dune.com/",
+   "section": "data",
+   "sub": "Crypto data",
+   "desc": "SQL over decoded on-chain data from many blockchains; the free plan runs queries and dashboards on a monthly credit allowance.",
+   "price": "freemium",
+   "level": "intermediate",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/kaiko",
+   "name": "Kaiko",
+   "url": "https://www.kaiko.com/",
+   "section": "data",
+   "sub": "Crypto data",
+   "desc": "Institutional crypto trade, order-book and reference-rate data sold by licence; a free research account gives reports, and trials are by request.",
+   "price": "paid",
+   "level": "advanced",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/wrds",
+   "name": "WRDS",
+   "url": "https://wrds-www.wharton.upenn.edu/",
+   "section": "data",
+   "sub": "Professional and academic data",
+   "desc": "Wharton's platform that most universities license for CRSP, Compustat, IBES, TAQ and OptionMetrics; check your library for a student login.",
+   "price": "paid",
+   "level": "intermediate",
+   "pick": true,
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/crsp",
+   "name": "CRSP",
+   "url": "https://www.crsp.org/",
+   "section": "data",
+   "sub": "Professional and academic data",
+   "desc": "Survivorship-free US stock returns, prices and delistings back to 1925, the standard for academic equity research; usually reached through WRDS.",
+   "price": "paid",
+   "level": "advanced",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/bloomberg-terminal",
+   "name": "Bloomberg Terminal",
+   "url": "https://professional.bloomberg.com/products/bloomberg-terminal/",
+   "section": "data",
+   "sub": "Professional and academic data",
+   "desc": "The desk standard for prices, news and analytics across asset classes; many universities have terminals in a finance lab for students.",
+   "price": "paid",
+   "level": "intermediate",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/lobster",
+   "name": "LOBSTER",
+   "url": "https://lobsterdata.com/",
+   "section": "data",
+   "sub": "Professional and academic data",
+   "desc": "Reconstructed Nasdaq limit order books from 2007 at nanosecond resolution for academic subscribers; free sample days exist for a few large stocks.",
+   "price": "paid",
+   "level": "advanced",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "data/optionmetrics",
+   "name": "OptionMetrics",
+   "url": "https://optionmetrics.com/",
+   "section": "data",
+   "sub": "Professional and academic data",
+   "desc": "IvyDB historical option prices, implied volatilities and Greeks, the standard options dataset in research; usually accessed through WRDS.",
+   "price": "paid",
+   "level": "advanced",
    "checked": "2026-12-19"
   }
  ]
