@@ -1,8 +1,8 @@
 {
  "title": "AI Quant Trading",
  "description": "Tools, models, agents and data for quantitative finance in the AI era. A curated list, checked every week, of what quant researchers, traders and developers build with now: AI agents, LLMs, time-series foundation models, ML and RL for trading, MCP data connectors, benchmarks and papers, plus the core quant libraries and data they run on.",
- "built": "2026-12-22",
- "count": 280,
+ "built": "2026-12-23",
+ "count": 292,
  "sections": [
   {
    "id": "agents",
@@ -118,6 +118,17 @@
     "Alternative data",
     "Crypto data",
     "Professional and academic data"
+   ]
+  },
+  {
+   "id": "follow",
+   "title": "Follow",
+   "intro": "Where new AI and quant research, tools and discussion show up first.",
+   "subsections": [
+    "Forums and Q&A",
+    "Newsletters",
+    "Podcasts and video",
+    "Conferences and research venues"
    ]
   }
  ],
@@ -334,9 +345,9 @@
    "ai": true,
    "pick": true,
    "repo": "TauricResearch/TradingAgents",
-   "stars": 126816,
-   "pushed": "2026-12-15",
-   "checked": "2026-12-19"
+   "stars": 127154,
+   "pushed": "2026-12-22",
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/tradingagents-cn",
@@ -351,7 +362,7 @@
    "repo": "hsliuping/TradingAgents-CN",
    "stars": 33362,
    "pushed": "2026-12-02",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/ai-hedge-fund",
@@ -366,7 +377,7 @@
    "repo": "virattt/ai-hedge-fund",
    "stars": 65188,
    "pushed": "2026-12-08",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/contesttrade",
@@ -381,7 +392,7 @@
    "repo": "FinStep-AI/ContestTrade",
    "stars": 685,
    "pushed": "2025-12-22",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/valuecell",
@@ -394,9 +405,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "ValueCell-ai/valuecell",
-   "stars": 11081,
+   "stars": 11082,
    "pushed": "2026-03-09",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/finrobot",
@@ -409,9 +420,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "AI4Finance-Foundation/FinRobot",
-   "stars": 8617,
+   "stars": 8642,
    "pushed": "2026-12-15",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/dexter",
@@ -426,7 +437,7 @@
    "repo": "virattt/dexter",
    "stars": 28096,
    "pushed": "2026-09-23",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/claude-for-financial-services",
@@ -440,9 +451,9 @@
    "ai": true,
    "pick": true,
    "repo": "anthropics/financial-services",
-   "stars": 42007,
+   "stars": 42186,
    "pushed": "2026-11-30",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/gpt-researcher",
@@ -455,9 +466,9 @@
    "level": "beginner",
    "ai": true,
    "repo": "assafelovic/gpt-researcher",
-   "stars": 31251,
+   "stars": 31305,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/storm",
@@ -472,7 +483,7 @@
    "repo": "stanford-oval/storm",
    "stars": 32069,
    "pushed": "2025-09-30",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/fincept-terminal",
@@ -485,9 +496,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "Fincept-Corporation/FinceptTerminal",
-   "stars": 34895,
+   "stars": 35041,
    "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/alphaxiv",
@@ -499,7 +510,7 @@
    "price": "free",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/notebooklm",
@@ -511,7 +522,7 @@
    "price": "freemium",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/elicit",
@@ -523,7 +534,7 @@
    "price": "freemium",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/rd-agent",
@@ -539,7 +550,7 @@
    "repo": "microsoft/RD-Agent",
    "stars": 15821,
    "pushed": "2026-12-10",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/quantaalpha",
@@ -552,9 +563,9 @@
    "level": "advanced",
    "ai": true,
    "repo": "QuantaAlpha/QuantaAlpha",
-   "stars": 1732,
+   "stars": 1739,
    "pushed": "2026-06-29",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/alphaagent",
@@ -567,9 +578,9 @@
    "level": "advanced",
    "ai": true,
    "repo": "RndmVariableQ/AlphaAgent",
-   "stars": 452,
+   "stars": 453,
    "pushed": "2026-07-03",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/alphagen",
@@ -584,7 +595,7 @@
    "repo": "ICT-FinD-Lab/alphagen",
    "stars": 1321,
    "pushed": "2026-06-04",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/langgraph",
@@ -600,7 +611,7 @@
    "repo": "langchain-ai/langgraph",
    "stars": 46531,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/openai-agents-sdk",
@@ -615,7 +626,7 @@
    "repo": "openai/openai-agents-python",
    "stars": 31385,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/claude-agent-sdk",
@@ -628,9 +639,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "anthropics/claude-agent-sdk-python",
-   "stars": 8825,
-   "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "stars": 8848,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/microsoft-agent-framework",
@@ -645,7 +656,7 @@
    "repo": "microsoft/agent-framework",
    "stars": 433,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/crewai",
@@ -660,7 +671,7 @@
    "repo": "crewAIInc/crewAI",
    "stars": 62062,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/pydanticai",
@@ -675,7 +686,7 @@
    "repo": "pydantic/pydantic-ai",
    "stars": 21805,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/smolagents",
@@ -690,7 +701,7 @@
    "repo": "huggingface/smolagents",
    "stars": 30905,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/dspy",
@@ -705,7 +716,7 @@
    "repo": "stanfordnlp/dspy",
    "stars": 39586,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/agno",
@@ -718,9 +729,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "agno-agi/agno",
-   "stars": 43553,
-   "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "stars": 43600,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "agents/mars",
@@ -735,7 +746,7 @@
    "repo": "microsoft/MarS",
    "stars": 1903,
    "pushed": "2026-12-12",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/fingpt",
@@ -749,9 +760,9 @@
    "ai": true,
    "pick": true,
    "repo": "AI4Finance-Foundation/FinGPT",
-   "stars": 21830,
+   "stars": 21847,
    "pushed": "2026-12-15",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/bloomberggpt-a-large-language-model-for-finance",
@@ -765,7 +776,7 @@
    "ai": true,
    "year": 2023,
    "author": "Shijie Wu et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/fin-r1",
@@ -780,7 +791,7 @@
    "repo": "SUFE-AIFLM-Lab/Fin-R1",
    "stars": 825,
    "pushed": "2025-03-27",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/pixiu-finma-and-finben",
@@ -795,7 +806,7 @@
    "repo": "The-FinAI/PIXIU",
    "stars": 899,
    "pushed": "2026-10-08",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/open-finllms-open-multimodal-large-language-models-for-financial-applications",
@@ -809,7 +820,7 @@
    "ai": true,
    "year": 2024,
    "author": "Jimin Huang et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/palmyra-fin-70b-32k",
@@ -821,7 +832,7 @@
    "price": "free",
    "level": "advanced",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/xuanyuan",
@@ -836,7 +847,7 @@
    "repo": "Duxiaoman-DI/XuanYuan",
    "stars": 1325,
    "pushed": "2025-01-07",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/finbert",
@@ -850,9 +861,9 @@
    "ai": true,
    "pick": true,
    "repo": "ProsusAI/finBERT",
-   "stars": 2310,
+   "stars": 2313,
    "pushed": "2026-10-12",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/finbert-tone",
@@ -864,7 +875,7 @@
    "price": "open-source",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/sec-bert",
@@ -876,7 +887,7 @@
    "price": "open-source",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/distilroberta-financial-news-sentiment",
@@ -888,7 +899,7 @@
    "price": "open-source",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/financial-statement-analysis-with-large-language-models",
@@ -902,7 +913,7 @@
    "ai": true,
    "year": 2024,
    "author": "Alex Kim, Maximilian Muhn and Valeri Nikolaev",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/docling",
@@ -918,7 +929,7 @@
    "repo": "docling-project/docling",
    "stars": 72188,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/mineru",
@@ -933,7 +944,7 @@
    "repo": "opendatalab/MinerU",
    "stars": 85447,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/marker",
@@ -948,7 +959,7 @@
    "repo": "datalab-to/marker",
    "stars": 41300,
    "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/unstructured",
@@ -961,9 +972,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "Unstructured-IO/unstructured",
-   "stars": 15994,
-   "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "stars": 16020,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/edgar-crawler",
@@ -978,7 +989,7 @@
    "repo": "lefterisloukas/edgar-crawler",
    "stars": 557,
    "pushed": "2025-07-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/unsloth",
@@ -994,7 +1005,7 @@
    "repo": "unslothai/unsloth",
    "stars": 84729,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/trl",
@@ -1009,7 +1020,7 @@
    "repo": "huggingface/trl",
    "stars": 20049,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/llama-factory",
@@ -1024,7 +1035,7 @@
    "repo": "hiyouga/LlamaFactory",
    "stars": 76627,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/vllm",
@@ -1039,7 +1050,7 @@
    "repo": "vllm-project/vllm",
    "stars": 99164,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/ollama",
@@ -1054,7 +1065,7 @@
    "repo": "ollama/ollama",
    "stars": 190784,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "llms/llama-cpp",
@@ -1069,7 +1080,7 @@
    "repo": "ggml-org/llama.cpp",
    "stars": 139910,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/chronos",
@@ -1083,9 +1094,9 @@
    "ai": true,
    "pick": true,
    "repo": "amazon-science/chronos-forecasting",
-   "stars": 6596,
-   "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "stars": 6615,
+   "pushed": "2026-12-22",
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/timesfm",
@@ -1101,7 +1112,7 @@
    "repo": "google-research/timesfm",
    "stars": 36534,
    "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/moirai-uni2ts",
@@ -1114,9 +1125,9 @@
    "level": "advanced",
    "ai": true,
    "repo": "SalesforceAIResearch/uni2ts",
-   "stars": 1643,
+   "stars": 1645,
    "pushed": "2026-06-02",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/time-moe",
@@ -1131,7 +1142,7 @@
    "repo": "Time-MoE/Time-MoE",
    "stars": 1016,
    "pushed": "2026-03-21",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/granite-time-series-tinytimemixer",
@@ -1146,7 +1157,7 @@
    "repo": "ibm-granite/granite-tsfm",
    "stars": 928,
    "pushed": "2026-12-16",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/timegpt-nixtla",
@@ -1160,8 +1171,8 @@
    "ai": true,
    "repo": "Nixtla/nixtla",
    "stars": 4065,
-   "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/lag-llama",
@@ -1176,7 +1187,7 @@
    "repo": "time-series-foundation-models/lag-llama",
    "stars": 1609,
    "pushed": "2025-06-06",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/moment",
@@ -1191,7 +1202,7 @@
    "repo": "moment-timeseries-foundation-model/moment",
    "stars": 894,
    "pushed": "2026-02-10",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/timer-and-sundial-thuml",
@@ -1206,7 +1217,7 @@
    "repo": "thuml/Large-Time-Series-Model",
    "stars": 1031,
    "pushed": "2026-03-22",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/tirex",
@@ -1221,7 +1232,7 @@
    "repo": "NX-AI/tirex",
    "stars": 317,
    "pushed": "2026-12-15",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/tabpfn-ts",
@@ -1234,9 +1245,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "PriorLabs/tabpfn-time-series",
-   "stars": 486,
-   "pushed": "2026-12-14",
-   "checked": "2026-12-19"
+   "stars": 487,
+   "pushed": "2026-12-22",
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/kronos",
@@ -1252,7 +1263,7 @@
    "repo": "shiyu-coder/Kronos",
    "stars": 50316,
    "pushed": "2026-04-13",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/fincast",
@@ -1267,7 +1278,7 @@
    "repo": "vincent05r/FinCast-fts",
    "stars": 149,
    "pushed": "2026-06-22",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/darts",
@@ -1283,7 +1294,7 @@
    "repo": "unit8co/darts",
    "stars": 9630,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/neuralforecast",
@@ -1296,9 +1307,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "Nixtla/neuralforecast",
-   "stars": 4353,
-   "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "stars": 4363,
+   "pushed": "2026-12-21",
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/statsforecast",
@@ -1311,9 +1322,9 @@
    "level": "beginner",
    "ai": true,
    "repo": "Nixtla/statsforecast",
-   "stars": 5036,
-   "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "stars": 5040,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/mlforecast",
@@ -1326,9 +1337,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "Nixtla/mlforecast",
-   "stars": 1322,
-   "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "stars": 1324,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/autogluon",
@@ -1342,9 +1353,9 @@
    "ai": true,
    "pick": true,
    "repo": "autogluon/autogluon",
-   "stars": 10869,
-   "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "stars": 10879,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/sktime",
@@ -1359,7 +1370,7 @@
    "repo": "sktime/sktime",
    "stars": 10139,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/gluonts",
@@ -1372,9 +1383,9 @@
    "level": "advanced",
    "ai": true,
    "repo": "awslabs/gluonts",
-   "stars": 5274,
+   "stars": 5276,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/pytorch-forecasting",
@@ -1389,7 +1400,7 @@
    "repo": "sktime/pytorch-forecasting",
    "stars": 5035,
    "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/time-series-library-tslib",
@@ -1404,7 +1415,7 @@
    "repo": "thuml/Time-Series-Library",
    "stars": 13177,
    "pushed": "2026-04-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "forecasting/skforecast",
@@ -1419,7 +1430,7 @@
    "repo": "skforecast/skforecast",
    "stars": 1556,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/qlib",
@@ -1435,7 +1446,7 @@
    "repo": "microsoft/qlib",
    "stars": 51228,
    "pushed": "2026-12-09",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/veighna-vn-py",
@@ -1450,7 +1461,7 @@
    "repo": "vnpy/vnpy",
    "stars": 46807,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/gplearn",
@@ -1465,7 +1476,7 @@
    "repo": "trevorstephens/gplearn",
    "stars": 1904,
    "pushed": "2026-08-14",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/lightgbm",
@@ -1481,7 +1492,7 @@
    "repo": "lightgbm-org/LightGBM",
    "stars": 19096,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/xgboost",
@@ -1496,7 +1507,7 @@
    "repo": "dmlc/xgboost",
    "stars": 29105,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/scikit-learn",
@@ -1511,7 +1522,7 @@
    "repo": "scikit-learn/scikit-learn",
    "stars": 68611,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/finrl",
@@ -1525,9 +1536,9 @@
    "ai": true,
    "pick": true,
    "repo": "AI4Finance-Foundation/FinRL",
-   "stars": 17356,
+   "stars": 17380,
    "pushed": "2026-12-15",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/finrl-meta",
@@ -1540,9 +1551,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "AI4Finance-Foundation/FinRL-Meta",
-   "stars": 1976,
+   "stars": 1977,
    "pushed": "2026-12-08",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/elegantrl",
@@ -1555,9 +1566,9 @@
    "level": "advanced",
    "ai": true,
    "repo": "AI4Finance-Foundation/ElegantRL",
-   "stars": 4386,
+   "stars": 4388,
    "pushed": "2026-02-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/stable-baselines3",
@@ -1570,9 +1581,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "DLR-RM/stable-baselines3",
-   "stars": 14141,
+   "stars": 14151,
    "pushed": "2026-12-11",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/tensortrade",
@@ -1587,7 +1598,7 @@
    "repo": "tensortrade-org/tensortrade",
    "stars": 7374,
    "pushed": "2026-02-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/trademaster",
@@ -1600,9 +1611,9 @@
    "level": "advanced",
    "ai": true,
    "repo": "TradeMaster-NTU/TradeMaster",
-   "stars": 3159,
+   "stars": 3163,
    "pushed": "2025-06-04",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/lobframe",
@@ -1615,9 +1626,9 @@
    "level": "advanced",
    "ai": true,
    "repo": "FinancialComputingUCL/LOBFrame",
-   "stars": 272,
+   "stars": 274,
    "pushed": "2026-11-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/tlob",
@@ -1630,9 +1641,9 @@
    "level": "advanced",
    "ai": true,
    "repo": "LeonardoBerti00/TLOB",
-   "stars": 190,
+   "stars": 191,
    "pushed": "2026-02-24",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/deeplob-code",
@@ -1647,7 +1658,7 @@
    "repo": "zcakhaa/DeepLOB-Deep-Convolutional-Neural-Networks-for-Limit-Order-Books",
    "stars": 633,
    "pushed": "2021-07-15",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/trading-momentum-transformer",
@@ -1662,7 +1673,7 @@
    "repo": "kieranjwood/trading-momentum-transformer",
    "stars": 648,
    "pushed": "2026-03-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/tsfresh",
@@ -1675,9 +1686,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "blue-yonder/tsfresh",
-   "stars": 9508,
-   "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "stars": 9510,
+   "pushed": "2026-12-20",
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/feature-engine",
@@ -1692,7 +1703,7 @@
    "repo": "feature-engine/feature_engine",
    "stars": 2302,
    "pushed": "2026-12-09",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/purged-cross-validation",
@@ -1707,7 +1718,7 @@
    "repo": "eslazarev/purged-cross-validation",
    "stars": 70,
    "pushed": "2026-12-13",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/shap",
@@ -1722,7 +1733,7 @@
    "repo": "shap/shap",
    "stars": 25937,
    "pushed": "2026-12-13",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/optuna",
@@ -1737,7 +1748,7 @@
    "repo": "optuna/optuna",
    "stars": 15199,
    "pushed": "2026-12-11",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/mlflow",
@@ -1752,7 +1763,7 @@
    "repo": "mlflow/mlflow",
    "stars": 29299,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/machine-learning-for-trading-stefan-jansen",
@@ -1770,7 +1781,7 @@
    "pushed": "2026-12-16",
    "year": 2020,
    "author": "Stefan Jansen",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/advances-in-financial-machine-learning",
@@ -1785,7 +1796,7 @@
    "pick": true,
    "year": 2018,
    "author": "Marcos López de Prado",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/machine-learning-for-asset-managers",
@@ -1799,7 +1810,7 @@
    "ai": true,
    "year": 2020,
    "author": "Marcos López de Prado",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/machine-learning-in-finance-from-theory-to-practice",
@@ -1813,7 +1824,7 @@
    "ai": true,
    "year": 2020,
    "author": "Matthew F. Dixon, Igor Halperin, Paul Bilokon",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "ml/georgia-tech-ml4t",
@@ -1825,7 +1836,7 @@
    "price": "free",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/model-context-protocol",
@@ -1838,7 +1849,7 @@
    "level": "intermediate",
    "ai": true,
    "pick": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/official-mcp-registry",
@@ -1853,7 +1864,7 @@
    "repo": "modelcontextprotocol/registry",
    "stars": 7584,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/fastmcp",
@@ -1866,9 +1877,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "PrefectHQ/fastmcp",
-   "stars": 29065,
-   "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "stars": 29095,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/awesome-mcp-servers",
@@ -1883,7 +1894,7 @@
    "repo": "punkpeye/awesome-mcp-servers",
    "stars": 99378,
    "pushed": "2026-12-16",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/massive-mcp-server",
@@ -1898,7 +1909,7 @@
    "repo": "massive-com/mcp_massive",
    "stars": 405,
    "pushed": "2026-11-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/alpha-vantage-mcp-server",
@@ -1911,9 +1922,9 @@
    "level": "beginner",
    "ai": true,
    "repo": "alphavantage/alpha_vantage_mcp",
-   "stars": 231,
-   "pushed": "2026-12-02",
-   "checked": "2026-12-19"
+   "stars": 232,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/twelve-data-mcp-server",
@@ -1928,7 +1939,7 @@
    "repo": "twelvedata/mcp",
    "stars": 93,
    "pushed": "2026-11-16",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/openbb-mcp-server",
@@ -1940,7 +1951,7 @@
    "price": "open-source",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/yahoo-finance-mcp-server",
@@ -1955,7 +1966,7 @@
    "repo": "Alex2Yang97/yahoo-finance-mcp",
    "stars": 378,
    "pushed": "2026-09-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/lseg-mcp-server",
@@ -1967,7 +1978,7 @@
    "price": "paid",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/morningstar-mcp-server",
@@ -1979,7 +1990,7 @@
    "price": "paid",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/financial-datasets-mcp-server",
@@ -1995,7 +2006,7 @@
    "repo": "financial-datasets/mcp-server",
    "stars": 2340,
    "pushed": "2025-06-05",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/sec-edgar-mcp",
@@ -2011,7 +2022,7 @@
    "repo": "stefanoamorelli/sec-edgar-mcp",
    "stars": 397,
    "pushed": "2026-11-01",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/kensho-llm-ready-api-s-p-global",
@@ -2023,7 +2034,7 @@
    "price": "paid",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/factset-ai-ready-data-mcp",
@@ -2035,7 +2046,7 @@
    "price": "paid",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/alpaca-mcp-server",
@@ -2049,9 +2060,9 @@
    "ai": true,
    "pick": true,
    "repo": "alpacahq/alpaca-mcp-server",
-   "stars": 1202,
+   "stars": 1219,
    "pushed": "2026-11-24",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/interactive-brokers-ai-integration",
@@ -2063,7 +2074,7 @@
    "price": "free",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/kalshi-mcp-server",
@@ -2074,7 +2085,8 @@
    "desc": "Kalshi's hosted server for prediction-market data with no account needed, plus portfolio access through OAuth scopes.",
    "price": "free",
    "level": "beginner",
-   "ai": true
+   "ai": true,
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/quantconnect-mcp-server",
@@ -2087,9 +2099,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "QuantConnect/mcp-server",
-   "stars": 93,
+   "stars": 94,
    "pushed": "2026-10-26",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/coingecko-mcp-server",
@@ -2101,7 +2113,7 @@
    "price": "freemium",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/ccxt-mcp-server",
@@ -2113,7 +2125,7 @@
    "price": "open-source",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/coinbase-agentkit",
@@ -2128,7 +2140,7 @@
    "repo": "coinbase/agentkit",
    "stars": 1375,
    "pushed": "2026-12-07",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/cryptoquant-mcp-server",
@@ -2140,7 +2152,7 @@
    "price": "freemium",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/edgar-corpus",
@@ -2152,7 +2164,7 @@
    "price": "free",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/teraflopai-sec-edgar",
@@ -2164,7 +2176,7 @@
    "price": "free",
    "level": "advanced",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/spgispeech",
@@ -2176,7 +2188,7 @@
    "price": "free",
    "level": "advanced",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/multi-source-financial-news",
@@ -2188,7 +2200,7 @@
    "price": "free",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "mcp/twitter-financial-news-sentiment",
@@ -2200,7 +2212,7 @@
    "price": "free",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/claude-code",
@@ -2214,9 +2226,9 @@
    "ai": true,
    "pick": true,
    "repo": "anthropics/claude-code",
-   "stars": 159789,
-   "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "stars": 160222,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/codex-cli",
@@ -2232,7 +2244,7 @@
    "repo": "openai/codex",
    "stars": 139227,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/gemini-cli",
@@ -2247,7 +2259,7 @@
    "repo": "google-gemini/gemini-cli",
    "stars": 110108,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/cursor",
@@ -2259,7 +2271,7 @@
    "price": "freemium",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/github-copilot",
@@ -2271,7 +2283,7 @@
    "price": "freemium",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/aider",
@@ -2284,9 +2296,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "Aider-AI/aider",
-   "stars": 50536,
+   "stars": 50576,
    "pushed": "2026-05-22",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/openhands",
@@ -2299,9 +2311,9 @@
    "level": "intermediate",
    "ai": true,
    "repo": "OpenHands/OpenHands",
-   "stars": 95907,
-   "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "stars": 96184,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/jupyter-ai",
@@ -2317,7 +2329,7 @@
    "repo": "jupyterlab/jupyter-ai",
    "stars": 4466,
    "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/marimo",
@@ -2332,7 +2344,7 @@
    "repo": "marimo-team/marimo",
    "stars": 24013,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/positron",
@@ -2347,7 +2359,7 @@
    "repo": "posit-dev/positron",
    "stars": 4385,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/google-colab",
@@ -2359,7 +2371,7 @@
    "price": "freemium",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/building-effective-agents",
@@ -2374,7 +2386,7 @@
    "pick": true,
    "year": 2024,
    "author": "Erik Schluntz and Barry Zhang",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/claude-code-best-practices",
@@ -2386,7 +2398,7 @@
    "price": "free",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/writing-effective-tools-for-agents",
@@ -2399,7 +2411,7 @@
    "level": "intermediate",
    "ai": true,
    "year": 2025,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/a-practical-guide-to-building-agents",
@@ -2412,7 +2424,7 @@
    "level": "beginner",
    "ai": true,
    "year": 2025,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/12-factor-agents",
@@ -2427,7 +2439,7 @@
    "repo": "humanlayer/12-factor-agents",
    "stars": 27754,
    "pushed": "2025-09-21",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "coding/agents-md",
@@ -2439,7 +2451,7 @@
    "price": "free",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/financebench",
@@ -2455,7 +2467,7 @@
    "repo": "patronus-ai/financebench",
    "stars": 404,
    "pushed": "2024-12-03",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/finben-a-holistic-financial-benchmark-for-llms",
@@ -2469,7 +2481,7 @@
    "ai": true,
    "year": 2024,
    "author": "Qianqian Xie et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/finance-agent-benchmark",
@@ -2481,7 +2493,7 @@
    "price": "free",
    "level": "intermediate",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/open-financial-llm-leaderboard",
@@ -2493,7 +2505,7 @@
    "price": "free",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/finmteb",
@@ -2508,7 +2520,7 @@
    "repo": "yixuantt/FinMTEB",
    "stars": 56,
    "pushed": "2026-12-04",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/investorbench",
@@ -2522,7 +2534,7 @@
    "ai": true,
    "year": 2024,
    "author": "Haohang Li et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/stockbench",
@@ -2537,7 +2549,7 @@
    "repo": "ChenYXxxx/stockbench",
    "stars": 189,
    "pushed": "2025-10-28",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/livetradebench",
@@ -2551,7 +2563,7 @@
    "ai": true,
    "year": 2025,
    "author": "Haofei Yu et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/gift-eval",
@@ -2567,7 +2579,7 @@
    "repo": "SalesforceAIResearch/gift-eval",
    "stars": 296,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/fev-bench",
@@ -2581,9 +2593,9 @@
    "ai": true,
    "pick": true,
    "repo": "autogluon/fev",
-   "stars": 201,
-   "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "stars": 203,
+   "pushed": "2026-12-22",
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/tfb",
@@ -2598,7 +2610,7 @@
    "repo": "decisionintelligence/TFB",
    "stars": 1775,
    "pushed": "2026-10-08",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/monash-time-series-forecasting-archive",
@@ -2610,7 +2622,7 @@
    "price": "free",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/financial-phrasebank",
@@ -2622,7 +2634,7 @@
    "price": "free",
    "level": "beginner",
    "ai": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/fnspid",
@@ -2637,7 +2649,7 @@
    "repo": "Zdong104/FNSPID_Financial_News_Dataset",
    "stars": 495,
    "pushed": "2025-07-24",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/finqa",
@@ -2652,7 +2664,7 @@
    "repo": "czyssrs/FinQA",
    "stars": 418,
    "pushed": "2022-06-06",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/tat-qa",
@@ -2667,7 +2679,7 @@
    "repo": "NExTplusplus/TAT-QA",
    "stars": 150,
    "pushed": "2024-12-09",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/trillion-dollar-words",
@@ -2682,7 +2694,7 @@
    "repo": "gtfintechlab/fomc-hawkish-dovish",
    "stars": 77,
    "pushed": "2024-12-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/assessing-look-ahead-bias-in-gpt-sentiment-predictions",
@@ -2697,7 +2709,7 @@
    "pick": true,
    "year": 2023,
    "author": "Paul Glasserman et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/the-memorization-problem-can-we-trust-llms-economic-forecasts",
@@ -2711,7 +2723,7 @@
    "ai": true,
    "year": 2025,
    "author": "Alejandro Lopez-Lira et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/chronologically-consistent-large-language-models",
@@ -2725,7 +2737,7 @@
    "ai": true,
    "year": 2025,
    "author": "Songrun He et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/time-machine-gpt",
@@ -2739,7 +2751,7 @@
    "ai": true,
    "year": 2024,
    "author": "Felix Drinkall et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/the-probability-of-backtest-overfitting",
@@ -2754,7 +2766,7 @@
    "pick": true,
    "year": 2017,
    "author": "David H. Bailey et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/the-deflated-sharpe-ratio",
@@ -2768,7 +2780,7 @@
    "ai": true,
    "year": 2014,
    "author": "David H. Bailey, Marcos López de Prado",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "benchmarks/pypbo",
@@ -2783,7 +2795,7 @@
    "repo": "esvhd/pypbo",
    "stars": 147,
    "pushed": "2026-07-06",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/can-chatgpt-forecast-stock-price-movements",
@@ -2798,7 +2810,7 @@
    "pick": true,
    "year": 2023,
    "author": "Alejandro Lopez-Lira et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/alpha-gpt",
@@ -2812,7 +2824,7 @@
    "ai": true,
    "year": 2023,
    "author": "Saizhuo Wang et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/r-d-agent-quant",
@@ -2826,7 +2838,7 @@
    "ai": true,
    "year": 2025,
    "author": "Yuante Li et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/finmem",
@@ -2840,7 +2852,7 @@
    "ai": true,
    "year": 2023,
    "author": "Yangyang Yu et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/finagent",
@@ -2854,7 +2866,7 @@
    "ai": true,
    "year": 2024,
    "author": "Wentao Zhang et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/fincon",
@@ -2868,7 +2880,7 @@
    "ai": true,
    "year": 2024,
    "author": "Yangyang Yu et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/tradingagents-multi-agents-llm-financial-trading-framework",
@@ -2882,7 +2894,7 @@
    "ai": true,
    "year": 2024,
    "author": "Yijia Xiao et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/quantagent",
@@ -2896,7 +2908,7 @@
    "ai": true,
    "year": 2024,
    "author": "Saizhuo Wang et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/a-survey-of-large-language-models-for-financial-applications",
@@ -2910,7 +2922,7 @@
    "ai": true,
    "year": 2024,
    "author": "Yuqi Nie et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/large-language-model-agent-in-financial-trading-a-survey",
@@ -2924,7 +2936,7 @@
    "ai": true,
    "year": 2024,
    "author": "Han Ding et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/financial-machine-learning",
@@ -2939,7 +2951,7 @@
    "pick": true,
    "year": 2023,
    "author": "Bryan Kelly and Dacheng Xiu",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/empirical-asset-pricing-via-machine-learning",
@@ -2954,7 +2966,7 @@
    "pick": true,
    "year": 2018,
    "author": "Shihao Gu et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/the-virtue-of-complexity-in-return-prediction",
@@ -2968,7 +2980,7 @@
    "ai": true,
    "year": 2022,
    "author": "Bryan Kelly et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/artificial-intelligence-asset-pricing-models",
@@ -2982,7 +2994,7 @@
    "ai": true,
    "year": 2025,
    "author": "Bryan Kelly et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/autoencoder-asset-pricing-models",
@@ -2996,7 +3008,7 @@
    "ai": true,
    "year": 2021,
    "author": "Shihao Gu, Bryan Kelly, Dacheng Xiu",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/characteristics-are-covariances-a-unified-model-of-risk-and-return",
@@ -3010,7 +3022,7 @@
    "ai": true,
    "year": 2019,
    "author": "Bryan Kelly, Seth Pruitt, Yinan Su",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/deep-learning-in-asset-pricing",
@@ -3024,7 +3036,7 @@
    "ai": true,
    "year": 2019,
    "author": "Luyang Chen, Markus Pelger, Jason Zhu",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/re-imag-in-ing-price-trends",
@@ -3051,7 +3063,7 @@
    "ai": true,
    "year": 2019,
    "author": "Bryan Lim, Stefan Zohren, Stephen Roberts",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/deeplob",
@@ -3065,7 +3077,7 @@
    "ai": true,
    "year": 2018,
    "author": "Zihao Zhang et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/deep-limit-order-book-forecasting",
@@ -3079,7 +3091,7 @@
    "ai": true,
    "year": 2024,
    "author": "Antonio Briola et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/chronos-learning-the-language-of-time-series",
@@ -3094,7 +3106,7 @@
    "pick": true,
    "year": 2024,
    "author": "Abdul Fatir Ansari et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/a-decoder-only-foundation-model-for-time-series-forecasting",
@@ -3108,7 +3120,7 @@
    "ai": true,
    "year": 2023,
    "author": "Abhimanyu Das et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/kronos-a-foundation-model-for-the-language-of-financial-markets",
@@ -3122,7 +3134,7 @@
    "ai": true,
    "year": 2025,
    "author": "Yu Shi et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/financial-fine-tuning-a-large-time-series-model",
@@ -3136,7 +3148,7 @@
    "ai": true,
    "year": 2024,
    "author": "Xinghong Fu et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/are-language-models-actually-useful-for-time-series-forecasting",
@@ -3150,7 +3162,7 @@
    "ai": true,
    "year": 2024,
    "author": "Mingtian Tan et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/foundation-models-for-time-series-analysis-a-tutorial-and-survey",
@@ -3164,7 +3176,7 @@
    "ai": true,
    "year": 2024,
    "author": "Yuxuan Liang et al.",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/portfolio-selection",
@@ -3177,7 +3189,7 @@
    "level": "beginner",
    "year": 1952,
    "author": "Harry Markowitz",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/the-pricing-of-options-and-corporate-liabilities",
@@ -3202,7 +3214,7 @@
    "level": "intermediate",
    "year": 1982,
    "author": "Robert F. Engle",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/common-risk-factors-in-the-returns-on-stocks-and-bonds",
@@ -3215,7 +3227,7 @@
    "level": "intermediate",
    "year": 1993,
    "author": "Eugene F. Fama, Kenneth R. French",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/returns-to-buying-winners-and-selling-losers",
@@ -3240,7 +3252,7 @@
    "level": "intermediate",
    "year": 2012,
    "author": "Tobias J. Moskowitz, Yao Hua Ooi, Lasse Heje Pedersen",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/and-the-cross-section-of-expected-returns",
@@ -3265,7 +3277,7 @@
    "level": "advanced",
    "year": 2000,
    "author": "Robert Almgren, Neil Chriss",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/high-frequency-trading-in-a-limit-order-book",
@@ -3278,7 +3290,7 @@
    "level": "advanced",
    "year": 2008,
    "author": "Marco Avellaneda, Sasha Stoikov",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "papers/continuous-auctions-and-insider-trading",
@@ -3291,7 +3303,7 @@
    "level": "advanced",
    "year": 1985,
    "author": "Albert S. Kyle",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/vectorbt",
@@ -3306,7 +3318,7 @@
    "repo": "polakowo/vectorbt",
    "stars": 10242,
    "pushed": "2026-11-28",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/nautilustrader",
@@ -3321,7 +3333,7 @@
    "repo": "nautechsystems/nautilus_trader",
    "stars": 32474,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/lean",
@@ -3333,9 +3345,9 @@
    "price": "open-source",
    "level": "intermediate",
    "repo": "QuantConnect/Lean",
-   "stars": 23105,
-   "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "stars": 23145,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/zipline-reloaded",
@@ -3349,7 +3361,7 @@
    "repo": "stefan-jansen/zipline-reloaded",
    "stars": 2049,
    "pushed": "2026-12-14",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/backtesting-py",
@@ -3363,7 +3375,7 @@
    "repo": "kernc/backtesting.py",
    "stars": 9438,
    "pushed": "2026-08-05",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/alphalens-reloaded",
@@ -3377,7 +3389,7 @@
    "repo": "stefan-jansen/alphalens-reloaded",
    "stars": 715,
    "pushed": "2026-12-15",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/freqtrade",
@@ -3391,7 +3403,7 @@
    "repo": "freqtrade/freqtrade",
    "stars": 58119,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/pandas",
@@ -3405,7 +3417,7 @@
    "repo": "pandas-dev/pandas",
    "stars": 50831,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/polars",
@@ -3420,7 +3432,7 @@
    "repo": "pola-rs/polars",
    "stars": 40818,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/duckdb",
@@ -3434,7 +3446,7 @@
    "repo": "duckdb/duckdb",
    "stars": 44155,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/numpy",
@@ -3448,7 +3460,7 @@
    "repo": "numpy/numpy",
    "stars": 33710,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/statsmodels",
@@ -3462,7 +3474,7 @@
    "repo": "statsmodels/statsmodels",
    "stars": 11824,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/arch",
@@ -3474,9 +3486,9 @@
    "price": "open-source",
    "level": "intermediate",
    "repo": "bashtage/arch",
-   "stars": 1723,
+   "stars": 1732,
    "pushed": "2026-12-14",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/ta-lib-python",
@@ -3488,9 +3500,9 @@
    "price": "open-source",
    "level": "beginner",
    "repo": "TA-Lib/ta-lib-python",
-   "stars": 12554,
+   "stars": 12568,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/yfinance",
@@ -3504,7 +3516,7 @@
    "repo": "ranaroussi/yfinance",
    "stars": 26208,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/openbb",
@@ -3518,7 +3530,7 @@
    "repo": "openbq-org/OpenBB",
    "stars": 76613,
    "pushed": "2026-11-29",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/arcticdb",
@@ -3532,7 +3544,7 @@
    "repo": "man-group/ArcticDB",
    "stars": 3070,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/exchange-calendars",
@@ -3546,7 +3558,7 @@
    "repo": "gerrymanoim/exchange_calendars",
    "stars": 700,
    "pushed": "2026-12-01",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/edgartools",
@@ -3560,7 +3572,7 @@
    "repo": "dgunning/edgartools",
    "stars": 2985,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/databento-python-client",
@@ -3574,7 +3586,7 @@
    "repo": "databento/databento-python",
    "stars": 347,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/quantlib",
@@ -3589,7 +3601,7 @@
    "repo": "lballabio/QuantLib",
    "stars": 7943,
    "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/py-vollib",
@@ -3603,7 +3615,7 @@
    "repo": "vollib/py_vollib",
    "stars": 455,
    "pushed": "2026-05-29",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/financepy",
@@ -3615,9 +3627,9 @@
    "price": "open-source",
    "level": "intermediate",
    "repo": "FinancePy-Org/FinancePy",
-   "stars": 3279,
-   "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "stars": 3291,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/cvxpy",
@@ -3632,7 +3644,7 @@
    "repo": "cvxpy/cvxpy",
    "stars": 6433,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/skfolio",
@@ -3646,7 +3658,7 @@
    "repo": "skfolio/skfolio",
    "stars": 2798,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/riskfolio-lib",
@@ -3660,7 +3672,7 @@
    "repo": "dcajasn/Riskfolio-Lib",
    "stars": 4679,
    "pushed": "2026-11-04",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/pyportfolioopt",
@@ -3672,9 +3684,9 @@
    "price": "open-source",
    "level": "beginner",
    "repo": "PyPortfolio/PyPortfolioOpt",
-   "stars": 6244,
+   "stars": 6257,
    "pushed": "2026-07-07",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/cvxportfolio",
@@ -3688,7 +3700,7 @@
    "repo": "cvxgrp/cvxportfolio",
    "stars": 1339,
    "pushed": "2026-04-27",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/ibkr-tws-api",
@@ -3699,7 +3711,7 @@
    "desc": "Interactive Brokers' official API for Python, Java and C++ through TWS or IB Gateway; reaches stocks, options, futures and FX worldwide.",
    "price": "free",
    "level": "intermediate",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/ib-async",
@@ -3713,7 +3725,7 @@
    "repo": "ib-api-reloaded/ib_async",
    "stars": 1838,
    "pushed": "2026-12-15",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/alpaca-python-sdk",
@@ -3725,9 +3737,9 @@
    "price": "open-source",
    "level": "beginner",
    "repo": "alpacahq/alpaca-py",
-   "stars": 1638,
-   "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "stars": 1643,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/ccxt",
@@ -3739,9 +3751,9 @@
    "price": "open-source",
    "level": "beginner",
    "repo": "ccxt/ccxt",
-   "stars": 45282,
-   "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "stars": 45349,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/hummingbot",
@@ -3755,7 +3767,7 @@
    "repo": "hummingbot/hummingbot",
    "stars": 21797,
    "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/quickfix",
@@ -3769,7 +3781,7 @@
    "repo": "quickfix/quickfix",
    "stars": 2024,
    "pushed": "2026-05-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/quantstats",
@@ -3783,7 +3795,7 @@
    "repo": "ranaroussi/quantstats",
    "stars": 8081,
    "pushed": "2026-11-02",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/plotly",
@@ -3797,7 +3809,7 @@
    "repo": "plotly/plotly.py",
    "stars": 18994,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/streamlit",
@@ -3811,7 +3823,7 @@
    "repo": "streamlit/streamlit",
    "stars": 46842,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/numba",
@@ -3825,7 +3837,7 @@
    "repo": "numba/numba",
    "stars": 11244,
    "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/jax",
@@ -3839,7 +3851,7 @@
    "repo": "jax-ml/jax",
    "stars": 36808,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/ray",
@@ -3853,7 +3865,7 @@
    "repo": "ray-project/ray",
    "stars": 44563,
    "pushed": "2026-12-20",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/pyo3",
@@ -3865,9 +3877,9 @@
    "price": "open-source",
    "level": "advanced",
    "repo": "PyO3/pyo3",
-   "stars": 16501,
-   "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "stars": 16513,
+   "pushed": "2026-12-21",
+   "checked": "2026-12-23"
   },
   {
    "id": "stack/hftbacktest",
@@ -3881,7 +3893,7 @@
    "repo": "nkaz001/hftbacktest",
    "stars": 5256,
    "pushed": "2025-12-23",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/alpha-vantage",
@@ -3892,7 +3904,7 @@
    "desc": "REST API for stock, FX, crypto and economic series plus technical indicators; the free key allows 25 requests a day.",
    "price": "freemium",
    "level": "beginner",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/massive-formerly-polygon-io",
@@ -3906,7 +3918,7 @@
    "repo": "massive-com/client-python",
    "stars": 1523,
    "pushed": "2026-12-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/tiingo",
@@ -3917,7 +3929,7 @@
    "desc": "Clean end-of-day prices with 30+ years of history, IEX intraday and news; free plan allows 1,000 requests a day and 500 symbols a month.",
    "price": "freemium",
    "level": "beginner",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/financial-modeling-prep",
@@ -3928,7 +3940,7 @@
    "desc": "Prices, financial statements, ratios and transcripts over one API; the free plan gives 250 calls a day of end-of-day data with about five years of history.",
    "price": "freemium",
    "level": "beginner",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/finnhub",
@@ -3939,7 +3951,7 @@
    "desc": "Quotes, company news, earnings and fundamentals API; the free key allows 60 calls a minute, while historical candles need a paid plan.",
    "price": "freemium",
    "level": "beginner",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/alpaca-market-data",
@@ -3951,9 +3963,9 @@
    "price": "freemium",
    "level": "intermediate",
    "repo": "alpacahq/alpaca-py",
-   "stars": 1638,
-   "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "stars": 1643,
+   "pushed": "2026-12-23",
+   "checked": "2026-12-23"
   },
   {
    "id": "data/databento",
@@ -3968,7 +3980,7 @@
    "repo": "databento/databento-python",
    "stars": 347,
    "pushed": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/stooq",
@@ -3979,7 +3991,7 @@
    "desc": "Free daily and intraday price history for stocks, indices, FX and futures, downloadable in bulk as CSV with no API key.",
    "price": "free",
    "level": "beginner",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/sec-edgar-apis",
@@ -4011,7 +4023,8 @@
    "sub": "Fundamental and macro data",
    "desc": "Development indicators for every country, such as GDP, inflation and trade, with a keyless REST API for annual series back to 1960.",
    "price": "free",
-   "level": "beginner"
+   "level": "beginner",
+   "checked": "2026-12-23"
   },
   {
    "id": "data/kenneth-french-data-library",
@@ -4023,7 +4036,7 @@
    "price": "free",
    "level": "beginner",
    "pick": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/aqr-datasets",
@@ -4034,7 +4047,7 @@
    "desc": "Monthly factor series published by AQR, such as quality minus junk, betting against beta, time-series momentum and century-long factor data.",
    "price": "free",
    "level": "intermediate",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/open-source-asset-pricing",
@@ -4046,9 +4059,9 @@
    "price": "free",
    "level": "advanced",
    "repo": "OpenSourceAP/CrossSection",
-   "stars": 1112,
+   "stars": 1113,
    "pushed": "2026-10-27",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/jkp-global-factor-data",
@@ -4059,7 +4072,7 @@
    "desc": "Jensen, Kelly and Pedersen's 153 factors across 93 countries, free for non-commercial use with the code that builds them from raw data.",
    "price": "free",
    "level": "advanced",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/google-trends",
@@ -4070,7 +4083,7 @@
    "desc": "Relative search interest by term, region and time, free on the web; the official API opened in 2025 as an alpha with access by application.",
    "price": "free",
    "level": "beginner",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/quiver-quantitative",
@@ -4081,7 +4094,7 @@
    "desc": "Congressional trades, lobbying, government contracts and insider data; browsing the site is free and the API starts at $30 a month.",
    "price": "freemium",
    "level": "beginner",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/gdelt-project",
@@ -4092,7 +4105,7 @@
    "desc": "Open database of world news events, tone and themes updated every 15 minutes, queryable free through its APIs or Google BigQuery.",
    "price": "free",
    "level": "intermediate",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/finra-data",
@@ -4113,7 +4126,7 @@
    "desc": "Prediction-market API whose public endpoints return markets, order books and trades without an account, giving event probabilities as data.",
    "price": "free",
    "level": "intermediate",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/binance-public-data",
@@ -4125,9 +4138,9 @@
    "price": "free",
    "level": "intermediate",
    "repo": "binance/binance-public-data",
-   "stars": 2612,
-   "pushed": "2026-10-16",
-   "checked": "2026-12-19"
+   "stars": 2660,
+   "pushed": "2026-12-21",
+   "checked": "2026-12-23"
   },
   {
    "id": "data/coingecko-api",
@@ -4138,7 +4151,7 @@
    "desc": "Prices, market caps, volumes and exchange data for thousands of coins; the free Demo key gives 10,000 calls a month.",
    "price": "freemium",
    "level": "beginner",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/tardis-dev",
@@ -4152,7 +4165,7 @@
    "repo": "tardis-dev/tardis-python",
    "stars": 151,
    "pushed": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/defillama-api",
@@ -4163,7 +4176,7 @@
    "desc": "Free keyless API for DeFi total value locked, protocol fees, stablecoin supply and yields across chains; a paid tier adds more endpoints.",
    "price": "freemium",
    "level": "intermediate",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/dune",
@@ -4174,7 +4187,7 @@
    "desc": "SQL over decoded on-chain data from many blockchains; the free plan runs queries and dashboards on a monthly credit allowance.",
    "price": "freemium",
    "level": "intermediate",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/kaiko",
@@ -4185,7 +4198,7 @@
    "desc": "Institutional crypto trade, order-book and reference-rate data sold by licence; a free research account gives reports, and trials are by request.",
    "price": "paid",
    "level": "advanced",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/wrds",
@@ -4197,7 +4210,7 @@
    "price": "paid",
    "level": "intermediate",
    "pick": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/crsp",
@@ -4208,7 +4221,7 @@
    "desc": "Survivorship-free US stock returns, prices and delistings back to 1925, the standard for academic equity research; usually reached through WRDS.",
    "price": "paid",
    "level": "advanced",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/bloomberg-terminal",
@@ -4219,7 +4232,7 @@
    "desc": "The desk standard for prices, news and analytics across asset classes; many universities have terminals in a finance lab for students.",
    "price": "paid",
    "level": "intermediate",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/lobster",
@@ -4230,7 +4243,7 @@
    "desc": "Reconstructed Nasdaq limit order books from 2007 at nanosecond resolution for academic subscribers; free sample days exist for a few large stocks.",
    "price": "paid",
    "level": "advanced",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
   },
   {
    "id": "data/optionmetrics",
@@ -4241,7 +4254,141 @@
    "desc": "IvyDB historical option prices, implied volatilities and Greeks, the standard options dataset in research; usually accessed through WRDS.",
    "price": "paid",
    "level": "advanced",
-   "checked": "2026-12-19"
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "follow/arxiv-quantitative-finance",
+   "name": "arXiv Quantitative Finance",
+   "url": "https://arxiv.org/archive/q-fin",
+   "section": "follow",
+   "sub": "Conferences and research venues",
+   "desc": "The q-fin preprint archive, with daily new listings across pricing, portfolio management, statistical finance and market microstructure.",
+   "price": "free",
+   "level": "advanced",
+   "pick": true,
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "follow/ssrn-financial-economics-network",
+   "name": "SSRN Financial Economics Network",
+   "url": "https://www.ssrn.com/index.cfm/en/fen/",
+   "section": "follow",
+   "sub": "Conferences and research venues",
+   "desc": "SSRN's finance section, where most academic finance working papers appear first; download rankings show what the field is reading.",
+   "price": "free",
+   "level": "advanced",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "follow/acm-icaif",
+   "name": "ACM ICAIF",
+   "url": "https://icaif2026.org/",
+   "section": "follow",
+   "sub": "Conferences and research venues",
+   "desc": "ACM's yearly conference on AI in finance, bringing academic and industry papers on ML, LLMs and agents for markets; 2026 edition held in Milan.",
+   "price": "paid",
+   "level": "advanced",
+   "ai": true,
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "follow/quantitative-finance-stack-exchange",
+   "name": "Quantitative Finance Stack Exchange",
+   "url": "https://quant.stackexchange.com/",
+   "section": "follow",
+   "sub": "Forums and Q&A",
+   "desc": "Moderated Q&A site for pricing, risk, statistics and market microstructure questions, with an archive of answered questions worth searching first.",
+   "price": "free",
+   "level": "intermediate",
+   "pick": true,
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "follow/r-quant",
+   "name": "r/quant",
+   "url": "https://www.reddit.com/r/quant/",
+   "section": "follow",
+   "sub": "Forums and Q&A",
+   "desc": "Subreddit for working and aspiring quants; recruiting threads, compensation talk, interview reports and career questions dominate.",
+   "price": "free",
+   "level": "beginner",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "follow/r-algotrading",
+   "name": "r/algotrading",
+   "url": "https://www.reddit.com/r/algotrading/",
+   "section": "follow",
+   "sub": "Forums and Q&A",
+   "desc": "Subreddit for retail systematic traders sharing backtests, data sources, broker APIs and strategy ideas; read results with healthy suspicion.",
+   "price": "free",
+   "level": "beginner",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "follow/quantconnect-forum",
+   "name": "QuantConnect Forum",
+   "url": "https://www.quantconnect.com/forum/",
+   "section": "follow",
+   "sub": "Forums and Q&A",
+   "desc": "Community board of the QuantConnect platform where users post algorithms, backtest results and questions about the LEAN engine and data.",
+   "price": "free",
+   "level": "intermediate",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "follow/quantocracy",
+   "name": "Quantocracy",
+   "url": "https://quantocracy.com/",
+   "section": "follow",
+   "sub": "Newsletters",
+   "desc": "Aggregator that collects new quant blog posts and papers each day, with a daily digest; an easy way to follow the independent quant blog scene.",
+   "price": "free",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "follow/money-stuff",
+   "name": "Money Stuff",
+   "url": "https://www.bloomberg.com/account/newsletters/money-stuff",
+   "section": "follow",
+   "sub": "Newsletters",
+   "desc": "Matt Levine's near-daily Bloomberg Opinion newsletter explaining deals, market structure, fraud and trading-firm news in plain, funny prose.",
+   "price": "free",
+   "level": "beginner"
+  },
+  {
+   "id": "follow/flirting-with-models",
+   "name": "Flirting with Models",
+   "url": "https://www.flirtingwithmodels.com/",
+   "section": "follow",
+   "sub": "Podcasts and video",
+   "desc": "Corey Hoffstein's long-form interviews with systematic investors and researchers on how their models, risk and portfolio processes work.",
+   "price": "free",
+   "level": "intermediate",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "follow/signals-and-threads",
+   "name": "Signals and Threads",
+   "url": "https://signalsandthreads.com/",
+   "section": "follow",
+   "sub": "Podcasts and video",
+   "desc": "Jane Street's podcast where its engineers and traders discuss the technology behind trading, from compilers and networking to ML and market data.",
+   "price": "free",
+   "level": "intermediate",
+   "pick": true,
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "follow/jane-street-tech-talks",
+   "name": "Jane Street Tech Talks",
+   "url": "https://www.janestreet.com/tech-talks/",
+   "section": "follow",
+   "sub": "Podcasts and video",
+   "desc": "Recorded talks with transcripts from Jane Street's speaker series, mostly on programming languages, systems and performance engineering.",
+   "price": "free",
+   "level": "advanced",
+   "checked": "2026-12-23"
   }
  ]
 }

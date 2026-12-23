@@ -1,0 +1,97 @@
+id: follow
+title: Follow
+order: 11
+intro: Where new AI and quant research, tools and discussion show up first.
+subsections:
+- Forums and Q&A
+- Newsletters
+- Podcasts and video
+- Conferences and research venues
+entries:
+- name: arXiv Quantitative Finance
+  url: https://arxiv.org/archive/q-fin
+  sub: Conferences and research venues
+  desc: The q-fin preprint archive, with daily new listings across pricing, portfolio management, statistical finance and
+    market microstructure.
+  price: free
+  level: advanced
+  pick: true
+- name: SSRN Financial Economics Network
+  url: https://www.ssrn.com/index.cfm/en/fen/
+  sub: Conferences and research venues
+  desc: SSRN's finance section, where most academic finance working papers appear first; download rankings show what the field
+    is reading.
+  price: free
+  level: advanced
+- name: ACM ICAIF
+  url: https://icaif2026.org/
+  sub: Conferences and research venues
+  desc: ACM's yearly conference on AI in finance, bringing academic and industry papers on ML, LLMs and agents for markets;
+    2026 edition held in Milan.
+  price: paid
+  level: advanced
+  ai: true
+- name: Quantitative Finance Stack Exchange
+  url: https://quant.stackexchange.com/
+  sub: Forums and Q&A
+  desc: Moderated Q&A site for pricing, risk, statistics and market microstructure questions, with an archive of answered
+    questions worth searching first.
+  price: free
+  level: intermediate
+  pick: true
+- name: r/quant
+  url: https://www.reddit.com/r/quant/
+  sub: Forums and Q&A
+  desc: Subreddit for working and aspiring quants; recruiting threads, compensation talk, interview reports and career questions
+    dominate.
+  price: free
+  level: beginner
+- name: r/algotrading
+  url: https://www.reddit.com/r/algotrading/
+  sub: Forums and Q&A
+  desc: Subreddit for retail systematic traders sharing backtests, data sources, broker APIs and strategy ideas; read results
+    with healthy suspicion.
+  price: free
+  level: beginner
+- name: QuantConnect Forum
+  url: https://www.quantconnect.com/forum/
+  sub: Forums and Q&A
+  desc: Community board of the QuantConnect platform where users post algorithms, backtest results and questions about the
+    LEAN engine and data.
+  price: free
+  level: intermediate
+- name: Quantocracy
+  url: https://quantocracy.com/
+  sub: Newsletters
+  desc: Aggregator that collects new quant blog posts and papers each day, with a daily digest; an easy way to follow the
+    independent quant blog scene.
+  price: free
+- name: Money Stuff
+  url: https://www.bloomberg.com/account/newsletters/money-stuff
+  sub: Newsletters
+  desc: Matt Levine's near-daily Bloomberg Opinion newsletter explaining deals, market structure, fraud and trading-firm news
+    in plain, funny prose.
+  price: free
+  level: beginner
+- name: Flirting with Models
+  url: https://www.flirtingwithmodels.com/
+  sub: Podcasts and video
+  desc: Corey Hoffstein's long-form interviews with systematic investors and researchers on how their models, risk and portfolio
+    processes work.
+  price: free
+  level: intermediate
+- name: Signals and Threads
+  url: https://signalsandthreads.com/
+  sub: Podcasts and video
+  desc: Jane Street's podcast where its engineers and traders discuss the technology behind trading, from compilers and networking
+    to ML and market data.
+  price: free
+  level: intermediate
+  pick: true
+- name: Jane Street Tech Talks
+  url: https://www.janestreet.com/tech-talks/
+  sub: Podcasts and video
+  desc: Recorded talks with transcripts from Jane Street's speaker series, mostly on programming languages, systems and performance
+    engineering.
+  price: free
+  level: advanced

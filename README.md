@@ -2,7 +2,7 @@
 
 **Tools, models, agents and data for quantitative finance in the AI era.** A curated list, checked every week, of what quant researchers, traders and developers build with now: AI agents, LLMs, time-series foundation models, ML and RL for trading, MCP data connectors, benchmarks and papers, plus the core quant libraries and data they run on.
 
-280 resources · 197 on AI · links checked weekly · last built 2026-12-22
+292 resources · 198 on AI · links checked weekly · last built 2026-12-23
 
 [Search the list](https://quantlab-ai.github.io/ai-quant-trading/) · [catalog.json](catalog.json) · [llms.txt](llms.txt) · [Suggest a resource](../../issues/new/choose)
 
@@ -76,6 +76,11 @@
   - [Alternative data](#alternative-data)
   - [Crypto data](#crypto-data)
   - [Professional and academic data](#professional-and-academic-data)
+- [Follow](#follow)
+  - [Forums and Q&A](#forums-and-qa)
+  - [Newsletters](#newsletters)
+  - [Podcasts and video](#podcasts-and-video)
+  - [Conferences and research venues](#conferences-and-research-venues)
 
 ## Start here
 
@@ -127,8 +132,8 @@ Open-source agent frameworks, research assistants and factor-discovery loops tha
 
 **Top picks**
 
-- [TradingAgents](https://github.com/TauricResearch/TradingAgents) - Multi-agent LLM framework where analyst, researcher, trader and risk roles debate before a trade; a readable starting point for agentic trading research. `open-source` `AI` `intermediate` ★ 126.8k
-- [Claude for Financial Services](https://github.com/anthropics/financial-services) - Anthropic's reference agents, skills and data connectors for equity research, modelling and fund operations; runs as Claude plugins or Managed Agents. `open-source` `AI` `intermediate` ★ 42k
+- [TradingAgents](https://github.com/TauricResearch/TradingAgents) - Multi-agent LLM framework where analyst, researcher, trader and risk roles debate before a trade; a readable starting point for agentic trading research. `open-source` `AI` `intermediate` ★ 127.2k
+- [Claude for Financial Services](https://github.com/anthropics/financial-services) - Anthropic's reference agents, skills and data connectors for equity research, modelling and fund operations; runs as Claude plugins or Managed Agents. `open-source` `AI` `intermediate` ★ 42.2k
 - [RD-Agent](https://github.com/microsoft/RD-Agent) - Microsoft's agent that proposes factors and models, writes the code, and tests them in Qlib in a loop; includes the RD-Agent-Quant scenario. `open-source` `AI` `advanced` ★ 15.8k
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Library for building agents as explicit state graphs with checkpoints and human review steps; suits research pipelines that must be reproducible. `open-source` `AI` `intermediate` ★ 46.5k
 
@@ -145,7 +150,7 @@ Open-source agent frameworks, research assistants and factor-discovery loops tha
 - [Dexter](https://github.com/virattt/dexter) - Command-line agent that plans and runs multi-step research on companies using financial statement data, then checks its own answers. `open-source` `AI` `beginner` ★ 28.1k
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) - Agent that plans sub-questions, searches the web and local documents, and writes a long research report with citations; works with most LLM providers. `open-source` `AI` `beginner` ★ 31.3k
 - [STORM](https://github.com/stanford-oval/storm) - Stanford system that researches a topic from several simulated perspectives and writes a cited, outline-first report; useful for sector and theme primers. `open-source` `AI` `intermediate` ★ 32.1k
-- [Fincept Terminal](https://github.com/Fincept-Corporation/FinceptTerminal) - AGPL desktop finance terminal that combines market and economic data, analytics and LLM agents in one application. `open-source` `AI` `intermediate` ★ 34.9k
+- [Fincept Terminal](https://github.com/Fincept-Corporation/FinceptTerminal) - AGPL desktop finance terminal that combines market and economic data, analytics and LLM agents in one application. `open-source` `AI` `intermediate` ★ 35k
 - [alphaXiv](https://www.alphaxiv.org/) - arXiv front end with discussion threads and an AI assistant that answers questions about a paper; handy for working through q-fin and ML papers. `free` `AI` `beginner`
 - [NotebookLM](https://notebooklm.google/) - Google tool that answers questions grounded only in the PDFs and notes you upload, with citations back to the source passages. `freemium` `AI` `beginner`
 - [Elicit](https://elicit.com/) - Literature search assistant that finds papers and extracts methods and results into a table; the free plan covers search and summaries. `freemium` `AI` `beginner`
@@ -153,7 +158,7 @@ Open-source agent frameworks, research assistants and factor-discovery loops tha
 ### Autonomous factor and strategy discovery
 
 - [QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) - Factor-mining framework that evolves LLM research trajectories (hypothesis, code, backtest) and recombines the best ones; you supply a research direction. `open-source` `AI` `advanced` ★ 1.7k
-- [AlphaAgent](https://github.com/RndmVariableQ/AlphaAgent) - A-share factor research framework with a factor DSL, IC and turnover reports, and optional LLM agents that propose and refine factor expressions. `open-source` `AI` `advanced` ★ 452
+- [AlphaAgent](https://github.com/RndmVariableQ/AlphaAgent) - A-share factor research framework with a factor DSL, IC and turnover reports, and optional LLM agents that propose and refine factor expressions. `open-source` `AI` `advanced` ★ 453
 - [AlphaGen](https://github.com/ICT-FinD-Lab/alphagen) - Reinforcement-learning search for sets of formulaic alpha factors that work well together, with an LLM-assisted variant; built on Qlib data. `open-source` `AI` `advanced` ★ 1.3k
 
 ### Agent building blocks and testbeds
@@ -232,7 +237,7 @@ Pretrained forecasting models, the libraries that train and compare them, and mo
 - [MOMENT](https://github.com/moment-timeseries-foundation-model/moment) - Family of open time-series models from CMU that cover forecasting, classification, anomaly detection and imputation with one pretrained backbone. `open-source` `AI` `intermediate` ★ 894
 - [Timer and Sundial (THUML)](https://github.com/thuml/Large-Time-Series-Model) - Tsinghua code and checkpoints for Timer, Timer-XL and Sundial, generative forecasting models loadable through Hugging Face transformers. `open-source` `AI` `advanced` ★ 1k
 - [TiRex](https://github.com/NX-AI/tirex) - Small xLSTM-based zero-shot forecaster from NXAI with reported strong GIFT-Eval results at short and long horizons; weights under the NXAI community licence. `open-source` `AI` `intermediate` ★ 317
-- [TabPFN-TS](https://github.com/PriorLabs/tabpfn-time-series) - Treats forecasting as tabular regression with the pretrained TabPFN model, so calendar and exogenous features plug in directly with no training. `open-source` `AI` `intermediate` ★ 486
+- [TabPFN-TS](https://github.com/PriorLabs/tabpfn-time-series) - Treats forecasting as tabular regression with the pretrained TabPFN model, so calendar and exogenous features plug in directly with no training. `open-source` `AI` `intermediate` ★ 487
 
 ### Finance-specific time-series models
 
@@ -275,14 +280,14 @@ Platforms, model libraries, reinforcement learning environments and validation t
 
 - [FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta) - Collection of market environments and data processors for FinRL, built to benchmark RL agents on stocks, crypto and portfolios. `open-source` `AI` `intermediate` ★ 2k
 - [ElegantRL](https://github.com/AI4Finance-Foundation/ElegantRL) - Lightweight deep RL library with massively parallel GPU simulation, used as one of the agent back ends in FinRL. `open-source` `AI` `advanced` ★ 4.4k
-- [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3) - Reliable PyTorch implementations of PPO, SAC, DQN and other RL algorithms; the usual agent library behind trading environments. `open-source` `AI` `intermediate` ★ 14.1k
+- [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3) - Reliable PyTorch implementations of PPO, SAC, DQN and other RL algorithms; the usual agent library behind trading environments. `open-source` `AI` `intermediate` ★ 14.2k
 - [TensorTrade](https://github.com/tensortrade-org/tensortrade) - Framework for building composable trading environments (exchanges, actions, rewards) for training RL agents. `open-source` `AI` `intermediate` ★ 7.4k
 - [TradeMaster](https://github.com/TradeMaster-NTU/TradeMaster) - NTU platform with RL environments and algorithms for portfolio management, order execution and high-frequency trading, plus evaluation tools. `open-source` `AI` `advanced` ★ 3.2k
 
 ### Deep learning on prices and order books
 
-- [LOBFrame](https://github.com/FinancialComputingUCL/LOBFrame) - UCL pipeline for processing large limit order book datasets, training deep forecasters and scoring them by trading simulation. No licence file. `free` `AI` `advanced` ★ 272
-- [TLOB](https://github.com/LeonardoBerti00/TLOB) - Transformer with dual attention for limit order book price-trend prediction, with code for FI-2010 and LOBSTER data and several baselines. `open-source` `AI` `advanced` ★ 190
+- [LOBFrame](https://github.com/FinancialComputingUCL/LOBFrame) - UCL pipeline for processing large limit order book datasets, training deep forecasters and scoring them by trading simulation. No licence file. `free` `AI` `advanced` ★ 274
+- [TLOB](https://github.com/LeonardoBerti00/TLOB) - Transformer with dual attention for limit order book price-trend prediction, with code for FI-2010 and LOBSTER data and several baselines. `open-source` `AI` `advanced` ★ 191
 - [DeepLOB code](https://github.com/zcakhaa/DeepLOB-Deep-Convolutional-Neural-Networks-for-Limit-Order-Books) - Reference notebooks for the DeepLOB convolutional-LSTM order book model; a classic (last updated 2021) still used as a baseline. `open-source` `AI` `advanced` ★ 633
 - [Trading Momentum Transformer](https://github.com/kieranjwood/trading-momentum-transformer) - Oxford code for deep momentum networks and the Momentum Transformer, which learn trend-following positions on futures by optimising Sharpe. `open-source` `AI` `advanced` ★ 648
 
@@ -321,7 +326,7 @@ Model Context Protocol servers and LLM-ready datasets that connect Claude, ChatG
 ### Market data MCP servers
 
 - [Massive MCP server](https://github.com/massive-com/mcp_massive) - Official server for Massive (formerly Polygon.io) exposing stock, options, forex and crypto aggregates, trades, quotes and reference data; needs an API key. `freemium` `AI` `beginner` ★ 405
-- [Alpha Vantage MCP server](https://mcp.alphavantage.co/) - Official hosted and local server for Alpha Vantage prices, fundamentals, indicators and economic series; the free API key has a low daily limit. `freemium` `AI` `beginner` ★ 231
+- [Alpha Vantage MCP server](https://mcp.alphavantage.co/) - Official hosted and local server for Alpha Vantage prices, fundamentals, indicators and economic series; the free API key has a low daily limit. `freemium` `AI` `beginner` ★ 232
 - [Twelve Data MCP server](https://github.com/twelvedata/mcp) - Official server for Twelve Data quotes, time series and reference data across stocks, forex and crypto; uses your Twelve Data API key. `freemium` `AI` `beginner` ★ 93
 - [OpenBB MCP server](https://docs.openbb.co/python/extensions/interface/openbb-mcp) - Extension that serves an OpenBB installation, and every data provider configured in it, as an MCP server for any AI client. `open-source` `AI` `intermediate`
 - [Yahoo Finance MCP server](https://github.com/Alex2Yang97/yahoo-finance-mcp) - Community server built on yfinance for prices, statements, options chains and news; unofficial, so expect breakage when Yahoo changes its site. `open-source` `AI` `beginner` ★ 378
@@ -337,7 +342,7 @@ Model Context Protocol servers and LLM-ready datasets that connect Claude, ChatG
 
 - [Interactive Brokers AI integration](https://www.interactivebrokers.com/en/trading/ai-integrations.php) - IBKR's hosted MCP server for account, position and market data with OAuth login; orders are drafted for you to confirm by default. `free` `AI` `intermediate`
 - [Kalshi MCP server](https://docs.kalshi.com/getting_started/mcp) - Kalshi's hosted server for prediction-market data with no account needed, plus portfolio access through OAuth scopes. `free` `AI` `beginner`
-- [QuantConnect MCP server](https://github.com/QuantConnect/mcp-server) - Official server that lets an AI client create projects, write and compile code, run backtests and deploy live algorithms on QuantConnect. `open-source` `AI` `intermediate` ★ 93
+- [QuantConnect MCP server](https://github.com/QuantConnect/mcp-server) - Official server that lets an AI client create projects, write and compile code, run backtests and deploy live algorithms on QuantConnect. `open-source` `AI` `intermediate` ★ 94
 
 ### Crypto and on-chain
 
@@ -360,7 +365,7 @@ Coding agents, notebook assistants and engineering guides for writing research a
 
 **Top picks**
 
-- [Claude Code](https://www.anthropic.com/claude-code) - Anthropic's terminal coding agent that reads a repo, edits files and runs tests and scripts; suited to refactoring research code and building backtests. `paid` `AI` `intermediate` ★ 159.8k
+- [Claude Code](https://www.anthropic.com/claude-code) - Anthropic's terminal coding agent that reads a repo, edits files and runs tests and scripts; suited to refactoring research code and building backtests. `paid` `AI` `intermediate` ★ 160.2k
 - [Codex CLI](https://github.com/openai/codex) - OpenAI's open-source terminal coding agent that runs locally in a sandbox; needs a ChatGPT plan or API key. `open-source` `AI` `intermediate` ★ 139.2k
 - [Jupyter AI](https://github.com/jupyterlab/jupyter-ai) - JupyterLab extension that adds a chat panel and %%ai magics so you can generate and explain code inside research notebooks. `open-source` `AI` `beginner` ★ 4.5k
 - [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) (Erik Schluntz and Barry Zhang, 2024) - Anthropic engineering essay on when to use fixed workflows versus agents, with patterns that apply to research and data pipelines. `free` `AI` `beginner`
@@ -370,8 +375,8 @@ Coding agents, notebook assistants and engineering guides for writing research a
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open-source terminal agent for Gemini models, with a free usage allowance on a personal Google account. `open-source` `AI` `intermediate` ★ 110.1k
 - [Cursor](https://cursor.com/) - VS Code-based editor with inline completion and an agent mode across the codebase; free tier with limited requests, paid plans for heavy use. `freemium` `AI` `beginner`
 - [GitHub Copilot](https://github.com/features/copilot) - Code completion and chat inside VS Code, JetBrains and Jupyter; free tier with monthly limits and free Pro access for verified students. `freemium` `AI` `beginner`
-- [Aider](https://github.com/Aider-AI/aider) - Terminal pair-programming tool that edits files in a git repo and commits each change; works with most model providers or local models. `open-source` `AI` `intermediate` ★ 50.5k
-- [OpenHands](https://github.com/OpenHands/OpenHands) - Open-source coding agent that works in a sandboxed container, with a local GUI, CLI and hosted option; runs with any major model provider. `open-source` `AI` `intermediate` ★ 95.9k
+- [Aider](https://github.com/Aider-AI/aider) - Terminal pair-programming tool that edits files in a git repo and commits each change; works with most model providers or local models. `open-source` `AI` `intermediate` ★ 50.6k
+- [OpenHands](https://github.com/OpenHands/OpenHands) - Open-source coding agent that works in a sandboxed container, with a local GUI, CLI and hosted option; runs with any major model provider. `open-source` `AI` `intermediate` ★ 96.2k
 
 ### Notebooks and data-science assistants
 
@@ -395,7 +400,7 @@ Benchmarks for finance LLMs, agents and forecasting models, labelled finance tex
 
 - [FinanceBench](https://github.com/patronus-ai/financebench) - Open sample of questions on public company filings with answers and evidence pages, for testing retrieval and LLM answers over 10-Ks. `open-source` `AI` `intermediate` ★ 404
 - [GIFT-Eval](https://github.com/SalesforceAIResearch/gift-eval) - Benchmark and leaderboard for time-series foundation models across domains and frequencies, with a held-out pretraining split. `open-source` `AI` `intermediate` ★ 296
-- [fev-bench](https://github.com/autogluon/fev) - AutoGluon's forecasting benchmark and library with covariate-rich tasks, bootstrap confidence intervals and a public leaderboard. `open-source` `AI` `intermediate` ★ 201
+- [fev-bench](https://github.com/autogluon/fev) - AutoGluon's forecasting benchmark and library with covariate-rich tasks, bootstrap confidence intervals and a public leaderboard. `open-source` `AI` `intermediate` ★ 203
 - [Assessing Look-Ahead Bias in GPT Sentiment Predictions](https://arxiv.org/abs/2309.17322) (Paul Glasserman et al., 2023) - Shows how an LLM's training data can leak future knowledge into backtests and proposes anonymisation to test for it; read before trusting LLM backtests. `free` `AI` `intermediate`
 - [The Probability of Backtest Overfitting](https://doi.org/10.21314/JCF.2016.322) (David H. Bailey et al., 2017) - Defines combinatorially symmetric cross-validation to estimate how likely a selected strategy is overfit; apply it to any model search. `paid` `AI` `advanced`
 
@@ -530,7 +535,7 @@ The traditional libraries that AI and ML quant work still runs on: backtesting, 
 
 - [skfolio](https://skfolio.org/) - Portfolio optimisation with a scikit-learn interface, so models can be cross-validated, tuned and compared out of sample. `open-source` `intermediate` ★ 2.8k
 - [Riskfolio-Lib](https://riskfolio-lib.readthedocs.io/en/latest/) - Mean-risk, risk parity and hierarchical portfolio models over two dozen risk measures, built on CVXPY. `open-source` `intermediate` ★ 4.7k
-- [PyPortfolioOpt](https://pyportfolioopt.readthedocs.io/) - Mean-variance, Black-Litterman, hierarchical risk parity and covariance shrinkage with clear docs; the easiest place to start. `open-source` `beginner` ★ 6.2k
+- [PyPortfolioOpt](https://pyportfolioopt.readthedocs.io/) - Mean-variance, Black-Litterman, hierarchical risk parity and covariance shrinkage with clear docs; the easiest place to start. `open-source` `beginner` ★ 6.3k
 - [Cvxportfolio](https://www.cvxportfolio.com/) - Multi-period portfolio optimisation and simulation with transaction and holding costs, from the Stanford group behind CVXPY. `open-source` `advanced` ★ 1.3k
 
 ### Execution and broker APIs
@@ -595,7 +600,7 @@ Where to get prices, fundamentals, macro, crypto and alternative data, free and 
 
 ### Crypto data
 
-- [Binance Public Data](https://data.binance.vision/) - Free daily and monthly dumps of Binance spot and futures trades, aggregated trades and klines, with download scripts in the repository. `free` `intermediate` ★ 2.6k
+- [Binance Public Data](https://data.binance.vision/) - Free daily and monthly dumps of Binance spot and futures trades, aggregated trades and klines, with download scripts in the repository. `free` `intermediate` ★ 2.7k
 - [CoinGecko API](https://docs.coingecko.com/) - Prices, market caps, volumes and exchange data for thousands of coins; the free Demo key gives 10,000 calls a month. `freemium` `beginner`
 - [Tardis.dev](https://tardis.dev/) - Tick-level trades, full order-book updates and funding for major crypto venues; the first day of each month downloads free without a key. `paid` `advanced` ★ 151
 - [DefiLlama API](https://api-docs.defillama.com/) - Free keyless API for DeFi total value locked, protocol fees, stablecoin supply and yields across chains; a paid tier adds more endpoints. `freemium` `intermediate`
@@ -608,6 +613,37 @@ Where to get prices, fundamentals, macro, crypto and alternative data, free and 
 - [Bloomberg Terminal](https://professional.bloomberg.com/products/bloomberg-terminal/) - The desk standard for prices, news and analytics across asset classes; many universities have terminals in a finance lab for students. `paid` `intermediate`
 - [LOBSTER](https://lobsterdata.com/) - Reconstructed Nasdaq limit order books from 2007 at nanosecond resolution for academic subscribers; free sample days exist for a few large stocks. `paid` `advanced`
 - [OptionMetrics](https://optionmetrics.com/) - IvyDB historical option prices, implied volatilities and Greeks, the standard options dataset in research; usually accessed through WRDS. `paid` `advanced`
+
+## Follow
+
+Where new AI and quant research, tools and discussion show up first.
+
+**Top picks**
+
+- [arXiv Quantitative Finance](https://arxiv.org/archive/q-fin) - The q-fin preprint archive, with daily new listings across pricing, portfolio management, statistical finance and market microstructure. `free` `advanced`
+- [Quantitative Finance Stack Exchange](https://quant.stackexchange.com/) - Moderated Q&A site for pricing, risk, statistics and market microstructure questions, with an archive of answered questions worth searching first. `free` `intermediate`
+- [Signals and Threads](https://signalsandthreads.com/) - Jane Street's podcast where its engineers and traders discuss the technology behind trading, from compilers and networking to ML and market data. `free` `intermediate`
+
+### Forums and Q&A
+
+- [r/quant](https://www.reddit.com/r/quant/) - Subreddit for working and aspiring quants; recruiting threads, compensation talk, interview reports and career questions dominate. `free` `beginner`
+- [r/algotrading](https://www.reddit.com/r/algotrading/) - Subreddit for retail systematic traders sharing backtests, data sources, broker APIs and strategy ideas; read results with healthy suspicion. `free` `beginner`
+- [QuantConnect Forum](https://www.quantconnect.com/forum/) - Community board of the QuantConnect platform where users post algorithms, backtest results and questions about the LEAN engine and data. `free` `intermediate`
+
+### Newsletters
+
+- [Quantocracy](https://quantocracy.com/) - Aggregator that collects new quant blog posts and papers each day, with a daily digest; an easy way to follow the independent quant blog scene. `free`
+- [Money Stuff](https://www.bloomberg.com/account/newsletters/money-stuff) - Matt Levine's near-daily Bloomberg Opinion newsletter explaining deals, market structure, fraud and trading-firm news in plain, funny prose. `free` `beginner`
+
+### Podcasts and video
+
+- [Flirting with Models](https://www.flirtingwithmodels.com/) - Corey Hoffstein's long-form interviews with systematic investors and researchers on how their models, risk and portfolio processes work. `free` `intermediate`
+- [Jane Street Tech Talks](https://www.janestreet.com/tech-talks/) - Recorded talks with transcripts from Jane Street's speaker series, mostly on programming languages, systems and performance engineering. `free` `advanced`
+
+### Conferences and research venues
+
+- [SSRN Financial Economics Network](https://www.ssrn.com/index.cfm/en/fen/) - SSRN's finance section, where most academic finance working papers appear first; download rankings show what the field is reading. `free` `advanced`
+- [ACM ICAIF](https://icaif2026.org/) - ACM's yearly conference on AI in finance, bringing academic and industry papers on ML, LLMs and agents for markets; 2026 edition held in Milan. `paid` `AI` `advanced`
 
 ## Contributing
 

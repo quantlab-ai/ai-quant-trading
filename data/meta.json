@@ -1,307 +1,307 @@
 {
  "links": {
   "https://agents.md/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://alpaca.markets/sdks/python/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://alphalens.ml4trading.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://api-docs.defillama.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arcticdb.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/1808.03668": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/1904.00745": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/1904.04912": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2303.17564": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2304.07619": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2308.00016": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2309.17322": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2310.10688": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2311.13743": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2402.03755": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2402.12659": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2402.18485": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2403.07815": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2403.09267": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2403.14735": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2404.18543": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2406.11903": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2406.16964": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2407.06567": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2407.17866": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2408.06361": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2408.11878": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2412.09880": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2412.18174": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2412.20138": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2502.21206": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2504.14765": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2505.15155": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2508.02739": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/abs/2511.03628": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://arxiv.org/archive/q-fin": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://bashtage.github.io/arch/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://colab.research.google.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://cursor.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://data.binance.vision/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://data.worldbank.org/": {
-   "checked": null,
+   "checked": "2026-12-23",
    "fails": 0,
-   "status": 403
+   "status": 200
   },
   "https://databento.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://databento.com/docs": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://developer.factset.com/mcp/factset-ai-ready-data-mcp": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://developer.morningstar.com/content/documentation/morningstar-ai-integrations/morningstar-mcp-server/overview": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://docs.alpaca.markets/docs/about-market-data-api": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://docs.ccxt.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://docs.ccxt.com/docs/mcp": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://docs.coingecko.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://docs.coingecko.com/docs/mcp-server": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://docs.jax.dev/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://docs.kalshi.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://docs.kalshi.com/getting_started/mcp": {
-   "checked": null,
+   "checked": "2026-12-23",
    "fails": 0,
-   "status": 429
+   "status": 200
   },
   "https://docs.kensho.com/llmreadyapi/overview": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://docs.openbb.co/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://docs.openbb.co/python/extensions/interface/openbb-mcp": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://docs.pola.rs/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://doi.org/10.1016/0304-405X(93)90023-5": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://doi.org/10.1016/j.jeconom.2020.07.009": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://doi.org/10.1016/j.jfineco.2011.11.003": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://doi.org/10.1016/j.jfineco.2019.05.001": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
@@ -326,967 +326,967 @@
    "status": 403
   },
   "https://doi.org/10.21314/JCF.2016.322": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://doi.org/10.21314/JOR.2001.041": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://doi.org/10.2307/1912773": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://doi.org/10.2307/1913210": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://doi.org/10.2307/2975974": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://doi.org/10.3905/jpm.2014.40.5.094": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 302
   },
   "https://duckdb.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://dune.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://edgartools.readthedocs.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://elicit.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://financepy-org.github.io/FinancePy/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://finnhub.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 302
   },
   "https://forecastingdata.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://fred.stlouisfed.org/docs/api/fred/": {
    "checked": null,
    "fails": 0,
-   "status": 0
+   "status": 999
   },
   "https://github.com/AI4Finance-Foundation/ElegantRL": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/AI4Finance-Foundation/FinGPT": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/AI4Finance-Foundation/FinRL": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/AI4Finance-Foundation/FinRL-Meta": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/AI4Finance-Foundation/FinRobot": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/Aider-AI/aider": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/Alex2Yang97/yahoo-finance-mcp": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/ChenYXxxx/stockbench": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/DLR-RM/stable-baselines3": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/Duxiaoman-DI/XuanYuan": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/FinStep-AI/ContestTrade": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/FinancialComputingUCL/LOBFrame": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/Fincept-Corporation/FinceptTerminal": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/ICT-FinD-Lab/alphagen": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/LeonardoBerti00/TLOB": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/NExTplusplus/TAT-QA": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/NX-AI/tirex": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/Nixtla/mlforecast": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/Nixtla/neuralforecast": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/Nixtla/nixtla": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/Nixtla/statsforecast": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/OpenHands/OpenHands": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/PrefectHQ/fastmcp": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/PriorLabs/tabpfn-time-series": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/ProsusAI/finBERT": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/QuantConnect/mcp-server": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/QuantaAlpha/QuantaAlpha": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/RndmVariableQ/AlphaAgent": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/SUFE-AIFLM-Lab/Fin-R1": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/SalesforceAIResearch/gift-eval": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/SalesforceAIResearch/uni2ts": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/TauricResearch/TradingAgents": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/The-FinAI/PIXIU": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/Time-MoE/Time-MoE": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/TradeMaster-NTU/TradeMaster": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/Unstructured-IO/unstructured": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/ValueCell-ai/valuecell": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/Zdong104/FNSPID_Financial_News_Dataset": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/agno-agi/agno": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/alpacahq/alpaca-mcp-server": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/amazon-science/chronos-forecasting": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/anthropics/claude-agent-sdk-python": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/anthropics/financial-services": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/assafelovic/gpt-researcher": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/autogluon/autogluon": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/autogluon/fev": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/awslabs/gluonts": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/blue-yonder/tsfresh": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/coinbase/agentkit": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/crewAIInc/crewAI": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/czyssrs/FinQA": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/datalab-to/marker": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/decisionintelligence/TFB": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/dmlc/xgboost": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/docling-project/docling": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/eslazarev/purged-cross-validation": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/esvhd/pypbo": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/feature-engine/feature_engine": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/features/copilot": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/financial-datasets/mcp-server": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/gerrymanoim/exchange_calendars": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/ggml-org/llama.cpp": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/google-gemini/gemini-cli": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/google-research/timesfm": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/gtfintechlab/fomc-hawkish-dovish": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/hiyouga/LlamaFactory": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/hsliuping/TradingAgents-CN": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/huggingface/smolagents": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/huggingface/trl": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/humanlayer/12-factor-agents": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/ibm-granite/granite-tsfm": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/jupyterlab/jupyter-ai": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/kieranjwood/trading-momentum-transformer": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/langchain-ai/langgraph": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/lefterisloukas/edgar-crawler": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/lightgbm-org/LightGBM": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/marimo-team/marimo": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/massive-com/mcp_massive": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/microsoft/MarS": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/microsoft/RD-Agent": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/microsoft/agent-framework": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/microsoft/qlib": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/mlflow/mlflow": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/moment-timeseries-foundation-model/moment": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/ollama/ollama": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/openai/codex": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/openai/openai-agents-python": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/opendatalab/MinerU": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/optuna/optuna": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/patronus-ai/financebench": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/posit-dev/positron": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/punkpeye/awesome-mcp-servers": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/pydantic/pydantic-ai": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/ranaroussi/quantstats": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/scikit-learn/scikit-learn": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/shap/shap": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/shiyu-coder/Kronos": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/skforecast/skforecast": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/sktime/pytorch-forecasting": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/sktime/sktime": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/stanford-oval/storm": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/stanfordnlp/dspy": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/stefan-jansen/machine-learning-for-trading": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/stefanoamorelli/sec-edgar-mcp": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/tensortrade-org/tensortrade": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/thuml/Large-Time-Series-Model": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/thuml/Time-Series-Library": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/time-series-foundation-models/lag-llama": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/trevorstephens/gplearn": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/twelvedata/mcp": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/unit8co/darts": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/unslothai/unsloth": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/vincent05r/FinCast-fts": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/virattt/ai-hedge-fund": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/virattt/dexter": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/vllm-project/vllm": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/vnpy/vnpy": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/yixuantt/FinMTEB": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://github.com/zcakhaa/DeepLOB-Deep-Convolutional-Neural-Networks-for-Limit-Order-Books": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://hftbacktest.readthedocs.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://huggingface.co/Writer/Palmyra-Fin-70B-32K": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://huggingface.co/datasets/Brianferrell787/financial-news-multisource": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://huggingface.co/datasets/TeraflopAI/SEC-EDGAR": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://huggingface.co/datasets/eloukas/edgar-corpus": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://huggingface.co/datasets/kensho/spgispeech": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://huggingface.co/datasets/takala/financial_phrasebank": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://huggingface.co/datasets/zeroshot/twitter-financial-news-sentiment": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://huggingface.co/mrm8488/distilroberta-finetuned-financial-news-sentiment-analysis": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://huggingface.co/nlpaueb/sec-bert-base": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://huggingface.co/spaces/finosfoundation/Open-Financial-LLM-Leaderboard": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://huggingface.co/yiyanghkust/finbert-tone": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://hummingbot.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://ib-api-reloaded.github.io/ib_async/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://icaif2026.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://jkpfactors.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://kernc.github.io/backtesting.py/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://link.springer.com/book/10.1007/978-3-030-41068-1": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://lobsterdata.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://lucylabs.gatech.edu/ml4t/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://massive.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://math.nyu.edu/inmemoriam/avellaneda/HighFrequencyTrading.pdf": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://mcp.alphavantage.co/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://modelcontextprotocol.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://nautilustrader.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://notebooklm.google/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://numba.pydata.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://numpy.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://optionmetrics.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://pandas.pydata.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://plotly.com/python/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://professional.bloomberg.com/products/bloomberg-terminal/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://pyo3.rs/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://pyportfolioopt.readthedocs.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://quant.stackexchange.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://quantocracy.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://quickfixengine.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://ranaroussi.github.io/yfinance/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://registry.modelcontextprotocol.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://riskfolio-lib.readthedocs.io/en/latest/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://signalsandthreads.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://site.financialmodelingprep.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://skfolio.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://stooq.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://streamlit.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://ta-lib.github.io/ta-lib-python/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://tardis.dev/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://trends.google.com/trends/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://vectorbt.dev/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://vollib.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://wrds-www.wharton.upenn.edu/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.alphavantage.co/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.alphaxiv.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.anthropic.com/claude-code": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.anthropic.com/engineering/building-effective-agents": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.anthropic.com/engineering/claude-code-best-practices": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.anthropic.com/engineering/writing-tools-for-agents": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.aqr.com/Insights/Datasets": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
@@ -1296,27 +1296,27 @@
    "status": 403
   },
   "https://www.cambridge.org/core/elements/machine-learning-for-asset-managers/6D9211305EA2E425D33A9F38D0AE3545": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.crsp.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.cryptoquant.com/mcp": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.cvxportfolio.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.cvxpy.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
@@ -1326,102 +1326,102 @@
    "status": 403
   },
   "https://www.flirtingwithmodels.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.freqtrade.io/en/stable/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.gdeltproject.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.interactivebrokers.com/campus/ibkr-api-page/twsapi-doc/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.interactivebrokers.com/en/trading/ai-integrations.php": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.janestreet.com/tech-talks/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.kaiko.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.lean.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.lseg.com/en/solutions/ai-finance-solutions/lseg-mcp": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.nber.org/papers/w25398": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.nber.org/papers/w30217": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.nber.org/papers/w31502": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.nber.org/papers/w33351": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.openassetpricing.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.quantconnect.com/forum/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.quantlib.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.quiverquant.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.ray.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.reddit.com/r/algotrading/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.reddit.com/r/quant/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
@@ -1431,32 +1431,32 @@
    "status": 403
   },
   "https://www.ssrn.com/index.cfm/en/fen/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.statsmodels.org/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.tiingo.com/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.vals.ai/benchmarks/finance_agent": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://www.wiley.com/en-us/Advances+in+Financial+Machine+Learning-p-9781119482086": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   },
   "https://zipline.ml4trading.io/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-23",
    "fails": 0,
    "status": 200
   }
@@ -1465,32 +1465,32 @@
   "AI4Finance-Foundation/ElegantRL": {
    "archived": false,
    "pushed": "2026-02-20",
-   "stars": 4386
+   "stars": 4388
   },
   "AI4Finance-Foundation/FinGPT": {
    "archived": false,
    "pushed": "2026-12-15",
-   "stars": 21830
+   "stars": 21847
   },
   "AI4Finance-Foundation/FinRL": {
    "archived": false,
    "pushed": "2026-12-15",
-   "stars": 17356
+   "stars": 17380
   },
   "AI4Finance-Foundation/FinRL-Meta": {
    "archived": false,
    "pushed": "2026-12-08",
-   "stars": 1976
+   "stars": 1977
   },
   "AI4Finance-Foundation/FinRobot": {
    "archived": false,
    "pushed": "2026-12-15",
-   "stars": 8617
+   "stars": 8642
   },
   "Aider-AI/aider": {
    "archived": false,
    "pushed": "2026-05-22",
-   "stars": 50536
+   "stars": 50576
   },
   "Alex2Yang97/yahoo-finance-mcp": {
    "archived": false,
@@ -1505,7 +1505,7 @@
   "DLR-RM/stable-baselines3": {
    "archived": false,
    "pushed": "2026-12-11",
-   "stars": 14141
+   "stars": 14151
   },
   "Duxiaoman-DI/XuanYuan": {
    "archived": false,
@@ -1519,18 +1519,18 @@
   },
   "FinancePy-Org/FinancePy": {
    "archived": false,
-   "pushed": "2026-12-19",
-   "stars": 3279
+   "pushed": "2026-12-23",
+   "stars": 3291
   },
   "FinancialComputingUCL/LOBFrame": {
    "archived": false,
    "pushed": "2026-11-17",
-   "stars": 272
+   "stars": 274
   },
   "Fincept-Corporation/FinceptTerminal": {
    "archived": false,
    "pushed": "2026-12-17",
-   "stars": 34895
+   "stars": 35041
   },
   "ICT-FinD-Lab/alphagen": {
    "archived": false,
@@ -1540,7 +1540,7 @@
   "LeonardoBerti00/TLOB": {
    "archived": false,
    "pushed": "2026-02-24",
-   "stars": 190
+   "stars": 191
   },
   "NExTplusplus/TAT-QA": {
    "archived": false,
@@ -1554,78 +1554,78 @@
   },
   "Nixtla/mlforecast": {
    "archived": false,
-   "pushed": "2026-12-18",
-   "stars": 1322
+   "pushed": "2026-12-23",
+   "stars": 1324
   },
   "Nixtla/neuralforecast": {
    "archived": false,
-   "pushed": "2026-12-17",
-   "stars": 4353
+   "pushed": "2026-12-21",
+   "stars": 4363
   },
   "Nixtla/nixtla": {
    "archived": false,
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-23",
    "stars": 4065
   },
   "Nixtla/statsforecast": {
    "archived": false,
-   "pushed": "2026-12-18",
-   "stars": 5036
+   "pushed": "2026-12-23",
+   "stars": 5040
   },
   "OpenHands/OpenHands": {
    "archived": false,
-   "pushed": "2026-12-20",
-   "stars": 95907
+   "pushed": "2026-12-23",
+   "stars": 96184
   },
   "OpenSourceAP/CrossSection": {
    "archived": false,
    "pushed": "2026-10-27",
-   "stars": 1112
+   "stars": 1113
   },
   "PrefectHQ/fastmcp": {
    "archived": false,
-   "pushed": "2026-12-20",
-   "stars": 29065
+   "pushed": "2026-12-23",
+   "stars": 29095
   },
   "PriorLabs/tabpfn-time-series": {
    "archived": false,
-   "pushed": "2026-12-14",
-   "stars": 486
+   "pushed": "2026-12-22",
+   "stars": 487
   },
   "ProsusAI/finBERT": {
    "archived": false,
    "pushed": "2026-10-12",
-   "stars": 2310
+   "stars": 2313
   },
   "PyO3/pyo3": {
    "archived": false,
-   "pushed": "2026-12-18",
-   "stars": 16501
+   "pushed": "2026-12-21",
+   "stars": 16513
   },
   "PyPortfolio/PyPortfolioOpt": {
    "archived": false,
    "pushed": "2026-07-07",
-   "stars": 6244
+   "stars": 6257
   },
   "QuantConnect/Lean": {
    "archived": false,
-   "pushed": "2026-12-18",
-   "stars": 23105
+   "pushed": "2026-12-23",
+   "stars": 23145
   },
   "QuantConnect/mcp-server": {
    "archived": false,
    "pushed": "2026-10-26",
-   "stars": 93
+   "stars": 94
   },
   "QuantaAlpha/QuantaAlpha": {
    "archived": false,
    "pushed": "2026-06-29",
-   "stars": 1732
+   "stars": 1739
   },
   "RndmVariableQ/AlphaAgent": {
    "archived": false,
    "pushed": "2026-07-03",
-   "stars": 452
+   "stars": 453
   },
   "SUFE-AIFLM-Lab/Fin-R1": {
    "archived": false,
@@ -1640,17 +1640,17 @@
   "SalesforceAIResearch/uni2ts": {
    "archived": false,
    "pushed": "2026-06-02",
-   "stars": 1643
+   "stars": 1645
   },
   "TA-Lib/ta-lib-python": {
    "archived": false,
    "pushed": "2026-12-18",
-   "stars": 12554
+   "stars": 12568
   },
   "TauricResearch/TradingAgents": {
    "archived": false,
-   "pushed": "2026-12-15",
-   "stars": 126816
+   "pushed": "2026-12-22",
+   "stars": 127154
   },
   "The-FinAI/PIXIU": {
    "archived": false,
@@ -1665,17 +1665,17 @@
   "TradeMaster-NTU/TradeMaster": {
    "archived": false,
    "pushed": "2025-06-04",
-   "stars": 3159
+   "stars": 3163
   },
   "Unstructured-IO/unstructured": {
    "archived": false,
-   "pushed": "2026-12-20",
-   "stars": 15994
+   "pushed": "2026-12-23",
+   "stars": 16020
   },
   "ValueCell-ai/valuecell": {
    "archived": false,
    "pushed": "2026-03-09",
-   "stars": 11081
+   "stars": 11082
   },
   "Zdong104/FNSPID_Financial_News_Dataset": {
    "archived": false,
@@ -1684,83 +1684,83 @@
   },
   "agno-agi/agno": {
    "archived": false,
-   "pushed": "2026-12-19",
-   "stars": 43553
+   "pushed": "2026-12-23",
+   "stars": 43600
   },
   "alpacahq/alpaca-mcp-server": {
    "archived": false,
    "pushed": "2026-11-24",
-   "stars": 1202
+   "stars": 1219
   },
   "alpacahq/alpaca-py": {
    "archived": false,
-   "pushed": "2026-12-18",
-   "stars": 1638
+   "pushed": "2026-12-23",
+   "stars": 1643
   },
   "alphavantage/alpha_vantage_mcp": {
    "archived": false,
-   "pushed": "2026-12-02",
-   "stars": 231
+   "pushed": "2026-12-23",
+   "stars": 232
   },
   "amazon-science/chronos-forecasting": {
    "archived": false,
-   "pushed": "2026-12-18",
-   "stars": 6596
+   "pushed": "2026-12-22",
+   "stars": 6615
   },
   "anthropics/claude-agent-sdk-python": {
    "archived": false,
-   "pushed": "2026-12-18",
-   "stars": 8825
+   "pushed": "2026-12-23",
+   "stars": 8848
   },
   "anthropics/claude-code": {
    "archived": false,
-   "pushed": "2026-12-19",
-   "stars": 159789
+   "pushed": "2026-12-23",
+   "stars": 160222
   },
   "anthropics/financial-services": {
    "archived": false,
    "pushed": "2026-11-30",
-   "stars": 42007
+   "stars": 42186
   },
   "assafelovic/gpt-researcher": {
    "archived": false,
    "pushed": "2026-12-19",
-   "stars": 31251
+   "stars": 31305
   },
   "autogluon/autogluon": {
    "archived": false,
-   "pushed": "2026-12-17",
-   "stars": 10869
+   "pushed": "2026-12-23",
+   "stars": 10879
   },
   "autogluon/fev": {
    "archived": false,
-   "pushed": "2026-12-18",
-   "stars": 201
+   "pushed": "2026-12-22",
+   "stars": 203
   },
   "awslabs/gluonts": {
    "archived": false,
    "pushed": "2026-12-18",
-   "stars": 5274
+   "stars": 5276
   },
   "bashtage/arch": {
    "archived": false,
    "pushed": "2026-12-14",
-   "stars": 1723
+   "stars": 1732
   },
   "binance/binance-public-data": {
    "archived": false,
-   "pushed": "2026-10-16",
-   "stars": 2612
+   "pushed": "2026-12-21",
+   "stars": 2660
   },
   "blue-yonder/tsfresh": {
    "archived": false,
-   "pushed": "2026-12-19",
-   "stars": 9508
+   "pushed": "2026-12-20",
+   "stars": 9510
   },
   "ccxt/ccxt": {
    "archived": false,
-   "pushed": "2026-12-19",
-   "stars": 45282
+   "pushed": "2026-12-23",
+   "stars": 45349
   },
   "coinbase/agentkit": {
    "archived": false,

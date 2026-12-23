@@ -1,6 +1,6 @@
 # AI Quant Trading
 
-> Tools, models, agents and data for quantitative finance in the AI era. A curated list, checked every week, of what quant researchers, traders and developers build with now: AI agents, LLMs, time-series foundation models, ML and RL for trading, MCP data connectors, benchmarks and papers, plus the core quant libraries and data they run on. Built 2026-12-22.
+> Tools, models, agents and data for quantitative finance in the AI era. A curated list, checked every week, of what quant researchers, traders and developers build with now: AI agents, LLMs, time-series foundation models, ML and RL for trading, MCP data connectors, benchmarks and papers, plus the core quant libraries and data they run on. Built 2026-12-23.
 
 Each line: name, link, what it is, then price and tags. Top picks are marked. The same data as JSON is in catalog.json.
 
@@ -468,3 +468,31 @@ Where to get prices, fundamentals, macro, crypto and alternative data, free and 
 - [Bloomberg Terminal](https://professional.bloomberg.com/products/bloomberg-terminal/): The desk standard for prices, news and analytics across asset classes; many universities have terminals in a finance lab for students. [paid, intermediate]
 - [LOBSTER](https://lobsterdata.com/): Reconstructed Nasdaq limit order books from 2007 at nanosecond resolution for academic subscribers; free sample days exist for a few large stocks. [paid, advanced]
 - [OptionMetrics](https://optionmetrics.com/): IvyDB historical option prices, implied volatilities and Greeks, the standard options dataset in research; usually accessed through WRDS. [paid, advanced]
+
+## Follow
+
+Where new AI and quant research, tools and discussion show up first.
+
+### Forums and Q&A
+
+- [Quantitative Finance Stack Exchange](https://quant.stackexchange.com/): Moderated Q&A site for pricing, risk, statistics and market microstructure questions, with an archive of answered questions worth searching first. [free, intermediate, top pick]
+- [r/quant](https://www.reddit.com/r/quant/): Subreddit for working and aspiring quants; recruiting threads, compensation talk, interview reports and career questions dominate. [free, beginner]
+- [r/algotrading](https://www.reddit.com/r/algotrading/): Subreddit for retail systematic traders sharing backtests, data sources, broker APIs and strategy ideas; read results with healthy suspicion. [free, beginner]
+- [QuantConnect Forum](https://www.quantconnect.com/forum/): Community board of the QuantConnect platform where users post algorithms, backtest results and questions about the LEAN engine and data. [free, intermediate]
+
+### Newsletters
+
+- [Quantocracy](https://quantocracy.com/): Aggregator that collects new quant blog posts and papers each day, with a daily digest; an easy way to follow the independent quant blog scene. [free]
+- [Money Stuff](https://www.bloomberg.com/account/newsletters/money-stuff): Matt Levine's near-daily Bloomberg Opinion newsletter explaining deals, market structure, fraud and trading-firm news in plain, funny prose. [free, beginner]
+
+### Podcasts and video
+
+- [Flirting with Models](https://www.flirtingwithmodels.com/): Corey Hoffstein's long-form interviews with systematic investors and researchers on how their models, risk and portfolio processes work. [free, intermediate]
+- [Signals and Threads](https://signalsandthreads.com/): Jane Street's podcast where its engineers and traders discuss the technology behind trading, from compilers and networking to ML and market data. [free, intermediate, top pick]
+- [Jane Street Tech Talks](https://www.janestreet.com/tech-talks/): Recorded talks with transcripts from Jane Street's speaker series, mostly on programming languages, systems and performance engineering. [free, advanced]
+
+### Conferences and research venues
+
+- [arXiv Quantitative Finance](https://arxiv.org/archive/q-fin): The q-fin preprint archive, with daily new listings across pricing, portfolio management, statistical finance and market microstructure. [free, advanced, top pick]
+- [SSRN Financial Economics Network](https://www.ssrn.com/index.cfm/en/fen/): SSRN's finance section, where most academic finance working papers appear first; download rankings show what the field is reading. [free, advanced]
+- [ACM ICAIF](https://icaif2026.org/): ACM's yearly conference on AI in finance, bringing academic and industry papers on ML, LLMs and agents for markets; 2026 edition held in Milan. [paid, AI, advanced]
