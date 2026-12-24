@@ -27,11 +27,10 @@ DATA = ROOT / "data"
 SITE = ROOT / "site"
 
 TITLE = "AI Quant Trading"
-TAGLINE = "Tools, models, agents and data for quantitative finance in the AI era"
+TAGLINE = "Build AI trading agents, test strategies and get market data, mostly for free"
 SUMMARY = (
-    "A curated list, checked every week, of what quant researchers, traders and developers build with now: "
-    "AI agents, LLMs, time-series foundation models, ML and RL for trading, MCP data connectors, benchmarks and papers, "
-    "plus the core quant libraries and data they run on."
+    "Hand-picked tools, models, data and papers for trading with AI, each with a plain note on what it does and what it "
+    "costs, plus step-by-step guides for putting them together."
 )
 REPO_URL = "https://github.com/quantlab-ai/ai-quant-trading"  # set when the repository is published
 SITE_URL = "https://quantlab-ai.github.io/ai-quant-trading/"
@@ -61,6 +60,13 @@ def load_paths() -> list[dict]:
     if not path.exists():
         return []
     return (yaml.safe_load(path.read_text()) or {}).get("paths", [])
+
+
+def load_starters() -> list[dict]:
+    path = DATA / "paths.yaml"
+    if not path.exists():
+        return []
+    return (yaml.safe_load(path.read_text()) or {}).get("starters", [])
 
 
 def load_meta() -> dict:
@@ -123,6 +129,9 @@ def problems(sections: list[dict], paths: list[dict]) -> list[str]:
             for item in step.get("items", []):
                 if str(item).lower() not in names:
                     out.append(f"paths.yaml: `{p.get('id')}` names `{item}`, which is not on the list")
+    for st in load_starters():
+        if str(st.get("use", "")).lower() not in names:
+            out.append(f"paths.yaml: starter `{st.get('want')}` names `{st.get('use')}`, which is not on the list")
     return out
 
 
@@ -193,50 +202,39 @@ def readme(sections: list[dict], paths: list[dict], rows: list[dict], today: str
     by_name = {r["name"]: r for r in rows}
     stars = {r["id"]: r["stars"] for r in rows}
     total = len(rows)
-    ai_count = sum(1 for r in rows if r.get("ai"))
+    free = sum(1 for r in rows if r["price"] in ("open-source", "free"))
     out = [
         f"# {TITLE}",
         "",
-        f"**{TAGLINE}.** {SUMMARY}",
+        f"**{TAGLINE}.**",
         "",
-        f"{total} resources · {ai_count} on AI · links checked weekly · last built {today}",
+        f"{SUMMARY} {free} of the {total} are free or open source.",
         "",
-        f"[Search the list]({SITE_URL}) · [catalog.json](catalog.json) · [llms.txt](llms.txt) · "
-        "[Suggest a resource](../../issues/new/choose)",
+        f"**[Search and filter the full list]({SITE_URL})** · [Step-by-step guides](#step-by-step-guides) · "
+        "[Suggest something](../../issues/new/choose)",
         "",
-        "## Why this list",
+        "## Start here",
         "",
-        "- **Curated, not exhaustive.** Each section opens with its top picks, then the rest. Every entry says what it is "
-        "for, what it costs and who it suits.",
-        "- **Never stale.** A weekly job checks every link, refreshes stars and last-update dates, and flags anything dead "
-        "or abandoned.",
-        "- **AI first.** Agents, LLMs, foundation models and MCP servers lead; traditional libraries and data are kept to "
-        "what AI work actually runs on.",
-        "- **Readable by machines.** The whole list is in [catalog.json](catalog.json) and [llms.txt](llms.txt), so "
-        "scripts and AI assistants can use it directly.",
-        "",
-        "## Contents",
-        "",
+        "| I want to... | Use | Why this one |",
+        "| --- | --- | --- |",
     ]
-    if paths:
-        out.append("- [Start here](#start-here)")
-        for p in paths:
-            out.append(f"  - [{p['title']}](#{anchor(p['title'])})")
-    for s in sections:
-        out.append(f"- [{s['title']}](#{anchor(s['title'])})")
-        for sub in s["subsections"]:
-            if any(e["sub"] == sub for e in s["entries"]):
-                out.append(f"  - [{sub}](#{anchor(sub)})")
+    for st in load_starters():
+        out.append(f"| {st['want']} | [{st['use']}]({by_name[st['use']]['url']}) | {st['why']} |")
     out.append("")
 
     if paths:
-        out += ["## Start here", "", "Step-by-step recipes for common AI quant builds, using tools from the list.", ""]
+        out += ["## Step-by-step guides", "", "What to use, in what order, and where people usually go wrong.", ""]
         for p in paths:
-            out += [f"### {p['title']}", "", p["who"], ""]
+            out += ["<details>", f"<summary><b>{html.escape(p['title'])}</b></summary>", "", p["who"], ""]
             for n, step in enumerate(p["steps"], 1):
                 items = ", ".join(f"[{i}]({by_name[i]['url']})" for i in step.get("items", []) if i in by_name)
                 out.append(f"{n}. **{step['title']}.** {step['note']}" + (f" {items}." if items else ""))
-            out.append("")
+            out += ["", "</details>", ""]
+
+    out += ["## The full list", ""]
+    for s in sections:
+        out.append(f"- [{s['title']}](#{anchor(s['title'])})")
+    out += ["", f"Links, stars and activity are rechecked every Sunday. Last updated {today}.", ""]
 
     for s in sections:
         out += [f"## {s['title']}", "", s["intro"], ""]

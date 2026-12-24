@@ -11,6 +11,8 @@
 <meta property="og:description" content="{{SUMMARY}}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{{SITE_URL}}">
+<meta property="og:image" content="{{SITE_URL}}preview.png">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root {
     --bg: #fbfbfa; --fg: #1a1a19; --dim: #6b6b66; --line: #e6e5e1; --card: #ffffff; --accent: #1a1a19;
@@ -74,14 +76,14 @@
     <p>{{SUMMARY}}</p>
     <div class="meta">
       <span>{{COUNT}} resources</span><span>links checked weekly</span><span>built {{BUILT}}</span>
-      <a href="{{REPO_URL}}">GitHub</a><a href="catalog.json">catalog.json</a><a href="llms.txt">llms.txt</a>
+      <a href="{{REPO_URL}}">GitHub</a>
       <a href="{{REPO_URL}}/issues/new/choose">Suggest a resource</a>
     </div>
   </header>
 
   <div class="tabs" role="tablist">
     <button role="tab" id="tab-list" aria-selected="true">Browse</button>
-    <button role="tab" id="tab-paths" aria-selected="false">Start here</button>
+    <button role="tab" id="tab-paths" aria-selected="false">Step-by-step guides</button>
   </div>
 
   <div id="view-list">

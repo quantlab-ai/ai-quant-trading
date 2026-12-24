@@ -1,92 +1,30 @@
 # AI Quant Trading
 
-**Tools, models, agents and data for quantitative finance in the AI era.** A curated list, checked every week, of what quant researchers, traders and developers build with now: AI agents, LLMs, time-series foundation models, ML and RL for trading, MCP data connectors, benchmarks and papers, plus the core quant libraries and data they run on.
+**Build AI trading agents, test strategies and get market data, mostly for free.**
 
-292 resources · 198 on AI · links checked weekly · last built 2026-12-23
+Hand-picked tools, models, data and papers for trading with AI, each with a plain note on what it does and what it costs, plus step-by-step guides for putting them together. 240 of the 292 are free or open source.
 
-[Search the list](https://quantlab-ai.github.io/ai-quant-trading/) · [catalog.json](catalog.json) · [llms.txt](llms.txt) · [Suggest a resource](../../issues/new/choose)
-
-## Why this list
-
-- **Curated, not exhaustive.** Each section opens with its top picks, then the rest. Every entry says what it is for, what it costs and who it suits.
-- **Never stale.** A weekly job checks every link, refreshes stars and last-update dates, and flags anything dead or abandoned.
-- **AI first.** Agents, LLMs, foundation models and MCP servers lead; traditional libraries and data are kept to what AI work actually runs on.
-- **Readable by machines.** The whole list is in [catalog.json](catalog.json) and [llms.txt](llms.txt), so scripts and AI assistants can use it directly.
-
-## Contents
-
-- [Start here](#start-here)
-  - [Connect live market data and a broker to an AI agent with MCP](#connect-live-market-data-and-a-broker-to-an-ai-agent-with-mcp)
-  - [Backtest an ML signal without leakage](#backtest-an-ml-signal-without-leakage)
-  - [Build an LLM research agent over SEC filings](#build-an-llm-research-agent-over-sec-filings)
-  - [Forecast with a time-series foundation model, honestly](#forecast-with-a-time-series-foundation-model-honestly)
-- [AI agents for trading and research](#ai-agents-for-trading-and-research)
-  - [Multi-agent trading frameworks](#multi-agent-trading-frameworks)
-  - [Research and analyst agents](#research-and-analyst-agents)
-  - [Autonomous factor and strategy discovery](#autonomous-factor-and-strategy-discovery)
-  - [Agent building blocks and testbeds](#agent-building-blocks-and-testbeds)
-- [LLMs for finance](#llms-for-finance)
-  - [Finance LLMs and fine-tunes](#finance-llms-and-fine-tunes)
-  - [Sentiment and text models](#sentiment-and-text-models)
-  - [Filings, earnings calls and documents](#filings-earnings-calls-and-documents)
-  - [Fine-tuning and serving recipes](#fine-tuning-and-serving-recipes)
-- [Time-series foundation models and forecasting](#time-series-foundation-models-and-forecasting)
-  - [Foundation models](#foundation-models)
-  - [Finance-specific time-series models](#finance-specific-time-series-models)
-  - [Forecasting libraries](#forecasting-libraries)
-- [Machine learning and reinforcement learning for trading](#machine-learning-and-reinforcement-learning-for-trading)
-  - [Research platforms and alpha mining](#research-platforms-and-alpha-mining)
-  - [Core model libraries](#core-model-libraries)
-  - [Reinforcement learning](#reinforcement-learning)
-  - [Deep learning on prices and order books](#deep-learning-on-prices-and-order-books)
-  - [Feature engineering and validation](#feature-engineering-and-validation)
-  - [Courses and books](#courses-and-books)
-- [MCP servers and AI data connectors](#mcp-servers-and-ai-data-connectors)
-  - [Protocol, registries and building your own](#protocol-registries-and-building-your-own)
-  - [Market data MCP servers](#market-data-mcp-servers)
-  - [Filings and fundamentals](#filings-and-fundamentals)
-  - [Broker and exchange MCP servers](#broker-and-exchange-mcp-servers)
-  - [Crypto and on-chain](#crypto-and-on-chain)
-  - [LLM-ready datasets and corpora](#llm-ready-datasets-and-corpora)
-- [AI coding workflow for quants](#ai-coding-workflow-for-quants)
-  - [Coding agents](#coding-agents)
-  - [Notebooks and data-science assistants](#notebooks-and-data-science-assistants)
-  - [Guides to building reliable agents](#guides-to-building-reliable-agents)
-- [Benchmarks, datasets and evaluation](#benchmarks-datasets-and-evaluation)
-  - [LLM and agent benchmarks](#llm-and-agent-benchmarks)
-  - [Time-series forecasting benchmarks](#time-series-forecasting-benchmarks)
-  - [Finance text datasets](#finance-text-datasets)
-  - [Look-ahead bias, leakage and overfitting](#look-ahead-bias-leakage-and-overfitting)
-- [Papers](#papers)
-  - [LLMs and agents in finance](#llms-and-agents-in-finance)
-  - [Machine learning for asset pricing and trading](#machine-learning-for-asset-pricing-and-trading)
-  - [Time-series foundation models](#time-series-foundation-models)
-  - [Classics the AI work builds on](#classics-the-ai-work-builds-on)
-- [Core quant stack](#core-quant-stack)
-  - [Backtesting and research frameworks](#backtesting-and-research-frameworks)
-  - [Data handling and analysis](#data-handling-and-analysis)
-  - [Options and derivatives pricing](#options-and-derivatives-pricing)
-  - [Portfolio optimisation and risk](#portfolio-optimisation-and-risk)
-  - [Execution and broker APIs](#execution-and-broker-apis)
-  - [Visualisation and reporting](#visualisation-and-reporting)
-  - [Performance and high-performance computing](#performance-and-high-performance-computing)
-- [Market data](#market-data)
-  - [Free market data](#free-market-data)
-  - [Fundamental and macro data](#fundamental-and-macro-data)
-  - [Alternative data](#alternative-data)
-  - [Crypto data](#crypto-data)
-  - [Professional and academic data](#professional-and-academic-data)
-- [Follow](#follow)
-  - [Forums and Q&A](#forums-and-qa)
-  - [Newsletters](#newsletters)
-  - [Podcasts and video](#podcasts-and-video)
-  - [Conferences and research venues](#conferences-and-research-venues)
+**[Search and filter the full list](https://quantlab-ai.github.io/ai-quant-trading/)** · [Step-by-step guides](#step-by-step-guides) · [Suggest something](../../issues/new/choose)
 
 ## Start here
 
-Step-by-step recipes for common AI quant builds, using tools from the list.
+| I want to... | Use | Why this one |
+| --- | --- | --- |
+| Watch a team of AI analysts debate a stock | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | Analyst, researcher, trader and risk agents argue it out before a trade decision |
+| Let Claude or another AI check prices and place paper trades | [Alpaca MCP server](https://github.com/alpacahq/alpaca-mcp-server) | Alpaca's official server, with a paper account to start on |
+| Pull a US company's financials into Python | [EdgarTools](https://edgartools.readthedocs.io/) | SEC filings and statements as DataFrames, free, with no API key |
+| Find out if a trading idea would have worked | [vectorbt](https://vectorbt.dev/) | Tests thousands of parameter combinations at once |
+| Get an AI to invent and test its own factors | [RD-Agent](https://github.com/microsoft/RD-Agent) | Microsoft's agent proposes a factor, writes the code, tests it and repeats |
+| Forecast price candles with a pretrained model | [Kronos](https://github.com/shiyu-coder/Kronos) | Trained on candlestick data from many exchanges, and you can fine-tune it on your market |
+| Learn ML for trading from scratch | [Machine Learning for Trading (Stefan Jansen)](https://github.com/stefan-jansen/machine-learning-for-trading) | Free notebooks that go from raw data to a backtest |
+| Go live without rewriting your backtest | [NautilusTrader](https://nautilustrader.io/) | The same strategy code runs in the backtest and in live trading |
 
-### Connect live market data and a broker to an AI agent with MCP
+## Step-by-step guides
+
+What to use, in what order, and where people usually go wrong.
+
+<details>
+<summary><b>Connect live market data and a broker to an AI agent with MCP</b></summary>
 
 Let an AI assistant read prices, fundamentals and positions through MCP servers, starting on a paper-trading account.
 
@@ -96,7 +34,10 @@ Let an AI assistant read prices, fundamentals and positions through MCP servers,
 4. **Build your own server.** Wrap your own data or models as tools when no server exists. [FastMCP](https://github.com/PrefectHQ/fastmcp), [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents).
 5. **Drive it from your editor.** Use a coding agent that speaks MCP to explore data and write analysis code against the same tools. [Claude Code](https://www.anthropic.com/claude-code), [Codex CLI](https://github.com/openai/codex).
 
-### Backtest an ML signal without leakage
+</details>
+
+<details>
+<summary><b>Backtest an ML signal without leakage</b></summary>
 
 Go from features to a tradable signal while avoiding the look-ahead and overfitting mistakes that ruin most ML backtests.
 
@@ -106,7 +47,10 @@ Go from features to a tradable signal while avoiding the look-ahead and overfitt
 4. **Backtest with costs.** Test the signal as positions with realistic fees and slippage, not as a correlation. [vectorbt](https://vectorbt.dev/), [Alphalens Reloaded](https://alphalens.ml4trading.io/), [NautilusTrader](https://nautilustrader.io/).
 5. **Check you have not overfit.** Adjust the Sharpe ratio for the number of things you tried, and estimate the chance the result is luck. [The Deflated Sharpe Ratio](https://doi.org/10.3905/jpm.2014.40.5.094), [The Probability of Backtest Overfitting](https://doi.org/10.21314/JCF.2016.322), [... and the Cross-Section of Expected Returns](https://doi.org/10.1093/rfs/hhv059).
 
-### Build an LLM research agent over SEC filings
+</details>
+
+<details>
+<summary><b>Build an LLM research agent over SEC filings</b></summary>
 
 Turn 10-Ks, 10-Qs and earnings calls into answers you can check, with an agent that cites its sources.
 
@@ -116,7 +60,10 @@ Turn 10-Ks, 10-Qs and earnings calls into answers you can check, with an agent t
 4. **Write the agent.** Start with a single agent and a short loop; add more roles only when one agent clearly falls short. [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python), [LangGraph](https://github.com/langchain-ai/langgraph), [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents).
 5. **Measure it.** Score answers against questions with known answers before trusting the agent on new filings. [FinanceBench](https://github.com/patronus-ai/financebench), [Finance Agent Benchmark](https://www.vals.ai/benchmarks/finance_agent).
 
-### Forecast with a time-series foundation model, honestly
+</details>
+
+<details>
+<summary><b>Forecast with a time-series foundation model, honestly</b></summary>
 
 Try pretrained forecasting models on market data and find out whether they beat a simple baseline.
 
@@ -125,6 +72,24 @@ Try pretrained forecasting models on market data and find out whether they beat 
 3. **Build the baselines.** Compare against naive, seasonal and statistical models; most published gains disappear without them. [StatsForecast](https://github.com/Nixtla/statsforecast), [Darts](https://github.com/unit8co/darts).
 4. **Evaluate the way benchmarks do.** Use rolling-origin evaluation and the metrics standard benchmarks report, so results are comparable. [GIFT-Eval](https://github.com/SalesforceAIResearch/gift-eval), [fev-bench](https://github.com/autogluon/fev).
 5. **Read the sceptics.** Know the evidence that large models often add little for forecasting before you build on them. [Are Language Models Actually Useful for Time Series Forecasting?](https://arxiv.org/abs/2406.16964), [Foundation Models for Time Series Analysis: A Tutorial and Survey](https://arxiv.org/abs/2403.14735).
+
+</details>
+
+## The full list
+
+- [AI agents for trading and research](#ai-agents-for-trading-and-research)
+- [LLMs for finance](#llms-for-finance)
+- [Time-series foundation models and forecasting](#time-series-foundation-models-and-forecasting)
+- [Machine learning and reinforcement learning for trading](#machine-learning-and-reinforcement-learning-for-trading)
+- [MCP servers and AI data connectors](#mcp-servers-and-ai-data-connectors)
+- [AI coding workflow for quants](#ai-coding-workflow-for-quants)
+- [Benchmarks, datasets and evaluation](#benchmarks-datasets-and-evaluation)
+- [Papers](#papers)
+- [Core quant stack](#core-quant-stack)
+- [Market data](#market-data)
+- [Follow](#follow)
+
+Links, stars and activity are rechecked every Sunday. Last updated 2026-12-23.
 
 ## AI agents for trading and research
 

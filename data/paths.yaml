@@ -1,3 +1,28 @@
+starters:
+- want: "Watch a team of AI analysts debate a stock"
+  use: "TradingAgents"
+  why: "Analyst, researcher, trader and risk agents argue it out before a trade decision"
+- want: "Let Claude or another AI check prices and place paper trades"
+  use: "Alpaca MCP server"
+  why: "Alpaca's official server, with a paper account to start on"
+- want: "Pull a US company's financials into Python"
+  use: "EdgarTools"
+  why: "SEC filings and statements as DataFrames, free, with no API key"
+- want: "Find out if a trading idea would have worked"
+  use: "vectorbt"
+  why: "Tests thousands of parameter combinations at once"
+- want: "Get an AI to invent and test its own factors"
+  use: "RD-Agent"
+  why: "Microsoft's agent proposes a factor, writes the code, tests it and repeats"
+- want: "Forecast price candles with a pretrained model"
+  use: "Kronos"
+  why: "Trained on candlestick data from many exchanges, and you can fine-tune it on your market"
+- want: "Learn ML for trading from scratch"
+  use: "Machine Learning for Trading (Stefan Jansen)"
+  why: "Free notebooks that go from raw data to a backtest"
+- want: "Go live without rewriting your backtest"
+  use: "NautilusTrader"
+  why: "The same strategy code runs in the backtest and in live trading"
 paths:
 - id: mcp-agent
   title: Connect live market data and a broker to an AI agent with MCP
