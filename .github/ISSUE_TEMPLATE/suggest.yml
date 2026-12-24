@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for the suggestion. Each one is read by a person, usually within a week. Accepted suggestions are turned into a pull request automatically.
-        What gets in: see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md). In short, live, current, genuinely useful to someone heading into or working in quant, described factually.
+        Thanks for the suggestion. They're reviewed on Sundays. Accepted suggestions are turned into a pull request automatically.
+        What gets in: see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md). In short, live, current, useful for building quant work with AI, described factually.
   - type: input
     id: name
     attributes:

@@ -29,60 +29,60 @@ paths:
   who: Let an AI assistant read prices, fundamentals and positions through MCP servers, starting on a paper-trading account.
   steps:
   - title: Learn the protocol
-    note: An MCP server exposes tools and data to any compatible assistant; read the spec and find existing servers.
+    note: An MCP server gives an assistant tools and data. Skim the spec, then see which servers already exist.
     items:
     - Model Context Protocol
     - Official MCP Registry
   - title: Add market data
-    note: Connect one data server first and ask the assistant questions you can verify by hand.
+    note: Connect one server and ask it things you can check by hand.
     items:
     - Massive MCP server
     - Alpha Vantage MCP server
     - OpenBB MCP server
   - title: Add a paper broker
-    note: Connect a broker server on a paper account, and keep order placement behind your own confirmation.
+    note: Paper account only, and make it ask you before every order.
     items:
     - Alpaca MCP server
     - Interactive Brokers AI integration
   - title: Build your own server
-    note: Wrap your own data or models as tools when no server exists.
+    note: If nothing fits, wrap your own data or model.
     items:
     - FastMCP
     - Writing effective tools for agents
   - title: Drive it from your editor
-    note: Use a coding agent that speaks MCP to explore data and write analysis code against the same tools.
+    note: Coding agents speak MCP too, so they can use the same tools while they write your analysis.
     items:
     - Claude Code
     - Codex CLI
 - id: ml-signal
   title: Backtest an ML signal without leakage
-  who: Go from features to a tradable signal while avoiding the look-ahead and overfitting mistakes that ruin most ML backtests.
+  who: From features to a signal you could trade, without letting the future leak into the backtest.
   steps:
   - title: Learn the pitfalls first
-    note: Financial data breaks the assumptions most ML tutorials make; read about why before writing code.
+    note: Most ML tutorials assume independent samples. Overlapping returns aren't.
     items:
     - Advances in Financial Machine Learning
     - Machine Learning for Trading (Stefan Jansen)
   - title: Build features and a model
-    note: Gradient-boosted trees on well-built features remain the strong baseline for tabular return prediction.
+    note: Start with boosted trees and a handful of features you can explain.
     items:
     - tsfresh
     - LightGBM
     - Qlib
   - title: Validate without leaking the future
-    note: Purge and embargo overlapping samples when cross-validating, and tune within the training folds only.
+    note: Drop training rows whose labels overlap the test period, and tune only inside the training data.
     items:
     - purged-cross-validation
     - skfolio
     - Optuna
   - title: Backtest with costs
-    note: Test the signal as positions with realistic fees and slippage, not as a correlation.
+    note: Trade it with fees and slippage. A good correlation can still lose money.
     items:
     - vectorbt
     - Alphalens Reloaded
     - NautilusTrader
   - title: Check you have not overfit
-    note: Adjust the Sharpe ratio for the number of things you tried, and estimate the chance the result is luck.
+    note: Count everything you tried and mark the Sharpe ratio down for it.
     items:
     - The Deflated Sharpe Ratio
     - The Probability of Backtest Overfitting
@@ -98,24 +98,24 @@ paths:
     - EdgarTools
     - EDGAR-CRAWLER
   - title: Turn documents into clean text
-    note: Filings mix tables, footnotes and boilerplate; convert them to structured text before any model sees them.
+    note: Filings are full of tables and footnotes. Convert them before a model sees them.
     items:
     - Docling
     - Unstructured
   - title: Give the agent tools
-    note: Expose filings and fundamentals to the model as tools rather than pasting them into the prompt.
+    note: Let the model look filings up instead of pasting them into the prompt.
     items:
     - SEC EDGAR MCP
     - Financial Datasets MCP server
     - Model Context Protocol
   - title: Write the agent
-    note: Start with a single agent and a short loop; add more roles only when one agent clearly falls short.
+    note: One agent and a short loop. Add more only when that clearly isn't enough.
     items:
     - Claude Agent SDK
     - LangGraph
     - Building effective agents
   - title: Measure it
-    note: Score answers against questions with known answers before trusting the agent on new filings.
+    note: Test it on questions with known answers before you trust it on new filings.
     items:
     - FinanceBench
     - Finance Agent Benchmark
@@ -124,29 +124,28 @@ paths:
   who: Try pretrained forecasting models on market data and find out whether they beat a simple baseline.
   steps:
   - title: Get clean price data
-    note: Daily bars are enough to start; adjust for splits and dividends and keep a calendar of trading days.
+    note: Daily bars are enough. Adjust for splits and dividends.
     items:
     - yfinance
     - Databento
     - exchange_calendars
   - title: Run zero-shot forecasts
-    note: Load a pretrained model and forecast without any training; it is the cheapest experiment you can run.
+    note: Load a pretrained model and forecast with no training. It's the cheapest test there is.
     items:
     - Chronos
     - TimesFM
     - Kronos
   - title: Build the baselines
-    note: Compare against naive, seasonal and statistical models; most published gains disappear without them.
+    note: Compare against a naive forecast and simple statistical models.
     items:
     - StatsForecast
     - Darts
   - title: Evaluate the way benchmarks do
-    note: Use rolling-origin evaluation and the metrics standard benchmarks report, so results are comparable.
+    note: Roll the forecast date forward and use the metrics the benchmarks use.
     items:
     - GIFT-Eval
     - fev-bench
   - title: Read the sceptics
-    note: Know the evidence that large models often add little for forecasting before you build on them.
+    note: There's good evidence that LLMs add little to forecasting. Read it before you build on one.
     items:
     - Are Language Models Actually Useful for Time Series Forecasting?
-    - 'Foundation Models for Time Series Analysis: A Tutorial and Survey'

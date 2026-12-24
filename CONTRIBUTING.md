@@ -1,6 +1,6 @@
 # Contributing
 
-Suggestions are welcome and are read by a person, usually within a week.
+Suggestions are welcome. They're reviewed on Sundays.
 
 ## Two ways to suggest something
 

@@ -12,115 +12,26 @@ entries:
 - name: Can ChatGPT Forecast Stock Price Movements?
   url: https://arxiv.org/abs/2304.07619
   sub: LLMs and agents in finance
-  desc: Finds that LLM sentiment scores on news headlines predict next-day US stock returns; the starting point for LLM return-prediction
-    work.
+  desc: LLM scores on headlines predict next-day US stock returns. Much of the later work starts here.
   price: free
   level: beginner
   ai: true
   pick: true
   year: 2023
   author: Alejandro Lopez-Lira et al.
-- name: Alpha-GPT
-  url: https://arxiv.org/abs/2308.00016
-  sub: LLMs and agents in finance
-  desc: Human-in-the-loop system where an LLM turns trading ideas into formulaic alpha factors and refines them from backtest
-    feedback.
-  price: free
-  level: intermediate
-  ai: true
-  year: 2023
-  author: Saizhuo Wang et al.
-- name: R&D-Agent-Quant
-  url: https://arxiv.org/abs/2505.15155
-  sub: LLMs and agents in finance
-  desc: Paper behind RD-Agent's quant scenario, where agents jointly search factors and models and report results on Chinese
-    and US equities.
-  price: free
-  level: advanced
-  ai: true
-  year: 2025
-  author: Yuante Li et al.
-- name: FinMem
-  url: https://arxiv.org/abs/2311.13743
-  sub: LLMs and agents in finance
-  desc: LLM trading agent with layered short, medium and long-term memory of news and filings, tested on single-stock trading.
-  price: free
-  level: intermediate
-  ai: true
-  year: 2023
-  author: Yangyang Yu et al.
-- name: FinAgent
-  url: https://arxiv.org/abs/2402.18485
-  sub: LLMs and agents in finance
-  desc: Multimodal trading agent that reads price charts, news and tool outputs and reflects on past trades before acting.
-  price: free
-  level: intermediate
-  ai: true
-  year: 2024
-  author: Wentao Zhang et al.
-- name: FinCon
-  url: https://arxiv.org/abs/2407.06567
-  sub: LLMs and agents in finance
-  desc: Manager and analyst LLM agents that update shared beliefs from trading outcomes, applied to single stocks and portfolios.
-  price: free
-  level: advanced
-  ai: true
-  year: 2024
-  author: Yangyang Yu et al.
-- name: 'TradingAgents: Multi-Agents LLM Financial Trading Framework'
-  url: https://arxiv.org/abs/2412.20138
-  sub: LLMs and agents in finance
-  desc: Paper behind the TradingAgents framework, splitting work across analyst, researcher, trader and risk-manager LLM
-    roles that debate before trading.
-  price: free
-  level: intermediate
-  ai: true
-  year: 2024
-  author: Yijia Xiao et al.
-- name: QuantAgent
-  url: https://arxiv.org/abs/2402.03755
-  sub: LLMs and agents in finance
-  desc: Two-loop agent that writes and tests trading signals, storing what worked in a knowledge base that improves later
-    attempts.
-  price: free
-  level: advanced
-  ai: true
-  year: 2024
-  author: Saizhuo Wang et al.
-- name: A Survey of Large Language Models for Financial Applications
-  url: https://arxiv.org/abs/2406.11903
-  sub: LLMs and agents in finance
-  desc: Longer 2024 survey covering financial LLM tasks, datasets, benchmarks and open problems.
-  price: free
-  level: intermediate
-  ai: true
-  year: 2024
-  author: Yuqi Nie et al.
 - name: 'Large Language Model Agent in Financial Trading: A Survey'
   url: https://arxiv.org/abs/2408.06361
   sub: LLMs and agents in finance
-  desc: Review of LLM trading agent architectures, data inputs and reported backtest results, with notes on their weaknesses.
+  desc: Reviews how LLM trading agents are built, what they report and where they're weak.
   price: free
   level: intermediate
   ai: true
   year: 2024
   author: Han Ding et al.
-- name: Financial Machine Learning
-  url: https://www.nber.org/papers/w31502
-  sub: Machine learning for asset pricing and trading
-  desc: Survey of how machine learning is used in empirical asset pricing, return prediction and portfolio choice, written
-    for finance readers.
-  price: free
-  level: intermediate
-  ai: true
-  pick: true
-  year: 2023
-  author: Bryan Kelly and Dacheng Xiu
 - name: Empirical Asset Pricing via Machine Learning
   url: https://www.nber.org/papers/w25398
   sub: Machine learning for asset pricing and trading
-  desc: Compares linear models, trees and neural nets for predicting US stock returns; the paper most ML-in-asset-pricing
-    work builds on.
+  desc: Linear models, trees and neural nets compared on US stock returns. Start here.
   price: free
   level: intermediate
   ai: true
@@ -130,198 +41,44 @@ entries:
 - name: The Virtue of Complexity in Return Prediction
   url: https://www.nber.org/papers/w30217
   sub: Machine learning for asset pricing and trading
-  desc: Argues that heavily over-parameterised models can predict returns better than small ones, with theory and evidence.
+  desc: Argues that very large models can predict returns better than small ones.
   price: free
   level: advanced
   ai: true
   year: 2022
   author: Bryan Kelly et al.
-- name: Artificial Intelligence Asset Pricing Models
-  url: https://www.nber.org/papers/w33351
-  sub: Machine learning for asset pricing and trading
-  desc: Puts a transformer inside the stochastic discount factor so each stock's pricing uses information from the others,
-    cutting pricing errors.
-  price: free
-  level: advanced
-  ai: true
-  year: 2025
-  author: Bryan Kelly et al.
-- name: Autoencoder Asset Pricing Models
-  url: https://doi.org/10.1016/j.jeconom.2020.07.009
-  sub: Machine learning for asset pricing and trading
-  desc: Conditional factor model whose betas come from a neural network on stock characteristics, extending linear latent-factor
-    models.
-  price: paid
-  level: advanced
-  ai: true
-  year: 2021
-  author: Shihao Gu, Bryan Kelly, Dacheng Xiu
-- name: 'Characteristics are Covariances: A Unified Model of Risk and Return'
-  url: https://doi.org/10.1016/j.jfineco.2019.05.001
-  sub: Machine learning for asset pricing and trading
-  desc: Instrumented PCA, which estimates latent factors with betas that vary with firm characteristics; the linear base
-    for later deep factor models.
-  price: paid
-  level: advanced
-  ai: true
-  year: 2019
-  author: Bryan Kelly, Seth Pruitt, Yinan Su
-- name: Deep Learning in Asset Pricing
-  url: https://arxiv.org/abs/1904.00745
-  sub: Machine learning for asset pricing and trading
-  desc: Estimates a stochastic discount factor with adversarial networks under no-arbitrage conditions, using macro and firm
-    data.
-  price: free
-  level: advanced
-  ai: true
-  year: 2019
-  author: Luyang Chen, Markus Pelger, Jason Zhu
-- name: (Re-)Imag(in)ing Price Trends
-  url: https://doi.org/10.1111/jofi.13268
-  sub: Machine learning for asset pricing and trading
-  desc: Trains convolutional networks on images of price charts and finds the learned patterns predict returns across markets
-    and horizons.
-  price: paid
-  level: intermediate
-  ai: true
-  year: 2023
-  author: Jingwen Jiang, Bryan Kelly, Dacheng Xiu
 - name: Enhancing Time Series Momentum Strategies Using Deep Neural Networks
   url: https://arxiv.org/abs/1904.04912
   sub: Machine learning for asset pricing and trading
-  desc: Deep momentum networks that output futures positions directly and train on a Sharpe-ratio loss instead of forecasting
-    returns.
+  desc: Networks that output futures positions and train on Sharpe, skipping the return forecast.
   price: free
   level: intermediate
   ai: true
   year: 2019
   author: Bryan Lim, Stefan Zohren, Stephen Roberts
-- name: DeepLOB
-  url: https://arxiv.org/abs/1808.03668
-  sub: Machine learning for asset pricing and trading
-  desc: Convolutional and LSTM network that predicts short-term price moves from raw limit order book data; a standard deep
-    learning baseline for LOB work.
-  price: free
-  level: advanced
-  ai: true
-  year: 2018
-  author: Zihao Zhang et al.
 - name: Deep Limit Order Book Forecasting
   url: https://arxiv.org/abs/2403.09267
   sub: Machine learning for asset pricing and trading
-  desc: Large study of deep models on Nasdaq order books showing forecastability depends on each stock's microstructure,
-    and that accuracy does not equal profit.
+  desc: 'Deep models on Nasdaq order books. Main lesson: accuracy isn''t profit.'
   price: free
   level: advanced
   ai: true
   year: 2024
   author: Antonio Briola et al.
-- name: 'Chronos: Learning the Language of Time Series'
-  url: https://arxiv.org/abs/2403.07815
+- name: Are Language Models Actually Useful for Time Series Forecasting?
+  url: https://arxiv.org/abs/2406.16964
   sub: Time-series foundation models
-  desc: Tokenises scaled values into bins and trains language-model architectures on them, giving zero-shot probabilistic
-    forecasts.
+  desc: Take the LLM out of LLM-based forecasters and accuracy often holds or improves.
   price: free
   level: intermediate
   ai: true
   pick: true
   year: 2024
-  author: Abdul Fatir Ansari et al.
-- name: A decoder-only foundation model for time-series forecasting
-  url: https://arxiv.org/abs/2310.10688
-  sub: Time-series foundation models
-  desc: The TimesFM paper, a patched decoder-only model pretrained on real and synthetic series that forecasts zero-shot.
-  price: free
-  level: intermediate
-  ai: true
-  year: 2023
-  author: Abhimanyu Das et al.
-- name: 'Kronos: A Foundation Model for the Language of Financial Markets'
-  url: https://arxiv.org/abs/2508.02739
-  sub: Time-series foundation models
-  desc: Tokenises candlestick data from many exchanges and pretrains a decoder on it for price, volatility and synthetic-data
-    tasks.
-  price: free
-  level: advanced
-  ai: true
-  year: 2025
-  author: Yu Shi et al.
-- name: Financial Fine-tuning a Large Time Series Model
-  url: https://arxiv.org/abs/2412.09880
-  sub: Time-series foundation models
-  desc: Continues pretraining TimesFM on 100 million financial price points and tests its forecasts in mock trading against baselines.
-  price: free
-  level: intermediate
-  ai: true
-  year: 2024
-  author: Xinghong Fu et al.
-- name: Are Language Models Actually Useful for Time Series Forecasting?
-  url: https://arxiv.org/abs/2406.16964
-  sub: Time-series foundation models
-  desc: Ablations showing that removing the LLM from LLM-based forecasters often keeps or improves accuracy at far lower cost.
-  price: free
-  level: intermediate
-  ai: true
-  year: 2024
   author: Mingtian Tan et al.
-- name: 'Foundation Models for Time Series Analysis: A Tutorial and Survey'
-  url: https://arxiv.org/abs/2403.14735
-  sub: Time-series foundation models
-  desc: Tutorial and taxonomy of time-series foundation models, useful context before choosing among Chronos, TimesFM, Moirai
-    and others.
-  price: free
-  level: intermediate
-  ai: true
-  year: 2024
-  author: Yuxuan Liang et al.
-- name: Portfolio Selection
-  url: https://doi.org/10.2307/2975974
-  sub: Classics the AI work builds on
-  desc: Introduces mean-variance analysis and diversification as a trade-off between expected return and variance; the start
-    of modern portfolio theory.
-  price: paid
-  level: beginner
-  year: 1952
-  author: Harry Markowitz
-- name: The Pricing of Options and Corporate Liabilities
-  url: https://doi.org/10.1086/260062
-  sub: Classics the AI work builds on
-  desc: Derives the Black-Scholes formula by dynamic hedging and notes that corporate debt and equity can be priced as options.
-  price: paid
-  level: intermediate
-  year: 1973
-  author: Fischer Black, Myron Scholes
-- name: Autoregressive Conditional Heteroscedasticity
-  url: https://doi.org/10.2307/1912773
-  sub: Classics the AI work builds on
-  desc: Introduces ARCH, letting variance depend on past shocks; the basis of GARCH and most volatility forecasting.
-  price: paid
-  level: intermediate
-  year: 1982
-  author: Robert F. Engle
-- name: Common Risk Factors in the Returns on Stocks and Bonds
-  url: https://doi.org/10.1016/0304-405X(93)90023-5
-  sub: Classics the AI work builds on
-  desc: The Fama-French three-factor model, adding size and value factors to the market; the template for factor models used
-    today.
-  price: free
-  level: intermediate
-  year: 1993
-  author: Eugene F. Fama, Kenneth R. French
-- name: Returns to Buying Winners and Selling Losers
-  url: https://doi.org/10.1111/j.1540-6261.1993.tb04702.x
-  sub: Classics the AI work builds on
-  desc: Documents cross-sectional momentum, where stocks with strong 3 to 12 month returns keep outperforming over the following
-    months.
-  price: paid
-  level: intermediate
-  year: 1993
-  author: Narasimhan Jegadeesh, Sheridan Titman
 - name: Time Series Momentum
   url: https://doi.org/10.1016/j.jfineco.2011.11.003
   sub: Classics the AI work builds on
-  desc: Shows that an asset's own past 12-month return predicts its future return across futures markets; the evidence behind
-    trend-following CTAs.
+  desc: An asset's own past 12 months predict its next move. The evidence behind trend following.
   price: free
   level: intermediate
   year: 2012
@@ -329,35 +86,16 @@ entries:
 - name: '... and the Cross-Section of Expected Returns'
   url: https://doi.org/10.1093/rfs/hhv059
   sub: Classics the AI work builds on
-  desc: Counts hundreds of published factors and argues new ones need a t-statistic above about 3 because of multiple testing.
+  desc: Counts hundreds of published factors and argues a new one needs a t-stat of about 3.
   price: paid
   level: intermediate
   year: 2016
   author: Campbell R. Harvey, Yan Liu, Heqing Zhu
-- name: Optimal Execution of Portfolio Transactions
-  url: https://doi.org/10.21314/JOR.2001.041
-  sub: Classics the AI work builds on
-  desc: The Almgren-Chriss framework that trades off market impact against price risk to produce an efficient frontier of
-    execution schedules.
-  price: paid
-  level: advanced
-  year: 2000
-  author: Robert Almgren, Neil Chriss
 - name: High-Frequency Trading in a Limit Order Book
   url: https://math.nyu.edu/inmemoriam/avellaneda/HighFrequencyTrading.pdf
   sub: Classics the AI work builds on
-  desc: The Avellaneda-Stoikov market-making model, deriving inventory-adjusted reservation prices and optimal quote spreads.
-    Author copy.
+  desc: The Avellaneda-Stoikov market-making model. Free author copy.
   price: free
   level: advanced
   year: 2008
   author: Marco Avellaneda, Sasha Stoikov
-- name: Continuous Auctions and Insider Trading
-  url: https://doi.org/10.2307/1913210
-  sub: Classics the AI work builds on
-  desc: The Kyle model of an informed trader, noise traders and a market maker, which defines price impact (Kyle's lambda)
-    and how information enters prices.
-  price: paid
-  level: advanced
-  year: 1985
-  author: Albert S. Kyle

@@ -29,8 +29,8 @@ SITE = ROOT / "site"
 TITLE = "AI Quant Trading"
 TAGLINE = "Build AI trading agents, test strategies and get market data, mostly for free"
 SUMMARY = (
-    "Hand-picked tools, models, data and papers for trading with AI, each with a plain note on what it does and what it "
-    "costs, plus step-by-step guides for putting them together."
+    "Tools, models, data and papers for trading with AI. Each one says what it does and what it costs, and four guides "
+    "show how to put them together."
 )
 REPO_URL = "https://github.com/quantlab-ai/ai-quant-trading"  # set when the repository is published
 SITE_URL = "https://quantlab-ai.github.io/ai-quant-trading/"
@@ -223,7 +223,7 @@ def readme(sections: list[dict], paths: list[dict], rows: list[dict], today: str
     out.append("")
 
     if paths:
-        out += ["## Step-by-step guides", "", "What to use, in what order, and where people usually go wrong.", ""]
+        out += ["## Step-by-step guides", "", "What to use and in what order.", ""]
         for p in paths:
             out += ["<details>", f"<summary><b>{html.escape(p['title'])}</b></summary>", "", p["who"], ""]
             for n, step in enumerate(p["steps"], 1):

@@ -6,17 +6,17 @@ README, `catalog.json`, `llms.txt` and the site. Never edit the README by hand.
 ## A section file
 
 ```yaml
-id: careers                      # short, lowercase, unique; used in anchors and the catalog
-title: Careers and interviews
+id: market-data                  # short, lowercase, unique; used in anchors and the catalog
+title: Market data
 order: 2                         # position on the page
 intro: One plain sentence saying what the section covers.
 subsections:                     # in display order; every entry names one of these
-  - Question banks and practice
-  - Firm interview processes
+  - Free market data
+  - Crypto data
 entries:
   - name: Example Tool
     url: https://example.com/
-    sub: Question banks and practice
+    sub: Free market data
     desc: What it is and what it is good for, in one factual sentence of at most 160 characters.
     price: free                  # open-source | free | freemium | paid
     level: beginner              # optional: beginner | intermediate | advanced
