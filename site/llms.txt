@@ -1,4 +1,4 @@
-# AI Quant Trading
+# Quant Pantry
 
 > Build AI trading agents, test strategies and get market data, mostly for free. Tools, models, data and papers for trading with AI. Each one says what it does and what it costs, and four guides show how to put them together. Built 2026-12-24.
 

@@ -1,10 +1,10 @@
-# AI Quant Trading
+# Quant Pantry: tools, models and data for AI quant trading
 
 **Build AI trading agents, test strategies and get market data, mostly for free.**
 
 Tools, models, data and papers for trading with AI. Each one says what it does and what it costs, and four guides show how to put them together. 105 of the 120 are free or open source.
 
-**[Search and filter the full list](https://quantlab-ai.github.io/ai-quant-trading/)** · [Step-by-step guides](#step-by-step-guides) · [Suggest something](../../issues/new/choose)
+**[Search and filter the full list](https://quantlab-ai.github.io/quant-pantry/)** · [Step-by-step guides](#step-by-step-guides) · [Suggest something](../../issues/new/choose)
 
 ## Start here
 

@@ -46,7 +46,7 @@ def fetch(url: str) -> int:
 
 def repo(name: str, token: str | None) -> dict:
     req = urllib.request.Request(f"https://api.github.com/repos/{name}", headers={
-        "User-Agent": "ai-quant-trading-refresh", "Accept": "application/vnd.github+json",
+        "User-Agent": "quant-pantry-refresh", "Accept": "application/vnd.github+json",
         **({"Authorization": f"Bearer {token}"} if token else {}),
     })
     try:

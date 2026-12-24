@@ -26,14 +26,15 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 SITE = ROOT / "site"
 
-TITLE = "AI Quant Trading"
+TITLE = "Quant Pantry"
+HEADLINE = f"{TITLE}: tools, models and data for AI quant trading"
 TAGLINE = "Build AI trading agents, test strategies and get market data, mostly for free"
 SUMMARY = (
     "Tools, models, data and papers for trading with AI. Each one says what it does and what it costs, and four guides "
     "show how to put them together."
 )
-REPO_URL = "https://github.com/quantlab-ai/ai-quant-trading"  # set when the repository is published
-SITE_URL = "https://quantlab-ai.github.io/ai-quant-trading/"
+REPO_URL = "https://github.com/quantlab-ai/quant-pantry"  # set when the repository is published
+SITE_URL = "https://quantlab-ai.github.io/quant-pantry/"
 
 PRICES = ("open-source", "free", "freemium", "paid")
 LEVELS = ("beginner", "intermediate", "advanced")
@@ -204,7 +205,7 @@ def readme(sections: list[dict], paths: list[dict], rows: list[dict], today: str
     total = len(rows)
     free = sum(1 for r in rows if r["price"] in ("open-source", "free"))
     out = [
-        f"# {TITLE}",
+        f"# {HEADLINE}",
         "",
         f"**{TAGLINE}.**",
         "",
@@ -322,6 +323,7 @@ def site(cat: dict) -> str:
     payload = json.dumps(cat, ensure_ascii=False).replace("</", "<\\/")
     return (template
             .replace("{{TITLE}}", html.escape(TITLE))
+            .replace("{{HEADLINE}}", html.escape(HEADLINE))
             .replace("{{TAGLINE}}", html.escape(TAGLINE))
             .replace("{{SUMMARY}}", html.escape(SUMMARY))
             .replace("{{COUNT}}", str(cat["count"]))
