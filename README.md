@@ -89,7 +89,7 @@ Try pretrained forecasting models on market data and find out whether they beat 
 - [Market data](#market-data)
 - [Follow](#follow)
 
-Links, stars and activity are rechecked every Sunday. Last updated 2026-12-23.
+Links, stars and activity are rechecked every Sunday. Last updated 2026-12-24.
 
 ## AI agents for trading and research
 

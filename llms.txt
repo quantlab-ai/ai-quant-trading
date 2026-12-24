@@ -1,6 +1,6 @@
 # AI Quant Trading
 
-> Build AI trading agents, test strategies and get market data, mostly for free. Hand-picked tools, models, data and papers for trading with AI, each with a plain note on what it does and what it costs, plus step-by-step guides for putting them together. Built 2026-12-23.
+> Build AI trading agents, test strategies and get market data, mostly for free. Hand-picked tools, models, data and papers for trading with AI, each with a plain note on what it does and what it costs, plus step-by-step guides for putting them together. Built 2026-12-24.
 
 Each line: name, link, what it is, then price and tags. Top picks are marked. The same data as JSON is in catalog.json.
 
