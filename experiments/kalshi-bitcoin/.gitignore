@@ -1,0 +1,5 @@
+vendor/
+.venv*/
+data/*
+!data/ta/
+data/ta/work/

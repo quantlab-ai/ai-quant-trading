@@ -6,6 +6,10 @@ Tools, models, data and papers for trading with AI. Each one says what it does a
 
 **[Search and filter the full list](https://quantlab-ai.github.io/quant-pantry/)** · [Step-by-step guides](#step-by-step-guides) · [Suggest something](../../issues/new/choose)
 
+## Tools from this list, tested
+
+[**4 AI trading tools bet on Bitcoin for 30 days**](experiments/kalshi-bitcoin): Kronos, TimesFM, Chronos and TradingAgents each got $1,000 of paper money to bet against Kalshi. One went broke on day 12. Code included.
+
 ## Start here
 
 | I want to... | Use | Why this one |
@@ -89,7 +93,7 @@ Try pretrained forecasting models on market data and find out whether they beat 
 - [Market data](#market-data)
 - [Follow](#follow)
 
-Links, stars and activity are rechecked every Sunday. Last updated 2026-12-24.
+Links, stars and activity are rechecked every Sunday. Last updated 2026-12-25.
 
 ## AI agents for trading and research
 

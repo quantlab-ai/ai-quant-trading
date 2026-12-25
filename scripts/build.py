@@ -214,6 +214,11 @@ def readme(sections: list[dict], paths: list[dict], rows: list[dict], today: str
         f"**[Search and filter the full list]({SITE_URL})** · [Step-by-step guides](#step-by-step-guides) · "
         "[Suggest something](../../issues/new/choose)",
         "",
+        "## Tools from this list, tested",
+        "",
+        "[**4 AI trading tools bet on Bitcoin for 30 days**](experiments/kalshi-bitcoin): Kronos, TimesFM, Chronos and "
+        "TradingAgents each got $1,000 of paper money to bet against Kalshi. One went broke on day 12. Code included.",
+        "",
         "## Start here",
         "",
         "| I want to... | Use | Why this one |",
